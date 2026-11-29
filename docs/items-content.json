@@ -4743,8 +4743,7 @@
         {
           "title": "퀄리티·분류 설정",
           "items": [
-            "아이템 퀄리티: 2 → 3입니다. 다음 판 금지 후보 등 퀄리티를 검사하는 규칙에도 적용됩니다.",
-            "분류 제외: 악마 거래 희생 구매 허용입니다."
+            "분류 제외: 악마 거래 희생 구매 허용, 로스트 생득권 제외입니다."
           ]
         }
       ],
@@ -4831,8 +4830,7 @@
         {
           "title": "퀄리티·분류 설정",
           "items": [
-            "아이템 퀄리티: 2 → 3입니다. 다음 판 금지 후보 등 퀄리티를 검사하는 규칙에도 적용됩니다.",
-            "분류 제외: 악마 거래 희생 구매 허용, 연사 상승 계열입니다."
+            "분류 제외: 악마 거래 희생 구매 허용, 로스트 생득권 제외, 연사 상승 계열입니다."
           ]
         }
       ],
@@ -6153,7 +6151,7 @@
       ],
       "origin": "mod",
       "modItem": {
-        "quality": "3",
+        "quality": "2",
         "hidden": "true",
         "id": "232",
         "type": "passive"
@@ -6410,10 +6408,34 @@
             "item": "엄마의 식칼"
           },
           {
+            "item": "잃어버린 렌즈"
+          },
+          {
+            "item": "황소자리"
+          },
+          {
+            "item": "천칭자리"
+          },
+          {
+            "item": "조종 광선"
+          },
+          {
             "item": "유황"
           },
           {
+            "item": "소행성"
+          },
+          {
             "item": "구토제"
+          },
+          {
+            "item": "해왕성"
+          },
+          {
+            "item": "이상한 액체"
+          },
+          {
+            "item": "고무 접착제"
           },
           {
             "item": "쩌는 태아"
@@ -6432,6 +6454,9 @@
           },
           {
             "item": "영혼검"
+          },
+          {
+            "item": "오큘러 리프트"
           },
           {
             "item": "루도비코 요법"
@@ -6483,6 +6508,18 @@
           },
           {
             "item": "반중력"
+          },
+          {
+            "item": "오컬트의 눈"
+          },
+          {
+            "item": "신장 결석"
+          },
+          {
+            "item": "오메가 321"
+          },
+          {
+            "item": "상한 우유"
           }
         ]
       ]
@@ -7773,6 +7810,9 @@
         "astro-fight/1stage-quality.lua"
       ],
       "origin": "base",
+      "rules": [
+        "첫 층에서는 방 종류와 루트에 관계없이 1up!이 선택되면 다른 아이템으로 다시 뽑습니다."
+      ],
       "poolTable": {
         "caption": "배열별 등장 설정 변경",
         "columns": [
@@ -7823,10 +7863,7 @@
           ]
         ],
         "note": "가중치는 같은 배열 안에서의 상대값입니다. 감소는 배열에서 뽑힐 때의 가중치 감소량이며, 제외 기준 이하가 되면 더 이상 뽑히지 않습니다. 같은 아이템의 여러 설정은 함께 표시합니다. 고정 금지·캐릭터 금지·다음 판 금지는 별도로 적용됩니다."
-      },
-      "rules": [
-        "첫 층에서는 방 종류와 루트에 관계없이 1up!이 선택되면 다른 아이템으로 다시 뽑습니다."
-      ]
+      }
     },
     {
       "id": "the-virus-13",
@@ -7933,8 +7970,8 @@
       "name": "A Dollar",
       "number": 18,
       "kind": "passive",
-      "scene": "가격·퀄리티·충전 · 배열 설정 변경",
-      "body": "기본 게임과 달라진 설정은 아래에 정리했습니다.",
+      "scene": "첫 층 등장 제한 · 가격·퀄리티·충전 · 배열 설정 변경",
+      "body": "첫 층에서는 선택되어도 다른 아이템으로 다시 뽑습니다. 기본 게임과 달라진 설정은 아래에 정리했습니다.",
       "tag": "설정 변경",
       "image": "assets/items/a-dollar-18.png",
       "keywords": "A Dollar 18",
@@ -7942,6 +7979,7 @@
       "resourceOnly": true,
       "changeKinds": [
         "config",
+        "effect",
         "pool"
       ],
       "effectGroups": [
@@ -7960,7 +7998,8 @@
       ],
       "extraSources": [
         "resources/items_metadata.xml",
-        "resources/itempools.xml"
+        "resources/itempools.xml",
+        "astro-fight/1stage-quality.lua"
       ],
       "origin": "base",
       "poolTable": {
@@ -8018,7 +8057,10 @@
           ]
         ],
         "note": "가중치는 같은 배열 안에서의 상대값입니다. 감소는 배열에서 뽑힐 때의 가중치 감소량이며, 제외 기준 이하가 되면 더 이상 뽑히지 않습니다. 같은 아이템의 여러 설정은 함께 표시합니다. 고정 금지·캐릭터 금지·다음 판 금지는 별도로 적용됩니다."
-      }
+      },
+      "rules": [
+        "첫 층에서는 방 종류와 루트에 관계없이 달러가 선택되면 다른 아이템으로 다시 뽑습니다."
+      ]
     },
     {
       "id": "boom-19",
@@ -8103,12 +8145,6 @@
           "title": "가격·충전·획득 설정",
           "items": [
             "상점 기본 가격: 기본 가격 → 14센트입니다. 할인 등 가격 보정은 별도로 적용됩니다."
-          ]
-        },
-        {
-          "title": "퀄리티·분류 설정",
-          "items": [
-            "아이템 퀄리티: 2 → 3입니다. 다음 판 금지 후보 등 퀄리티를 검사하는 규칙에도 적용됩니다."
           ]
         }
       ],
@@ -8941,8 +8977,8 @@
       "name": "Teleport!",
       "number": 44,
       "kind": "active",
-      "scene": "스테이지당 2회만 사용 가능",
-      "body": "순간이동!은 한 스테이지에서 2번까지 사용할 수 있습니다. 횟수를 모두 쓴 뒤 사용하면 효과가 나가지 않고 충전도 그대로 남습니다.",
+      "scene": "스테이지당 10회만 사용 가능",
+      "body": "순간이동!은 한 스테이지에서 10번까지 사용할 수 있습니다. 횟수를 모두 쓴 뒤 사용하면 효과가 나가지 않고 충전도 그대로 남습니다.",
       "tag": "사용 횟수 제한",
       "image": "assets/items/teleport-44.png",
       "keywords": "Teleport! 44",
@@ -10430,7 +10466,8 @@
         {
           "title": "가격·충전·획득 설정",
           "items": [
-            "상점 기본 가격: 10 → 3센트입니다. 할인 등 가격 보정은 별도로 적용됩니다."
+            "충전 요구량: 6칸 → 3칸입니다.",
+            "상점 기본 가격: 10 → 2센트입니다. 할인 등 가격 보정은 별도로 적용됩니다."
           ]
         }
       ],
@@ -11566,15 +11603,14 @@
       "name": "Crystal Ball",
       "number": 158,
       "kind": "active",
-      "scene": "일회용으로 변경",
-      "body": "수정 구슬은 한 번 사용하면 사라지는 일회용 아이템이 됩니다.",
-      "tag": "사용 횟수 제한",
+      "scene": "가격·퀄리티·충전 · 배열 설정 변경",
+      "body": "기본 게임과 달라진 설정은 아래에 정리했습니다.",
+      "tag": "설정 변경",
       "image": "assets/items/crystal-ball-158.png",
       "keywords": "Crystal Ball 158",
-      "source": "astro-fight/use-limit.lua",
+      "source": "resources/items.xml",
       "changeKinds": [
         "config",
-        "effect",
         "pool"
       ],
       "effectGroups": [
@@ -11593,13 +11629,9 @@
       ],
       "extraSources": [
         "resources/itempools.xml",
-        "resources/items_metadata.xml",
-        "resources/items.xml"
+        "resources/items_metadata.xml"
       ],
       "origin": "base",
-      "rules": [
-        "액티브 슬롯에서 직접 사용한 경우에 적용합니다. 자동차 배터리로 한 번 더 발동한 효과나 다른 아이템이 대신 발동한 사용에서는 사라지지 않습니다."
-      ],
       "poolTable": {
         "caption": "배열별 등장 설정 변경",
         "columns": [
@@ -11640,7 +11672,8 @@
           ]
         ],
         "note": "가중치는 같은 배열 안에서의 상대값입니다. 감소는 배열에서 뽑힐 때의 가중치 감소량이며, 제외 기준 이하가 되면 더 이상 뽑히지 않습니다. 같은 아이템의 여러 설정은 함께 표시합니다. 고정 금지·캐릭터 금지·다음 판 금지는 별도로 적용됩니다."
-      }
+      },
+      "resourceOnly": true
     },
     {
       "id": "crack-the-sky-160",
@@ -13906,15 +13939,15 @@
       "name": "20/20",
       "number": 245,
       "kind": "passive",
-      "scene": "가격·퀄리티·충전 · 배열 설정 변경",
-      "body": "기본 게임과 달라진 설정은 아래에 정리했습니다.",
-      "tag": "설정 변경",
+      "scene": "공격력 배율 x1.25",
+      "body": "소지하면 공격력 배율 x1.25가 적용됩니다.",
+      "tag": "추가 효과",
       "image": "assets/items/20-20-245.png",
       "keywords": "20/20 245",
-      "source": "resources/items.xml",
-      "resourceOnly": true,
+      "source": "astro-fight/collectibles/status.lua",
       "changeKinds": [
         "config",
+        "effect",
         "pool"
       ],
       "effectGroups": [
@@ -13926,6 +13959,7 @@
         }
       ],
       "extraSources": [
+        "resources/items.xml",
         "resources/itempools.xml"
       ],
       "origin": "base",
@@ -13979,7 +14013,13 @@
           ]
         ],
         "note": "가중치는 같은 배열 안에서의 상대값입니다. 감소는 배열에서 뽑힐 때의 가중치 감소량이며, 제외 기준 이하가 되면 더 이상 뽑히지 않습니다. 같은 아이템의 여러 설정은 함께 표시합니다. 고정 금지·캐릭터 금지·다음 판 금지는 별도로 적용됩니다."
-      }
+      },
+      "rules": [
+        "여러 개를 소지해도 배율은 한 번만 적용됩니다."
+      ],
+      "itemSources": [
+        "astro/callbacks.lua"
+      ]
     },
     {
       "id": "blue-map-246",
@@ -16985,6 +17025,7 @@
         {
           "title": "가격·충전·획득 설정",
           "items": [
+            "충전 요구량: 3칸 → 1칸입니다.",
             "상점 기본 가격: 10 → None센트입니다. 할인 등 가격 보정은 별도로 적용됩니다."
           ]
         }
@@ -17668,8 +17709,8 @@
       "name": "Teleport 2.0",
       "number": 419,
       "kind": "active",
-      "scene": "한 게임에 2회만 사용 가능",
-      "body": "순간이동 2.0은 한 게임에서 2번까지 사용할 수 있습니다. 횟수를 모두 쓴 뒤 사용하면 효과가 나가지 않고 충전도 그대로 남습니다.",
+      "scene": "한 게임에 10회만 사용 가능",
+      "body": "순간이동 2.0은 한 게임에서 10번까지 사용할 수 있습니다. 횟수를 모두 쓴 뒤 사용하면 효과가 나가지 않고 충전도 그대로 남습니다.",
       "tag": "사용 횟수 제한",
       "image": "assets/items/teleport-2-0-419.png",
       "keywords": "Teleport 2.0 419",
@@ -18009,7 +18050,7 @@
         {
           "title": "퀄리티·분류 설정",
           "items": [
-            "아이템 퀄리티: 1 → 3입니다. 다음 판 금지 후보 등 퀄리티를 검사하는 규칙에도 적용됩니다."
+            "아이템 퀄리티: 1 → 2입니다. 다음 판 금지 후보 등 퀄리티를 검사하는 규칙에도 적용됩니다."
           ]
         }
       ],
@@ -19321,15 +19362,15 @@
       "name": "Eden's Soul",
       "number": 490,
       "kind": "active",
-      "scene": "가격·퀄리티·충전 · 배열 설정 변경",
-      "body": "기본 게임과 달라진 설정은 아래에 정리했습니다.",
-      "tag": "설정 변경",
+      "scene": "일회용으로 변경",
+      "body": "에덴의 영혼은 한 번 사용하면 사라지는 일회용 아이템이 됩니다.",
+      "tag": "사용 횟수 제한",
       "image": "assets/items/eden-s-soul-490.png",
       "keywords": "Eden's Soul 490",
-      "source": "resources/items.xml",
-      "resourceOnly": true,
+      "source": "astro-fight/use-limit.lua",
       "changeKinds": [
         "config",
+        "effect",
         "pool"
       ],
       "effectGroups": [
@@ -19348,7 +19389,8 @@
       ],
       "extraSources": [
         "resources/items_metadata.xml",
-        "resources/itempools.xml"
+        "resources/itempools.xml",
+        "resources/items.xml"
       ],
       "origin": "base",
       "poolTable": {
@@ -19401,7 +19443,10 @@
           ]
         ],
         "note": "가중치는 같은 배열 안에서의 상대값입니다. 감소는 배열에서 뽑힐 때의 가중치 감소량이며, 제외 기준 이하가 되면 더 이상 뽑히지 않습니다. 같은 아이템의 여러 설정은 함께 표시합니다. 고정 금지·캐릭터 금지·다음 판 금지는 별도로 적용됩니다."
-      }
+      },
+      "rules": [
+        "액티브 슬롯에서 직접 사용한 경우에 적용합니다. 자동차 배터리로 한 번 더 발동한 효과나 다른 아이템이 대신 발동한 사용에서는 사라지지 않습니다."
+      ]
     },
     {
       "id": "jacob-s-ladder-494",
@@ -20619,6 +20664,11 @@
             "가중치 0.75 · 감소 1 · 제외 기준 0.1"
           ],
           [
+            "상점",
+            "배열에 포함되지 않습니다",
+            "가중치 1 · 감소 1 · 제외 기준 0.1"
+          ],
+          [
             "악마방",
             "배열에 포함되지 않습니다",
             "가중치 0.5 · 감소 1 · 제외 기준 0"
@@ -21205,15 +21255,15 @@
       "name": "Red Key",
       "number": 580,
       "kind": "active",
-      "scene": "가격·퀄리티·충전 · 배열 설정 변경",
-      "body": "기본 게임과 달라진 설정은 아래에 정리했습니다.",
-      "tag": "설정 변경",
+      "scene": "최초 획득 시 Cracked Key 1개",
+      "body": "최초 획득 시 캐릭터 위치에 Cracked Key 1개를 소환합니다.",
+      "tag": "추가 효과",
       "image": "assets/items/red-key-580.png",
       "keywords": "Red Key 580",
-      "source": "resources/items.xml",
-      "resourceOnly": true,
+      "source": "astro-fight/collectibles/vanillas/red-key.lua",
       "changeKinds": [
         "config",
+        "effect",
         "pool"
       ],
       "effectGroups": [
@@ -21232,6 +21282,7 @@
         }
       ],
       "extraSources": [
+        "resources/items.xml",
         "resources/items_metadata.xml",
         "resources/itempools.xml"
       ],
@@ -21311,7 +21362,13 @@
           ]
         ],
         "note": "가중치는 같은 배열 안에서의 상대값입니다. 감소는 배열에서 뽑힐 때의 가중치 감소량이며, 제외 기준 이하가 되면 더 이상 뽑히지 않습니다. 같은 아이템의 여러 설정은 함께 표시합니다. 고정 금지·캐릭터 금지·다음 판 금지는 별도로 적용됩니다."
-      }
+      },
+      "rules": [
+        "한 게임에서 처음 획득할 때만 소환합니다. 다시 획득해도 추가로 소환하지 않습니다."
+      ],
+      "itemSources": [
+        "astro/callbacks.lua"
+      ]
     },
     {
       "id": "psy-fly-581",
@@ -23810,7 +23867,7 @@
         {
           "title": "가격·충전·획득 설정",
           "items": [
-            "상점 기본 가격: 기본 가격 → 20센트입니다. 할인 등 가격 보정은 별도로 적용됩니다."
+            "상점 기본 가격: 기본 가격 → 15센트입니다. 할인 등 가격 보정은 별도로 적용됩니다."
           ]
         },
         {
@@ -24616,15 +24673,15 @@
       "name": "Isaac's Tomb",
       "number": 701,
       "kind": "passive",
-      "scene": "가격·퀄리티·충전 · 배열 설정 변경",
-      "body": "기본 게임과 달라진 설정은 아래에 정리했습니다.",
-      "tag": "설정 변경",
+      "scene": "최초 획득 시 오래된 상자 1개",
+      "body": "최초 획득 시 캐릭터 근처의 빈자리에 닫힌 오래된 상자 1개를 소환합니다.",
+      "tag": "추가 효과",
       "image": "assets/items/isaac-s-tomb-701.png",
       "keywords": "Isaac's Tomb 701",
-      "source": "resources/items.xml",
-      "resourceOnly": true,
+      "source": "astro-fight/collectibles/vanillas/isaacs-tomb.lua",
       "changeKinds": [
         "config",
+        "effect",
         "pool"
       ],
       "effectGroups": [
@@ -24636,6 +24693,7 @@
         }
       ],
       "extraSources": [
+        "resources/items.xml",
         "resources/itempools.xml"
       ],
       "origin": "base",
@@ -24689,7 +24747,13 @@
           ]
         ],
         "note": "가중치는 같은 배열 안에서의 상대값입니다. 감소는 배열에서 뽑힐 때의 가중치 감소량이며, 제외 기준 이하가 되면 더 이상 뽑히지 않습니다. 같은 아이템의 여러 설정은 함께 표시합니다. 고정 금지·캐릭터 금지·다음 판 금지는 별도로 적용됩니다."
-      }
+      },
+      "rules": [
+        "한 게임에서 처음 획득할 때만 소환합니다. 다시 획득해도 추가로 소환하지 않습니다."
+      ],
+      "itemSources": [
+        "astro/callbacks.lua"
+      ]
     },
     {
       "id": "flip-711",
@@ -28344,7 +28408,7 @@
       "name": "Sticky Bombs",
       "number": 367,
       "kind": "passive",
-      "scene": "가격·퀄리티·충전 설정 변경",
+      "scene": "가격·퀄리티·충전 · 배열 설정 변경",
       "body": "기본 게임과 달라진 설정은 아래에 정리했습니다.",
       "tag": "설정 변경",
       "image": "assets/items/sticky-bombs-367.png",
@@ -28352,7 +28416,8 @@
       "source": "resources/items.xml",
       "resourceOnly": true,
       "changeKinds": [
-        "config"
+        "config",
+        "pool"
       ],
       "effectGroups": [
         {
@@ -28363,9 +28428,26 @@
         }
       ],
       "extraSources": [
-        "resources/items_metadata.xml"
+        "resources/items_metadata.xml",
+        "resources/itempools.xml"
       ],
-      "origin": "base"
+      "origin": "base",
+      "poolTable": {
+        "caption": "배열별 등장 설정 변경",
+        "columns": [
+          "배열",
+          "기본 게임",
+          "대결 모드"
+        ],
+        "rows": [
+          [
+            "상점",
+            "배열에 포함되지 않습니다",
+            "가중치 1 · 감소 1 · 제외 기준 0.1"
+          ]
+        ],
+        "note": "가중치는 같은 배열 안에서의 상대값입니다. 감소는 배열에서 뽑힐 때의 가중치 감소량이며, 제외 기준 이하가 되면 더 이상 뽑히지 않습니다. 같은 아이템의 여러 설정은 함께 표시합니다. 고정 금지·캐릭터 금지·다음 판 금지는 별도로 적용됩니다."
+      }
     },
     {
       "id": "charged-baby-372",
@@ -28526,15 +28608,15 @@
       "name": "Rune Bag",
       "number": 389,
       "kind": "passive",
-      "scene": "가격·퀄리티·충전 · 배열 설정 변경",
-      "body": "기본 게임과 달라진 설정은 아래에 정리했습니다.",
-      "tag": "설정 변경",
+      "scene": "최초 획득 시 무작위 룬 1개",
+      "body": "최초 획득 시 캐릭터 위치에 무작위 룬 1개를 소환합니다.",
+      "tag": "추가 효과",
       "image": "assets/items/rune-bag-389.png",
       "keywords": "Rune Bag 389",
-      "source": "resources/items.xml",
-      "resourceOnly": true,
+      "source": "astro-fight/collectibles/vanillas/rune-bag.lua",
       "changeKinds": [
         "config",
+        "effect",
         "pool"
       ],
       "effectGroups": [
@@ -28546,6 +28628,7 @@
         }
       ],
       "extraSources": [
+        "resources/items.xml",
         "resources/items_metadata.xml",
         "resources/itempools.xml"
       ],
@@ -28570,7 +28653,13 @@
           ]
         ],
         "note": "가중치는 같은 배열 안에서의 상대값입니다. 감소는 배열에서 뽑힐 때의 가중치 감소량이며, 제외 기준 이하가 되면 더 이상 뽑히지 않습니다. 같은 아이템의 여러 설정은 함께 표시합니다. 고정 금지·캐릭터 금지·다음 판 금지는 별도로 적용됩니다."
-      }
+      },
+      "rules": [
+        "한 게임에서 처음 획득할 때만 소환합니다. 다시 획득해도 추가로 소환하지 않습니다."
+      ],
+      "itemSources": [
+        "astro/callbacks.lua"
+      ]
     },
     {
       "id": "seraphim-390",
@@ -30349,6 +30438,12 @@
         "pool"
       ],
       "effectGroups": [
+        {
+          "title": "가격·충전·획득 설정",
+          "items": [
+            "충전 요구량: 4칸 → 3칸입니다."
+          ]
+        },
         {
           "title": "퀄리티·분류 설정",
           "items": [
@@ -35087,7 +35182,7 @@
       "name": "The Nail",
       "number": 83,
       "kind": "active",
-      "scene": "배열 설정 변경",
+      "scene": "가격·퀄리티·충전 · 배열 설정 변경",
       "body": "기본 게임과 달라진 설정은 아래에 정리했습니다.",
       "tag": "설정 변경",
       "image": "assets/items/the-nail-83.png",
@@ -35095,12 +35190,21 @@
       "source": "resources/items.xml",
       "resourceOnly": true,
       "changeKinds": [
+        "config",
         "pool"
       ],
       "extraSources": [
         "resources/itempools.xml"
       ],
-      "effectGroups": [],
+      "effectGroups": [
+        {
+          "title": "가격·충전·획득 설정",
+          "items": [
+            "충전 요구량: 6칸 → 3칸입니다.",
+            "상점 기본 가격: 기본 가격 → 3센트입니다. 할인 등 가격 보정은 별도로 적용됩니다."
+          ]
+        }
+      ],
       "origin": "base",
       "poolTable": {
         "caption": "배열별 등장 설정 변경",
@@ -36125,6 +36229,12 @@
         "resources/items_metadata.xml"
       ],
       "effectGroups": [
+        {
+          "title": "가격·충전·획득 설정",
+          "items": [
+            "획득 시 열쇠 지급량: 0 → 3개입니다."
+          ]
+        },
         {
           "title": "퀄리티·분류 설정",
           "items": [
@@ -40106,14 +40216,14 @@
       "name": "Dream Catcher",
       "number": 566,
       "kind": "passive",
-      "scene": "배열 설정 변경",
-      "body": "기본 게임과 달라진 설정은 아래에 정리했습니다.",
-      "tag": "설정 변경",
+      "scene": "후반 구간에서 제거",
+      "body": "허쉬 구간부터, 또는 Corpse 계열 후반 구간에서는 소지한 드림캐쳐를 제거하고 배열에서도 제외합니다. 후반에 다시 획득해도 즉시 제거합니다.",
+      "tag": "후반 제거",
       "image": "assets/items/dream-catcher-566.png",
       "keywords": "Dream Catcher 566",
-      "source": "resources/items.xml",
-      "resourceOnly": true,
+      "source": "astro-fight/ban.lua",
       "changeKinds": [
+        "effect",
         "pool"
       ],
       "extraSources": [
@@ -40151,7 +40261,13 @@
           ]
         ],
         "note": "가중치는 같은 배열 안에서의 상대값입니다. 감소는 배열에서 뽑힐 때의 가중치 감소량이며, 제외 기준 이하가 되면 더 이상 뽑히지 않습니다. 같은 아이템의 여러 설정은 함께 표시합니다. 고정 금지·캐릭터 금지·다음 판 금지는 별도로 적용됩니다."
-      }
+      },
+      "relatedLinks": [
+        {
+          "href": "./rules.html#latter-stage-bans",
+          "label": "후반 구간의 소지품 제거 목록"
+        }
+      ]
     },
     {
       "id": "immaculate-heart-573",
@@ -41112,7 +41228,7 @@
       "name": "Stapler",
       "number": 708,
       "kind": "passive",
-      "scene": "배열 설정 변경",
+      "scene": "가격·퀄리티·충전 · 배열 설정 변경",
       "body": "기본 게임과 달라진 설정은 아래에 정리했습니다.",
       "tag": "설정 변경",
       "image": "assets/items/stapler-708.png",
@@ -41120,12 +41236,21 @@
       "source": "resources/items.xml",
       "resourceOnly": true,
       "changeKinds": [
+        "config",
         "pool"
       ],
       "extraSources": [
-        "resources/itempools.xml"
+        "resources/itempools.xml",
+        "resources/items_metadata.xml"
       ],
-      "effectGroups": [],
+      "effectGroups": [
+        {
+          "title": "퀄리티·분류 설정",
+          "items": [
+            "아이템 퀄리티: 3 → 2입니다. 다음 판 금지 후보 등 퀄리티를 검사하는 규칙에도 적용됩니다."
+          ]
+        }
+      ],
       "origin": "base",
       "poolTable": {
         "caption": "배열별 등장 설정 변경",
@@ -41534,6 +41659,12 @@
       ],
       "effectGroups": [
         {
+          "title": "가격·충전·획득 설정",
+          "items": [
+            "상점 기본 가격: 기본 가격 → 6센트입니다. 할인 등 가격 보정은 별도로 적용됩니다."
+          ]
+        },
+        {
           "title": "퀄리티·분류 설정",
           "items": [
             "아이템 퀄리티: 3 → 2입니다. 다음 판 금지 후보 등 퀄리티를 검사하는 규칙에도 적용됩니다."
@@ -41549,6 +41680,11 @@
           "대결 모드"
         ],
         "rows": [
+          [
+            "상점",
+            "배열에 포함되지 않습니다",
+            "가중치 1 · 감소 1 · 제외 기준 0.1"
+          ],
           [
             "보스방",
             "배열에 포함되지 않습니다",
@@ -41571,7 +41707,23 @@
           ]
         ],
         "note": "가중치는 같은 배열 안에서의 상대값입니다. 감소는 배열에서 뽑힐 때의 가중치 감소량이며, 제외 기준 이하가 되면 더 이상 뽑히지 않습니다. 같은 아이템의 여러 설정은 함께 표시합니다. 고정 금지·캐릭터 금지·다음 판 금지는 별도로 적용됩니다."
-      }
+      },
+      "rules": [
+        "Astro-Items의 양파 세트에 포함됩니다. 슬픈 양파·죽은 양파·화난 양파·행복한 양파·초 천칭자리 중 서로 다른 3종을 처음 획득하면 모든 플레이어에게 공격력 +7, 연사 +0.7, 행운 +7, 사거리 +7, 이동 속도 +0.7이 적용되고, 적마다 처음 맞힐 때 7의 추가 피해와 7% 확률의 치명타(준 피해의 50% 추가)가 적용됩니다."
+      ],
+      "itemSources": [
+        "astro/transformations/onion.lua"
+      ],
+      "relatedLinks": [
+        {
+          "href": "./items.html#astro-angry-onion",
+          "label": "화난 양파"
+        },
+        {
+          "href": "./items.html#astro-happy-onion",
+          "label": "행복한 양파"
+        }
+      ]
     },
     {
       "id": "number-one-6",
@@ -42133,6 +42285,11 @@
           "대결 모드"
         ],
         "rows": [
+          [
+            "상점",
+            "배열에 포함되지 않습니다",
+            "가중치 1 · 감소 1 · 제외 기준 0.1"
+          ],
           [
             "악마방",
             "배열에 포함되지 않습니다",
@@ -45396,6 +45553,12 @@
       ],
       "effectGroups": [
         {
+          "title": "가격·충전·획득 설정",
+          "items": [
+            "충전 요구량: 3칸 → 1칸입니다."
+          ]
+        },
+        {
           "title": "퀄리티·분류 설정",
           "items": [
             "아이템 퀄리티: 0 → 1입니다. 다음 판 금지 후보 등 퀄리티를 검사하는 규칙에도 적용됩니다."
@@ -45938,6 +46101,14 @@
           "title": "중첩 효과",
           "items": [
             "중첩 시 적에게 주는 피해량이 중첩된 수만큼 합연산으로 증가"
+          ],
+          "generatedBy": "astro-items"
+        },
+        {
+          "title": "양파 세트",
+          "items": [
+            "슬픈 양파·죽은 양파·화난 양파·행복한 양파·초 천칭자리 중 서로 다른 3종을 처음 획득하면 양파 세트가 완성됩니다.",
+            "완성 후 모든 플레이어에게 공격력 +7, 연사 +0.7, 행운 +7, 사거리 +7, 이동 속도 +0.7이 적용됩니다. 적마다 처음 맞힐 때 7의 추가 피해를 주고, 7% 확률로 준 피해의 50%만큼 치명타 추가 피해를 줍니다."
           ],
           "generatedBy": "astro-items"
         }
@@ -46984,6 +47155,14 @@
         ],
         [
           {
+            "text": "이터널 하트 "
+          },
+          {
+            "text": " 이터널하트 1-3개를 드랍합니다."
+          }
+        ],
+        [
+          {
             "text": "소지중일 때 "
           },
           {
@@ -47438,6 +47617,14 @@
           "title": "중첩 효과",
           "items": [
             "중첩 가능"
+          ],
+          "generatedBy": "astro-items"
+        },
+        {
+          "title": "양파 세트",
+          "items": [
+            "슬픈 양파·죽은 양파·화난 양파·행복한 양파·초 천칭자리 중 서로 다른 3종을 처음 획득하면 양파 세트가 완성됩니다.",
+            "완성 후 모든 플레이어에게 공격력 +7, 연사 +0.7, 행운 +7, 사거리 +7, 이동 속도 +0.7이 적용됩니다. 적마다 처음 맞힐 때 7의 추가 피해를 주고, 7% 확률로 준 피해의 50%만큼 치명타 추가 피해를 줍니다."
           ],
           "generatedBy": "astro-items"
         }
@@ -48038,7 +48225,7 @@
             "text": "↑ "
           },
           {
-            "text": "행운 +1"
+            "text": "행운 +3"
           }
         ],
         [
@@ -48197,7 +48384,7 @@
         {
           "title": "중첩 효과",
           "items": [
-            "중첩 시 방을 입장하면 10초동안 무적"
+            "중첩 시 클리어하지 않은 방에 입장하면 3초간 캐릭터에게 날아오는 적의 탄환을 붙잡습니다."
           ],
           "generatedBy": "astro-items"
         }
@@ -48240,6 +48427,9 @@
       "itemSources": [
         "content/items.xml",
         "astro/collectibles/customs/quasar.lua"
+      ],
+      "agentNotes": [
+        "2026-11-30: Astro-Items 4b17dcb 검토. 2개 이상 소지 시 방 입장 때 사용하던 그림자의 책이 염력으로 바뀌었지만 EID 중첩 문구는 무적으로 남아 있어 실제 효과로 고쳤습니다."
       ]
     },
     {
@@ -48645,6 +48835,14 @@
             "중첩 가능, 다음 증가량부터 적용"
           ],
           "generatedBy": "astro-items"
+        },
+        {
+          "title": "양파 세트",
+          "items": [
+            "슬픈 양파·죽은 양파·화난 양파·행복한 양파·초 천칭자리 중 서로 다른 3종을 처음 획득하면 양파 세트가 완성됩니다.",
+            "완성 후 모든 플레이어에게 공격력 +7, 연사 +0.7, 행운 +7, 사거리 +7, 이동 속도 +0.7이 적용됩니다. 적마다 처음 맞힐 때 7의 추가 피해를 주고, 7% 확률로 준 피해의 50%만큼 치명타 추가 피해를 줍니다."
+          ],
+          "generatedBy": "astro-items"
         }
       ],
       "changeKinds": [
@@ -48797,11 +48995,6 @@
       "eidEffects": [
         [
           {
-            "text": "!!! 일회용 !!!"
-          }
-        ],
-        [
-          {
             "text": "사용 시 30%의 확률로 그 방의 아이템을 소환합니다."
           }
         ],
@@ -48825,6 +49018,9 @@
       "itemSources": [
         "content/items.xml",
         "astro/collectibles/customs/fortune-coin.lua"
+      ],
+      "agentNotes": [
+        "2026-11-30: Astro-Items 4b17dcb 검토. 사용 후 아이템을 제거하던 처리(Remove = true)가 Remove = false로 바뀌어 여러 번 사용할 수 있습니다. EID의 일회용 표시는 남아 있어 표시 문장에서 뺐습니다."
       ]
     },
     {
@@ -49001,6 +49197,7 @@
       "modItem": {
         "quality": "4",
         "maxcharges": "50",
+        "hidden": "true",
         "id": "60",
         "type": "active",
         "chargeLabel": "스테이지 진입 시 충전"
@@ -49596,7 +49793,7 @@
       ],
       "origin": "mod",
       "modItem": {
-        "quality": "3",
+        "quality": "2",
         "id": "70",
         "type": "passive"
       },
@@ -50384,7 +50581,7 @@
       "origin": "mod",
       "modItem": {
         "chargetype": "special",
-        "quality": "4",
+        "quality": "2",
         "maxcharges": "50",
         "id": "84",
         "type": "active",
@@ -51025,14 +51222,6 @@
         ],
         [
           {
-            "item": "지우개"
-          },
-          {
-            "text": " 공격방향으로 지우개를 발사합니다."
-          }
-        ],
-        [
-          {
             "text": "가장 가까운 적을 5초간 움직이지 못하게 만듭니다."
           }
         ],
@@ -51058,6 +51247,9 @@
       "itemSources": [
         "content/items.xml",
         "astro/collectibles/customs/three-body-problem.lua"
+      ],
+      "agentNotes": [
+        "2026-11-30: Astro-Items 4b17dcb 검토. 무작위 발동 액티브 목록에서 지우개가 빠졌지만 EID에는 지우개 발사가 남아 있어 표시 문장에서 뺐습니다."
       ]
     },
     {
@@ -51665,7 +51857,7 @@
       ],
       "origin": "mod",
       "modItem": {
-        "quality": "3",
+        "quality": "2",
         "id": "106",
         "type": "passive"
       },
@@ -52880,10 +53072,10 @@
       "origin": "mod",
       "modItem": {
         "quality": "2",
-        "maxcharges": "12",
+        "maxcharges": "6",
         "id": "123",
         "type": "active",
-        "chargeLabel": "12칸"
+        "chargeLabel": "6칸"
       },
       "image": "assets/astro-items/c-123.png",
       "eidEffects": [
@@ -53385,7 +53577,7 @@
         {
           "title": "중첩 효과",
           "items": [
-            "중첩 시 해당 배율이 중첩된 수만큼 곱연산으로 적용"
+            "중첩 시 해당 배율이 중첩된 수만큼 합연산으로 증가"
           ],
           "generatedBy": "astro-items"
         }
@@ -53428,6 +53620,19 @@
           },
           {
             "text": "연사 배율 x1.2"
+          }
+        ],
+        [
+          {
+            "text": "(노랑)"
+          },
+          {
+            "text": "이동속도 배율 x2.0"
+          }
+        ],
+        [
+          {
+            "text": "보스방에서는 4가지 효과가 모두 적용됩니다."
           }
         ]
       ],
@@ -54312,7 +54517,10 @@
         ],
         [
           {
-            "text": "가려진 아이템을 볼 수 있습니다."
+            "text": "보물방 "
+          },
+          {
+            "text": " 리펜턴스 추가 스테이지 보물방의 가려진 아이템을 볼 수 있습니다."
           }
         ],
         [
@@ -56139,8 +56347,8 @@
       ],
       "origin": "mod",
       "modItem": {
-        "hidden": "true",
-        "quality": "3",
+        "hidden": "false",
+        "quality": "4",
         "maxcharges": "6",
         "id": "188",
         "type": "active",
@@ -56303,16 +56511,18 @@
             "icon": "Coin"
           },
           {
-            "text": "동전 10개를 소모하고 모든 상태를 이전 방의 시점으로 되돌립니다."
+            "text": "동전 1개를 소모하고 모든 상태를 이전 방의 시점으로 되돌립니다."
           }
         ]
       ],
       "itemSources": [
         "content/items.xml",
-        "astro/collectibles/customs/ibn-5100.lua"
+        "astro/collectibles/customs/ibn-5100.lua",
+        "astro/entities/ibn-5100.lua"
       ],
       "agentNotes": [
-        "2026-10-04 문장 검토: EID 원문은 보존하고 오타·조사·중복 명칭·어색한 표현을 정리했습니다. 아이템 이름과 효과 조건은 EID를 기준으로 유지합니다."
+        "2026-10-04 문장 검토: EID 원문은 보존하고 오타·조사·중복 명칭·어색한 표현을 정리했습니다. 아이템 이름과 효과 조건은 EID를 기준으로 유지합니다.",
+        "2026-11-30: Astro-Items 4b17dcb 검토. astro/entities/ibn-5100.lua의 PRICE가 10에서 1로 바뀌었지만 EID는 동전 10개로 남아 있어 실제 소모량 1개로 고쳤습니다."
       ]
     },
     {
@@ -56593,11 +56803,10 @@
       "origin": "mod",
       "modItem": {
         "quality": "2",
-        "maxcharges": "1",
-        "chargetype": "special",
+        "maxcharges": "3",
         "id": "197",
         "type": "active",
-        "chargeLabel": "스테이지 진입 시 충전"
+        "chargeLabel": "3칸"
       },
       "image": "assets/astro-items/c-197.png",
       "eidEffects": [
@@ -56642,13 +56851,16 @@
         ],
         [
           {
-            "text": "스테이지 당 한번 사용할수 있으며 배터리나 방 클리어로 충전되지 않습니다."
+            "text": "방 클리어로 충전됩니다. 새 스테이지에 들어가면 충전량이 1칸(배터리 소지 시 2칸)으로 맞춰집니다."
           }
         ]
       ],
       "itemSources": [
         "content/items.xml",
         "astro/collectibles/customs/love-letter.lua"
+      ],
+      "agentNotes": [
+        "2026-11-30: Astro-Items 4b17dcb 검토. content/items.xml에서 특수 충전(chargetype special, 1칸)이 일반 충전 3칸으로 바뀌었습니다. MC_POST_NEW_LEVEL은 그대로 충전량을 1(배터리 소지 시 2)로 설정하므로 스테이지당 1회·충전 불가라는 EID 문구는 맞지 않습니다."
       ]
     },
     {
@@ -57512,7 +57724,7 @@
       ],
       "origin": "mod",
       "modItem": {
-        "quality": "3",
+        "quality": "2",
         "id": "215",
         "type": "passive"
       },
@@ -57735,7 +57947,7 @@
             "text": "↑ "
           },
           {
-            "text": "공격력 배율 x1.1"
+            "text": "공격력 배율 x1.2"
           }
         ]
       ],
@@ -58957,27 +59169,27 @@
         ],
         [
           {
-            "text": "↑ 연사 +0.3"
+            "text": "↑ 연사 +0.5"
           }
         ],
         [
           {
-            "text": "↑ 공격력 배율 x1.05"
+            "text": "↑ 공격력 배율 x1.25"
           }
         ],
         [
           {
-            "text": "↑ 이동 속도 +0.05"
+            "text": "↑ 이동 속도 +0.2"
           }
         ],
         [
           {
-            "text": "↑ 사거리 +0.5"
+            "text": "↑ 사거리 +2.5"
           }
         ],
         [
           {
-            "text": "↑ 행운 +0.5"
+            "text": "↑ 행운 +3"
           }
         ],
         [
@@ -58992,7 +59204,8 @@
       ],
       "agentNotes": [
         "2026-11-02 문장 검토: EID 원문은 보존하고 어색한 표현과 아이콘으로만 표시된 능력치 이름을 정리했습니다.",
-        "EID의 천체방 확률·자궁/시체 천체방 문구는 첫 사용 때 망원경 렌즈를 흡수(astrophageSmeltedLens)해서 생기는 효과입니다. 능력치 괄호 줄은 아이콘이 없으면 의미가 사라지므로 이전 EID처럼 능력치별 줄로 풀어 씁니다."
+        "EID의 천체방 확률·자궁/시체 천체방 문구는 첫 사용 때 망원경 렌즈를 흡수(astrophageSmeltedLens)해서 생기는 효과입니다. 능력치 괄호 줄은 아이콘이 없으면 의미가 사라지므로 이전 EID처럼 능력치별 줄로 풀어 씁니다.",
+        "2026-11-30: Astro-Items 4b17dcb 검토. 흡수 능력치가 연사 +0.5, 공격력 배율 x1.25, 이동 속도 +0.2, 사거리 +2.5, 행운 +3으로 올라 보정 문구의 수치를 바꿨습니다."
       ]
     },
     {
@@ -59770,10 +59983,10 @@
       "modItem": {
         "quality": "5",
         "hidden": "true",
-        "maxcharges": "8",
+        "maxcharges": "12",
         "id": "248",
         "type": "active",
-        "chargeLabel": "8칸"
+        "chargeLabel": "12칸"
       },
       "image": "assets/astro-items/c-248.png",
       "eidEffects": [
@@ -60014,7 +60227,7 @@
         {
           "title": "획득 방법",
           "items": [
-            "아이템 배열에 등록되어 있지 않습니다. 이중성을 소지한 상태에서만 변환으로 얻을 수 있습니다."
+            "아이템 배열에 등록되어 있지 않습니다. 업그레이드 외에 이중성을 소지한 상태에서 변환으로도 얻을 수 있습니다."
           ],
           "generatedBy": "astro-items"
         },
@@ -60065,7 +60278,7 @@
         ],
         [
           {
-            "text": "석상에게 접촉 시 천사 보스와 전투합니다."
+            "text": "석상에게 접촉 시 Uriel/Gabriel과 전투합니다."
           }
         ],
         [
@@ -60083,6 +60296,417 @@
       "itemSources": [
         "content/items.xml",
         "astro/collectibles/customs/sigil-of-duality.lua"
+      ]
+    },
+    {
+      "id": "mongo-baby-322",
+      "title": "누더기 아기",
+      "name": "Mongo Baby",
+      "number": 322,
+      "kind": "passive",
+      "scene": "배열 설정 변경",
+      "body": "기본 게임과 달라진 설정은 아래에 정리했습니다.",
+      "tag": "설정 변경",
+      "image": "assets/items/mongo-baby-322.png",
+      "keywords": "Mongo Baby 322",
+      "source": "resources/items.xml",
+      "resourceOnly": true,
+      "changeKinds": [
+        "pool"
+      ],
+      "extraSources": [
+        "resources/itempools.xml"
+      ],
+      "poolTable": {
+        "caption": "배열별 등장 설정 변경",
+        "columns": [
+          "배열",
+          "기본 게임",
+          "대결 모드"
+        ],
+        "rows": [
+          [
+            "보스방",
+            "배열에 포함되지 않습니다",
+            "가중치 1 · 감소 1 · 제외 기준 0.1"
+          ]
+        ],
+        "note": "가중치는 같은 배열 안에서의 상대값입니다. 감소는 배열에서 뽑힐 때의 가중치 감소량이며, 제외 기준 이하가 되면 더 이상 뽑히지 않습니다. 같은 아이템의 여러 설정은 함께 표시합니다. 고정 금지·캐릭터 금지·다음 판 금지는 별도로 적용됩니다."
+      },
+      "origin": "base"
+    },
+    {
+      "id": "astro-ai-glasses",
+      "title": "AI 안경",
+      "name": "AI Glasses",
+      "kind": "passive",
+      "scene": "",
+      "body": "",
+      "tag": "Astro-Items 추가",
+      "keywords": "AI Glasses AI 안경",
+      "rules": [],
+      "effectGroups": [
+        {
+          "title": "획득 방법",
+          "items": [
+            "아이템 배열에 등록되어 있지 않아 원본 아이템의 업그레이드로만 등장합니다."
+          ],
+          "generatedBy": "astro-items"
+        }
+      ],
+      "changeKinds": [
+        "effect"
+      ],
+      "origin": "mod",
+      "modItem": {
+        "quality": "5",
+        "hidden": "true",
+        "id": "254",
+        "type": "passive"
+      },
+      "image": "assets/astro-items/c-254.png",
+      "eidEffects": [
+        [
+          {
+            "text": "공격이 2발로 나갑니다."
+          }
+        ],
+        [
+          {
+            "text": "공격이 적이 있는 방향을 향해 직선으로 날아갑니다."
+          }
+        ],
+        [
+          {
+            "text": "보물방 "
+          },
+          {
+            "text": " 리펜턴스 추가 스테이지 보물방의 가려진 아이템을 볼 수 있습니다."
+          }
+        ],
+        [
+          {
+            "text": "비밀방 및 "
+          },
+          {
+            "text": "일급비밀방이 자동으로 열립니다."
+          }
+        ]
+      ],
+      "itemSources": [
+        "content/items.xml",
+        "astro/collectibles/customs/ai-glasses.lua"
+      ]
+    },
+    {
+      "id": "astro-limbo",
+      "title": "변옥",
+      "name": "Limbo",
+      "kind": "passive",
+      "scene": "",
+      "body": "",
+      "tag": "Astro-Items 추가",
+      "keywords": "Limbo 변옥",
+      "rules": [],
+      "effectGroups": [
+        {
+          "title": "중첩 효과",
+          "items": [
+            "중첩 시 균열 개수 추가"
+          ],
+          "generatedBy": "astro-items"
+        },
+        {
+          "title": "획득 방법",
+          "items": [
+            "아이템 배열에 등록되어 있지 않아 원본 아이템의 업그레이드로만 등장합니다."
+          ],
+          "generatedBy": "astro-items"
+        }
+      ],
+      "changeKinds": [
+        "effect"
+      ],
+      "origin": "mod",
+      "modItem": {
+        "quality": "3",
+        "hidden": "true",
+        "id": "255",
+        "type": "passive"
+      },
+      "image": "assets/astro-items/c-255.png",
+      "eidEffects": [
+        [
+          {
+            "text": "방 안에 랜덤 위치에 푸른 균열이 생성됩니다."
+          }
+        ],
+        [
+          {
+            "text": "균열에 닿을 시 4마리의 유령이 나와 적에게 돌진해 공격력 x2의 피해를 줍니다."
+          }
+        ]
+      ],
+      "itemSources": [
+        "content/items.xml",
+        "astro/collectibles/customs/limbo.lua"
+      ]
+    },
+    {
+      "id": "astro-molten-core",
+      "title": "초고열 용광로",
+      "name": "Molten Core",
+      "kind": "active",
+      "scene": "",
+      "body": "",
+      "tag": "Astro-Items 추가",
+      "keywords": "Molten Core 초고열 용광로",
+      "rules": [],
+      "effectGroups": [
+        {
+          "title": "획득 방법",
+          "items": [
+            "아이템 배열에 등록되어 있지 않아 원본 아이템의 업그레이드로만 등장합니다."
+          ],
+          "generatedBy": "astro-items"
+        }
+      ],
+      "changeKinds": [
+        "effect"
+      ],
+      "origin": "mod",
+      "modItem": {
+        "quality": "4",
+        "maxcharges": "4",
+        "hidden": "true",
+        "id": "256",
+        "type": "active",
+        "chargeLabel": "4칸"
+      },
+      "image": "assets/astro-items/c-256.png",
+      "eidEffects": [
+        [
+          {
+            "text": "사용 시 소지중인 장신구를 흡수해 효과를 영구적으로 얻습니다."
+          }
+        ],
+        [
+          {
+            "text": "흡수된 장신구는 "
+          },
+          {
+            "text": "황금"
+          },
+          {
+            "text": " 형태로 흡수됩니다."
+          }
+        ]
+      ],
+      "itemSources": [
+        "content/items.xml",
+        "astro/collectibles/customs/molten-core.lua"
+      ]
+    },
+    {
+      "id": "astro-mom-s-giant-coin-purse",
+      "title": "엄마의 거대 동전 지갑",
+      "name": "Mom's Giant Coin Purse",
+      "kind": "passive",
+      "scene": "",
+      "body": "",
+      "tag": "Astro-Items 추가",
+      "keywords": "Mom's Giant Coin Purse 엄마의 거대 동전 지갑",
+      "rules": [],
+      "effectGroups": [
+        {
+          "title": "획득 방법",
+          "items": [
+            "아이템 배열에 등록되어 있지 않아 원본 아이템의 업그레이드로만 등장합니다."
+          ],
+          "generatedBy": "astro-items"
+        }
+      ],
+      "changeKinds": [
+        "effect"
+      ],
+      "origin": "mod",
+      "modItem": {
+        "quality": "3",
+        "hidden": "true",
+        "id": "257",
+        "type": "passive"
+      },
+      "image": "assets/astro-items/c-257.png",
+      "eidEffects": [
+        [
+          {
+            "icon": "Pill"
+          },
+          {
+            "text": " 획득 시 랜덤 "
+          },
+          {
+            "text": "말"
+          },
+          {
+            "text": "약 4개를 소환합니다."
+          }
+        ],
+        [
+          {
+            "text": "확인되지 않은 알약의 효과를 알 수 있습니다."
+          }
+        ]
+      ],
+      "itemSources": [
+        "content/items.xml",
+        "astro/collectibles/customs/moms-giant-coin-purse.lua"
+      ]
+    },
+    {
+      "id": "astro-bisque-doll",
+      "title": "비스크 돌",
+      "name": "Bisque Doll",
+      "kind": "passive",
+      "scene": "",
+      "body": "",
+      "tag": "Astro-Items 추가",
+      "keywords": "Bisque Doll 비스크 돌",
+      "rules": [],
+      "effectGroups": [
+        {
+          "title": "중첩 효과",
+          "items": [
+            "중첩 시 Conjoined 세트 카운트가 중첩된 수만큼 증가"
+          ],
+          "generatedBy": "astro-items"
+        },
+        {
+          "title": "획득 방법",
+          "items": [
+            "아이템 배열에 등록되어 있지 않아 원본 아이템의 업그레이드로만 등장합니다."
+          ],
+          "generatedBy": "astro-items"
+        }
+      ],
+      "changeKinds": [
+        "effect"
+      ],
+      "origin": "mod",
+      "modItem": {
+        "quality": "3",
+        "hidden": "true",
+        "id": "258",
+        "type": "passive"
+      },
+      "image": "assets/astro-items/c-258.png",
+      "eidEffects": [
+        [
+          {
+            "item": "부두 머리"
+          },
+          {
+            "text": " Voodoo Head와 "
+          },
+          {
+            "item": "넘나 무서운 것"
+          },
+          {
+            "text": " 효과가 적용됩니다."
+          }
+        ],
+        [
+          {
+            "text": "저주방 "
+          },
+          {
+            "text": " 스테이지의 저주방 위치를 보여줍니다."
+          }
+        ],
+        [
+          {
+            "text": "Conjoined 세트에 포함됩니다."
+          }
+        ]
+      ],
+      "itemSources": [
+        "content/items.xml",
+        "astro/collectibles/customs/bisque-doll.lua"
+      ]
+    },
+    {
+      "id": "astro-leverage",
+      "title": "레버리지",
+      "name": "Leverage",
+      "kind": "active",
+      "scene": "",
+      "body": "",
+      "tag": "Astro-Items 추가",
+      "keywords": "Leverage 레버리지",
+      "rules": [],
+      "effectGroups": [
+        {
+          "title": "획득 방법",
+          "items": [
+            "아이템 배열에 등록되어 있지 않아 원본 아이템의 업그레이드로만 등장합니다."
+          ],
+          "generatedBy": "astro-items"
+        }
+      ],
+      "changeKinds": [
+        "effect"
+      ],
+      "origin": "mod",
+      "modItem": {
+        "quality": "3",
+        "maxcharges": "4",
+        "hidden": "true",
+        "id": "259",
+        "type": "active",
+        "chargeLabel": "4칸"
+      },
+      "image": "assets/astro-items/c-259.png",
+      "eidEffects": [
+        [
+          {
+            "text": "사용 시 50% 확률로 성공합니다."
+          }
+        ],
+        [
+          {
+            "text": "성공 시 방 안의 보상이 4배가 되며, 잠시 동안 사용할 수 없습니다."
+          }
+        ],
+        [
+          {
+            "text": "실패 시 이번 스테이지 동안 "
+          },
+          {
+            "text": "공격력 배율이 10~50% 감소합니다. (합연산 누적)"
+          }
+        ],
+        [
+          {
+            "text": "실패가 3번 누적되면 잠시 동안 사용할 수 없습니다."
+          }
+        ],
+        [
+          {
+            "text": "한 번에 40% 이상 감소하면 이번 스테이지 동안 사용할 수 없습니다."
+          }
+        ],
+        [
+          {
+            "text": "누적 감소율이 50%를 넘으면 아이템이 제거되며 "
+          },
+          {
+            "text": "행운이 영구적으로 10 감소합니다."
+          }
+        ]
+      ],
+      "itemSources": [
+        "content/items.xml",
+        "astro/collectibles/customs/leverage.lua"
       ]
     }
   ]

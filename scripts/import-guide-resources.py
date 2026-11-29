@@ -149,6 +149,7 @@ for key, after in items.items():
             label = '빨간 하트 회복' if field == 'hearts' else '소울 하트 지급'
             lines.append(f'획득 시 {label}: {float(b or 0)/2:g} → {float(a or 0)/2:g}칸입니다.')
         elif field == 'bombs': lines.append(f'획득 시 폭탄 지급량: {b or 0} → {a or 0}개입니다.')
+        elif field == 'keys': lines.append(f'획득 시 열쇠 지급량: {b or 0} → {a or 0}개입니다.')
         else: raise ValueError(('Unreviewed field', field, key))
     group_rules(entry, '가격·충전·획득 설정', lines, 'resources/items.xml')
     snapshot['itemAttributes'].append({'kind': key[0], 'number': number, 'entry': entry['id'], 'changes': changes})

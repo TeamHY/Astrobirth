@@ -23,12 +23,12 @@
   <div class="sidebar-bottom">
     <a href="https://www.youtube.com/user/afreecaBJHY/" target="_blank" rel="noopener noreferrer">헌영 유튜브</a>
     <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2492350811" target="_blank" rel="noopener noreferrer">대결 모드 워크숍</a>
-    <div class="version"><strong>Astrobirth v1.398</strong><br>설명 확인 2026-11-23<br>Astro-Items 기반</div>
+    <div class="version"><strong>Astrobirth v1.401</strong><br>설명 확인 2026-11-30<br>Astro-Items 기반</div>
   </div>
 </aside>
 <div class="shell">
   <!-- Agent reference: repository https://github.com/TeamHY/Astrobirth -->
-  <header class="topbar"><span>시청자 가이드 / 전체 규칙</span><span class="topbar-version">v1.398</span></header>
+  <header class="topbar"><span>시청자 가이드 / 전체 규칙</span><span class="topbar-version">v1.401</span></header>
   <main id="main">
     <section class="hero" id="overview" aria-labelledby="page-title"><p class="eyebrow">Astrobirth 대결</p><h1 id="page-title">전체 규칙</h1><p class="hero-copy">금지 목록, 방·층 구성, 피격과 보상, 적의 수치, 소비 아이템과 배열의 세부 변경사항을 정리했습니다. 개별 아이템과 캐릭터는 아이템 가이드·캐릭터 가이드에서 확인할 수 있습니다.</p></section>
 <nav class="chapter-toc" aria-label="전체 규칙 목차"><p class="toc-label">이 페이지 목차</p><div class="section-nav"><a href="#ban-rules"><span class="nav-number" aria-hidden="true">01</span>등장 제한과 누적 밴</a><a href="#room-rules"><span class="nav-number" aria-hidden="true">02</span>방의 보상과 기계</a><a href="#stage-rules"><span class="nav-number" aria-hidden="true">03</span>층 진행과 적 배치</a><a href="#combat-rules"><span class="nav-number" aria-hidden="true">04</span>피격과 주요 보스전</a><a href="#consumable-rules"><span class="nav-number" aria-hidden="true">05</span>카드와 알약</a><a href="#common-player-rules"><span class="nav-number" aria-hidden="true">06</span>플레이어 공통 설정</a><a href="#greed-rules"><span class="nav-number" aria-hidden="true">07</span>탐욕 모드 보상</a><a href="#resource-settings"><span class="nav-number" aria-hidden="true">08</span>수치·배열 설정</a><a href="#display-rules"><span class="nav-number" aria-hidden="true">09</span>표시·연출과 연동</a><a href="#entity-balance"><span class="nav-number" aria-hidden="true">10</span>보스·적·패밀리어 밸런스</a></div></nav>
@@ -39,35 +39,35 @@
   "sources": [
     {
       "repository": "Astrobirth",
-      "commit": "b917194b24401214dc67510748335c3eab88cd32",
+      "commit": "02b31e7c07ff496d1ec1d15ae851e6e7620d9924",
       "path": "astro-fight/ban.lua",
-      "url": "https://github.com/TeamHY/Astrobirth/blob/b917194b24401214dc67510748335c3eab88cd32/astro-fight/ban.lua"
+      "url": "https://github.com/TeamHY/Astrobirth/blob/02b31e7c07ff496d1ec1d15ae851e6e7620d9924/astro-fight/ban.lua"
     }
   ]
 }
 -->
-</div></details><details class="entry" id="latter-stage-bans" data-keywords=""><summary><span class="entry-title-row"><span class="entry-title">후반 구간의 소지품 제거 목록</span><a class="permalink" href="#latter-stage-bans" aria-label="후반 구간의 소지품 제거 목록 고유 링크" title="이 설명의 고유 링크"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 13a5 5 0 0 0 7.1 0l3-3a5 5 0 0 0-7.1-7.1l-1.7 1.7M14 11a5 5 0 0 0-7.1 0l-3 3a5 5 0 0 0 7.1 7.1l1.7-1.7"/></svg></a></span></summary><div class="entry-body"><p>허쉬 구간부터, 또는 Corpse 계열 구간에서는 아래 아이템과 장신구를 제거합니다. 해당 구간의 새 층에 들어갈 때 이미 가진 아이템을 모두 제거하고 풀에서도 제외합니다. 후반에 다시 획득해도 즉시 제거합니다.</p><ul class="rule-list"><li>엄청 쉬움 모드를 소지해도 이 제거 목록의 적용을 면제하지 않습니다. 체력 제한 완화와는 별도 규칙입니다.</li><li>일반 자궁 I·II는 그 자체만으로 후반 판정에 포함하지 않습니다. Corpse는 해당 층 형태인 경우 자궁 I·II에 대응하는 단계부터 후반으로 판정합니다.</li><li>장신구 제거는 일반·황금·흡수 상태의 소지 여부를 확인해 제거를 시도합니다. 아이템은 같은 종류의 모든 복사본을 제거합니다.</li><li>동일 종류 장신구의 제거는 최대 3번 시도합니다. 여러 번 흡수한 경우를 아이템 복사본의 일괄 제거와 동일하게 보장하는 처리는 아닙니다.</li></ul><section class="effect-group"><h3>아이템 33종</h3><ul class="rule-list"><li>1up!</li><li>두유</li><li>아몬드 우유</li><li>태양</li><li>과일 케이크</li><li>고스트 페퍼</li><li>버즈아이</li><li>나침반</li><li>글리치 왕관</li><li>보물 지도</li><li>파란 지도</li><li>수정구슬</li><li>탐험가 모자</li><li>베들레헴의 별</li><li>수성</li><li>아이작의 심장</li><li>빛나는 모래시계</li><li>지구</li><li>황산</li><li>마법의 피부</li><li>아이작의 액자</li><li>불경스런 망토</li><li>스태프 오브 아인즈 울 고운</li><li>엔토마 바실리사 제타</li><li>카인의 비밀 주머니</li><li>베들레헴의 한별</li><li>태양의 서</li><li>초 수성</li><li>쉬움 모드</li><li>초 태양</li><li>더 로스트의 액자</li><li>더 로스트의 액자?</li><li>혜성</li></ul></section><section class="effect-group"><h3>장신구 3종</h3><ul class="rule-list"><li>카인의 오른쪽 눈</li><li>바포메트의 인장</li><li>나무 십자가</li></ul></section><div class="entry-links"><a class="related-link" href="./index.html#health-limit">입문 Q&amp;A · 체력 상한 <span aria-hidden="true">↗</span></a></div>
+</div></details><details class="entry" id="latter-stage-bans" data-keywords=""><summary><span class="entry-title-row"><span class="entry-title">후반 구간의 소지품 제거 목록</span><a class="permalink" href="#latter-stage-bans" aria-label="후반 구간의 소지품 제거 목록 고유 링크" title="이 설명의 고유 링크"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 13a5 5 0 0 0 7.1 0l3-3a5 5 0 0 0-7.1-7.1l-1.7 1.7M14 11a5 5 0 0 0-7.1 0l-3 3a5 5 0 0 0 7.1 7.1l1.7-1.7"/></svg></a></span></summary><div class="entry-body"><p>허쉬 구간부터, 또는 Corpse 계열 구간에서는 아래 아이템과 장신구를 제거합니다. 해당 구간의 새 층에 들어갈 때 이미 가진 아이템을 모두 제거하고 풀에서도 제외합니다. 후반에 다시 획득해도 즉시 제거합니다.</p><ul class="rule-list"><li>엄청 쉬움 모드를 소지해도 이 제거 목록의 적용을 면제하지 않습니다. 체력 제한 완화와는 별도 규칙입니다.</li><li>일반 자궁 I·II는 그 자체만으로 후반 판정에 포함하지 않습니다. Corpse는 해당 층 형태인 경우 자궁 I·II에 대응하는 단계부터 후반으로 판정합니다.</li><li>장신구 제거는 일반·황금·흡수 상태의 소지 여부를 확인해 제거를 시도합니다. 아이템은 같은 종류의 모든 복사본을 제거합니다.</li><li>동일 종류 장신구의 제거는 최대 3번 시도합니다. 여러 번 흡수한 경우를 아이템 복사본의 일괄 제거와 동일하게 보장하는 처리는 아닙니다.</li></ul><section class="effect-group"><h3>아이템 34종</h3><ul class="rule-list"><li>1up!</li><li>두유</li><li>아몬드 우유</li><li>태양</li><li>과일 케이크</li><li>고스트 페퍼</li><li>버즈아이</li><li>나침반</li><li>글리치 왕관</li><li>보물 지도</li><li>파란 지도</li><li>수정구슬</li><li>탐험가 모자</li><li>베들레헴의 별</li><li>수성</li><li>아이작의 심장</li><li>빛나는 모래시계</li><li>지구</li><li>황산</li><li>마법의 피부</li><li>드림캐쳐</li><li>아이작의 액자</li><li>불경스런 망토</li><li>스태프 오브 아인즈 울 고운</li><li>엔토마 바실리사 제타</li><li>카인의 비밀 주머니</li><li>베들레헴의 한별</li><li>태양의 서</li><li>초 수성</li><li>쉬움 모드</li><li>초 태양</li><li>더 로스트의 액자</li><li>더 로스트의 액자?</li><li>혜성</li></ul></section><section class="effect-group"><h3>장신구 3종</h3><ul class="rule-list"><li>카인의 오른쪽 눈</li><li>바포메트의 인장</li><li>나무 십자가</li></ul></section><div class="entry-links"><a class="related-link" href="./index.html#health-limit">입문 Q&amp;A · 체력 상한 <span aria-hidden="true">↗</span></a></div>
 <!-- Agent reference material
 {
   "entry": "latter-stage-bans",
   "sources": [
     {
       "repository": "Astrobirth",
-      "commit": "b917194b24401214dc67510748335c3eab88cd32",
+      "commit": "02b31e7c07ff496d1ec1d15ae851e6e7620d9924",
       "path": "astro-fight/ban.lua",
-      "url": "https://github.com/TeamHY/Astrobirth/blob/b917194b24401214dc67510748335c3eab88cd32/astro-fight/ban.lua"
+      "url": "https://github.com/TeamHY/Astrobirth/blob/02b31e7c07ff496d1ec1d15ae851e6e7620d9924/astro-fight/ban.lua"
     },
     {
       "repository": "Astro-Items",
-      "commit": "6c848aa371c9f9ca2faa8bac8988397e932b1dbf",
+      "commit": "4b17dcbdda521ef29b059250844420ddb6046c14",
       "path": "astro/ban.lua",
-      "url": "https://github.com/TeamHY/Astro-Items/blob/6c848aa371c9f9ca2faa8bac8988397e932b1dbf/astro/ban.lua"
+      "url": "https://github.com/TeamHY/Astro-Items/blob/4b17dcbdda521ef29b059250844420ddb6046c14/astro/ban.lua"
     },
     {
       "repository": "Astro-Items",
-      "commit": "6c848aa371c9f9ca2faa8bac8988397e932b1dbf",
+      "commit": "4b17dcbdda521ef29b059250844420ddb6046c14",
       "path": "astro/utils/init.lua",
-      "url": "https://github.com/TeamHY/Astro-Items/blob/6c848aa371c9f9ca2faa8bac8988397e932b1dbf/astro/utils/init.lua"
+      "url": "https://github.com/TeamHY/Astro-Items/blob/4b17dcbdda521ef29b059250844420ddb6046c14/astro/utils/init.lua"
     }
   ]
 }
@@ -79,35 +79,35 @@
   "sources": [
     {
       "repository": "Astrobirth",
-      "commit": "b917194b24401214dc67510748335c3eab88cd32",
+      "commit": "02b31e7c07ff496d1ec1d15ae851e6e7620d9924",
       "path": "astro-fight/next-ban.lua",
-      "url": "https://github.com/TeamHY/Astrobirth/blob/b917194b24401214dc67510748335c3eab88cd32/astro-fight/next-ban.lua"
+      "url": "https://github.com/TeamHY/Astrobirth/blob/02b31e7c07ff496d1ec1d15ae851e6e7620d9924/astro-fight/next-ban.lua"
     },
     {
       "repository": "Astrobirth",
-      "commit": "b917194b24401214dc67510748335c3eab88cd32",
+      "commit": "02b31e7c07ff496d1ec1d15ae851e6e7620d9924",
       "path": "astro-fight/entities/ban-beggar.lua",
-      "url": "https://github.com/TeamHY/Astrobirth/blob/b917194b24401214dc67510748335c3eab88cd32/astro-fight/entities/ban-beggar.lua"
+      "url": "https://github.com/TeamHY/Astrobirth/blob/02b31e7c07ff496d1ec1d15ae851e6e7620d9924/astro-fight/entities/ban-beggar.lua"
     }
   ]
 }
 -->
-</div></details></section><section class="guide-section" id="room-rules" aria-labelledby="heading-room-rules"><div class="section-heading"><span class="section-index">02</span><h2 id="heading-room-rules">방의 보상과 기계</h2><p>선택 묶음 · 방별 보상 · 거지</p></div><details class="entry" id="choice-details" data-keywords=""><summary><span class="entry-title-row"><span class="entry-title">선택 묶음과 등장 퀄리티</span><a class="permalink" href="#choice-details" aria-label="선택 묶음과 등장 퀄리티 고유 링크" title="이 설명의 고유 링크"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 13a5 5 0 0 0 7.1 0l3-3a5 5 0 0 0-7.1-7.1l-1.7 1.7M14 11a5 5 0 0 0-7.1 0l-3 3a5 5 0 0 0 7.1 7.1l1.7-1.7"/></svg></a></span></summary><div class="entry-body"><p>특정 방에 처음 들어갈 때 바닥에 놓인 아이템을 하나의 선택 묶음으로 바꿉니다. 묶음에서 하나를 획득하면 나머지는 사라집니다. 아이템을 다시 뽑는 과정에는 방 종류와 층에 따른 퀄리티 제한도 적용합니다.</p><ul class="rule-list"><li>선택 묶음 대상은 미니보스방, 블랙마켓, 울트라 비밀방, 악마방, 천체관, 도전방, 보물방, 주사위방, 비밀방, 일급비밀방, 저주방입니다. 처음 입장해 생성된 받침대에 적용합니다.</li><li>주사위방에는 열쇠 거지 배열의 추가 아이템 2개를 같은 선택 묶음으로 생성합니다.</li><li>대체 루트 첫 보물방에는 일반 첫 보물방의 퀄리티 0·1 재추첨을 적용하지 않습니다. 첫 층 악마방·비밀방의 퀄리티 4 재추첨은 루트 형태를 구분하지 않습니다.</li><li>첫 층에서는 1up!이 선택되면 방 종류와 루트에 관계없이 다시 뽑습니다.</li></ul><table class="reward-table"><caption>아이템 퀄리티 재추첨 조건</caption><thead><tr><th scope="col">방·조건</th><th scope="col">다시 뽑는 퀄리티</th></tr></thead><tbody><tr><th scope="row">저주방 · 모든 층</th><td>퀄리티 4</td></tr><tr><th scope="row">울트라 비밀방 · 모든 층</th><td>퀄리티 0·1·2</td></tr><tr><th scope="row">일반 루트 첫 층 보물방</th><td>퀄리티 0·1</td></tr><tr><th scope="row">첫 층 악마방·비밀방</th><td>퀄리티 4</td></tr><tr><th scope="row">첫 층 · 모든 방</th><td>1up!(퀄리티와 무관)</td></tr></tbody></table><div class="entry-links"><a class="related-link" href="./index.html#choice">입문 Q&amp;A · 하나만 획득하는 아이템 <span aria-hidden="true">↗</span></a><a class="related-link" href="./index.html#first-treasure">입문 Q&amp;A · 첫 보물방 보정 <span aria-hidden="true">↗</span></a></div>
+</div></details></section><section class="guide-section" id="room-rules" aria-labelledby="heading-room-rules"><div class="section-heading"><span class="section-index">02</span><h2 id="heading-room-rules">방의 보상과 기계</h2><p>선택 묶음 · 방별 보상 · 거지</p></div><details class="entry" id="choice-details" data-keywords=""><summary><span class="entry-title-row"><span class="entry-title">선택 묶음과 등장 퀄리티</span><a class="permalink" href="#choice-details" aria-label="선택 묶음과 등장 퀄리티 고유 링크" title="이 설명의 고유 링크"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 13a5 5 0 0 0 7.1 0l3-3a5 5 0 0 0-7.1-7.1l-1.7 1.7M14 11a5 5 0 0 0-7.1 0l-3 3a5 5 0 0 0 7.1 7.1l1.7-1.7"/></svg></a></span></summary><div class="entry-body"><p>특정 방에 처음 들어갈 때 바닥에 놓인 아이템을 하나의 선택 묶음으로 바꿉니다. 묶음에서 하나를 획득하면 나머지는 사라집니다. 아이템을 다시 뽑는 과정에는 방 종류와 층에 따른 퀄리티 제한도 적용합니다.</p><ul class="rule-list"><li>선택 묶음 대상은 미니보스방, 블랙마켓, 울트라 비밀방, 악마방, 천체관, 도전방, 보물방, 주사위방, 비밀방, 일급비밀방, 저주방입니다. 처음 입장해 생성된 받침대에 적용합니다.</li><li>주사위방에는 열쇠 거지 배열의 추가 아이템 2개를 같은 선택 묶음으로 생성합니다.</li><li>대체 루트 첫 보물방에는 일반 첫 보물방의 퀄리티 0·1 재추첨을 적용하지 않습니다. 첫 층 악마방·비밀방의 퀄리티 4 재추첨은 루트 형태를 구분하지 않습니다.</li><li>첫 층에서는 1up!이나 달러가 선택되면 방 종류와 루트에 관계없이 다시 뽑습니다.</li></ul><table class="reward-table"><caption>아이템 퀄리티 재추첨 조건</caption><thead><tr><th scope="col">방·조건</th><th scope="col">다시 뽑는 퀄리티</th></tr></thead><tbody><tr><th scope="row">저주방 · 모든 층</th><td>퀄리티 4</td></tr><tr><th scope="row">울트라 비밀방 · 모든 층</th><td>퀄리티 0·1·2</td></tr><tr><th scope="row">일반 루트 첫 층 보물방</th><td>퀄리티 0·1</td></tr><tr><th scope="row">첫 층 악마방·비밀방</th><td>퀄리티 4</td></tr><tr><th scope="row">첫 층 · 모든 방</th><td>1up!·달러(퀄리티와 무관)</td></tr></tbody></table><div class="entry-links"><a class="related-link" href="./index.html#choice">입문 Q&amp;A · 하나만 획득하는 아이템 <span aria-hidden="true">↗</span></a><a class="related-link" href="./index.html#first-treasure">입문 Q&amp;A · 첫 보물방 보정 <span aria-hidden="true">↗</span></a></div>
 <!-- Agent reference material
 {
   "entry": "choice-details",
   "sources": [
     {
       "repository": "Astrobirth",
-      "commit": "b917194b24401214dc67510748335c3eab88cd32",
+      "commit": "02b31e7c07ff496d1ec1d15ae851e6e7620d9924",
       "path": "astro-fight/rooms/init.lua",
-      "url": "https://github.com/TeamHY/Astrobirth/blob/b917194b24401214dc67510748335c3eab88cd32/astro-fight/rooms/init.lua"
+      "url": "https://github.com/TeamHY/Astrobirth/blob/02b31e7c07ff496d1ec1d15ae851e6e7620d9924/astro-fight/rooms/init.lua"
     },
     {
       "repository": "Astrobirth",
-      "commit": "b917194b24401214dc67510748335c3eab88cd32",
+      "commit": "02b31e7c07ff496d1ec1d15ae851e6e7620d9924",
       "path": "astro-fight/1stage-quality.lua",
-      "url": "https://github.com/TeamHY/Astrobirth/blob/b917194b24401214dc67510748335c3eab88cd32/astro-fight/1stage-quality.lua"
+      "url": "https://github.com/TeamHY/Astrobirth/blob/02b31e7c07ff496d1ec1d15ae851e6e7620d9924/astro-fight/1stage-quality.lua"
     }
   ]
 }
@@ -119,15 +119,15 @@
   "sources": [
     {
       "repository": "Astrobirth",
-      "commit": "b917194b24401214dc67510748335c3eab88cd32",
+      "commit": "02b31e7c07ff496d1ec1d15ae851e6e7620d9924",
       "path": "astro-fight/rooms/init.lua",
-      "url": "https://github.com/TeamHY/Astrobirth/blob/b917194b24401214dc67510748335c3eab88cd32/astro-fight/rooms/init.lua"
+      "url": "https://github.com/TeamHY/Astrobirth/blob/02b31e7c07ff496d1ec1d15ae851e6e7620d9924/astro-fight/rooms/init.lua"
     },
     {
       "repository": "Astro-Items",
-      "commit": "6c848aa371c9f9ca2faa8bac8988397e932b1dbf",
+      "commit": "4b17dcbdda521ef29b059250844420ddb6046c14",
       "path": "astro/room.lua",
-      "url": "https://github.com/TeamHY/Astro-Items/blob/6c848aa371c9f9ca2faa8bac8988397e932b1dbf/astro/room.lua"
+      "url": "https://github.com/TeamHY/Astro-Items/blob/4b17dcbdda521ef29b059250844420ddb6046c14/astro/room.lua"
     }
   ]
 }
@@ -139,33 +139,33 @@
   "sources": [
     {
       "repository": "Astrobirth",
-      "commit": "b917194b24401214dc67510748335c3eab88cd32",
+      "commit": "02b31e7c07ff496d1ec1d15ae851e6e7620d9924",
       "path": "astro-fight/entities/restock-machine.lua",
-      "url": "https://github.com/TeamHY/Astrobirth/blob/b917194b24401214dc67510748335c3eab88cd32/astro-fight/entities/restock-machine.lua"
+      "url": "https://github.com/TeamHY/Astrobirth/blob/02b31e7c07ff496d1ec1d15ae851e6e7620d9924/astro-fight/entities/restock-machine.lua"
     },
     {
       "repository": "Astrobirth",
-      "commit": "b917194b24401214dc67510748335c3eab88cd32",
+      "commit": "02b31e7c07ff496d1ec1d15ae851e6e7620d9924",
       "path": "astro-fight/rooms/init.lua",
-      "url": "https://github.com/TeamHY/Astrobirth/blob/b917194b24401214dc67510748335c3eab88cd32/astro-fight/rooms/init.lua"
+      "url": "https://github.com/TeamHY/Astrobirth/blob/02b31e7c07ff496d1ec1d15ae851e6e7620d9924/astro-fight/rooms/init.lua"
     },
     {
       "repository": "Astro-Items",
-      "commit": "6c848aa371c9f9ca2faa8bac8988397e932b1dbf",
+      "commit": "4b17dcbdda521ef29b059250844420ddb6046c14",
       "path": "astro/entities/glitched-machine.lua",
-      "url": "https://github.com/TeamHY/Astro-Items/blob/6c848aa371c9f9ca2faa8bac8988397e932b1dbf/astro/entities/glitched-machine.lua"
+      "url": "https://github.com/TeamHY/Astro-Items/blob/4b17dcbdda521ef29b059250844420ddb6046c14/astro/entities/glitched-machine.lua"
     },
     {
       "repository": "Astro-Items",
-      "commit": "6c848aa371c9f9ca2faa8bac8988397e932b1dbf",
+      "commit": "4b17dcbdda521ef29b059250844420ddb6046c14",
       "path": "astro/entities/semi-glitched-machine.lua",
-      "url": "https://github.com/TeamHY/Astro-Items/blob/6c848aa371c9f9ca2faa8bac8988397e932b1dbf/astro/entities/semi-glitched-machine.lua"
+      "url": "https://github.com/TeamHY/Astro-Items/blob/4b17dcbdda521ef29b059250844420ddb6046c14/astro/entities/semi-glitched-machine.lua"
     },
     {
       "repository": "Astro-Items",
-      "commit": "6c848aa371c9f9ca2faa8bac8988397e932b1dbf",
+      "commit": "4b17dcbdda521ef29b059250844420ddb6046c14",
       "path": "astro/entities/astro-crane-game.lua",
-      "url": "https://github.com/TeamHY/Astro-Items/blob/6c848aa371c9f9ca2faa8bac8988397e932b1dbf/astro/entities/astro-crane-game.lua"
+      "url": "https://github.com/TeamHY/Astro-Items/blob/4b17dcbdda521ef29b059250844420ddb6046c14/astro/entities/astro-crane-game.lua"
     }
   ]
 }
@@ -177,15 +177,15 @@
   "sources": [
     {
       "repository": "Astro-Items",
-      "commit": "6c848aa371c9f9ca2faa8bac8988397e932b1dbf",
+      "commit": "4b17dcbdda521ef29b059250844420ddb6046c14",
       "path": "astro/entities/planetarium-beggar.lua",
-      "url": "https://github.com/TeamHY/Astro-Items/blob/6c848aa371c9f9ca2faa8bac8988397e932b1dbf/astro/entities/planetarium-beggar.lua"
+      "url": "https://github.com/TeamHY/Astro-Items/blob/4b17dcbdda521ef29b059250844420ddb6046c14/astro/entities/planetarium-beggar.lua"
     },
     {
       "repository": "Astro-Items",
-      "commit": "6c848aa371c9f9ca2faa8bac8988397e932b1dbf",
+      "commit": "4b17dcbdda521ef29b059250844420ddb6046c14",
       "path": "astro/entities/lava-beggar.lua",
-      "url": "https://github.com/TeamHY/Astro-Items/blob/6c848aa371c9f9ca2faa8bac8988397e932b1dbf/astro/entities/lava-beggar.lua"
+      "url": "https://github.com/TeamHY/Astro-Items/blob/4b17dcbdda521ef29b059250844420ddb6046c14/astro/entities/lava-beggar.lua"
     }
   ]
 }
@@ -197,9 +197,9 @@
   "sources": [
     {
       "repository": "Astrobirth",
-      "commit": "b917194b24401214dc67510748335c3eab88cd32",
+      "commit": "02b31e7c07ff496d1ec1d15ae851e6e7620d9924",
       "path": "astro-fight/rooms/chest-room.lua",
-      "url": "https://github.com/TeamHY/Astrobirth/blob/b917194b24401214dc67510748335c3eab88cd32/astro-fight/rooms/chest-room.lua"
+      "url": "https://github.com/TeamHY/Astrobirth/blob/02b31e7c07ff496d1ec1d15ae851e6e7620d9924/astro-fight/rooms/chest-room.lua"
     }
   ]
 }
@@ -211,15 +211,15 @@
   "sources": [
     {
       "repository": "Astrobirth",
-      "commit": "b917194b24401214dc67510748335c3eab88cd32",
+      "commit": "02b31e7c07ff496d1ec1d15ae851e6e7620d9924",
       "path": "astro-fight/rooms/init.lua",
-      "url": "https://github.com/TeamHY/Astrobirth/blob/b917194b24401214dc67510748335c3eab88cd32/astro-fight/rooms/init.lua"
+      "url": "https://github.com/TeamHY/Astrobirth/blob/02b31e7c07ff496d1ec1d15ae851e6e7620d9924/astro-fight/rooms/init.lua"
     },
     {
       "repository": "Astro-Items",
-      "commit": "6c848aa371c9f9ca2faa8bac8988397e932b1dbf",
+      "commit": "4b17dcbdda521ef29b059250844420ddb6046c14",
       "path": "astro/entities/statue.lua",
-      "url": "https://github.com/TeamHY/Astro-Items/blob/6c848aa371c9f9ca2faa8bac8988397e932b1dbf/astro/entities/statue.lua"
+      "url": "https://github.com/TeamHY/Astro-Items/blob/4b17dcbdda521ef29b059250844420ddb6046c14/astro/entities/statue.lua"
     }
   ]
 }
@@ -231,21 +231,21 @@
   "sources": [
     {
       "repository": "Astrobirth",
-      "commit": "b917194b24401214dc67510748335c3eab88cd32",
+      "commit": "02b31e7c07ff496d1ec1d15ae851e6e7620d9924",
       "path": "astro-fight/entities/shortcut-portal.lua",
-      "url": "https://github.com/TeamHY/Astrobirth/blob/b917194b24401214dc67510748335c3eab88cd32/astro-fight/entities/shortcut-portal.lua"
+      "url": "https://github.com/TeamHY/Astrobirth/blob/02b31e7c07ff496d1ec1d15ae851e6e7620d9924/astro-fight/entities/shortcut-portal.lua"
     },
     {
       "repository": "Astrobirth",
-      "commit": "b917194b24401214dc67510748335c3eab88cd32",
+      "commit": "02b31e7c07ff496d1ec1d15ae851e6e7620d9924",
       "path": "astro-fight/rooms/void-portal.lua",
-      "url": "https://github.com/TeamHY/Astrobirth/blob/b917194b24401214dc67510748335c3eab88cd32/astro-fight/rooms/void-portal.lua"
+      "url": "https://github.com/TeamHY/Astrobirth/blob/02b31e7c07ff496d1ec1d15ae851e6e7620d9924/astro-fight/rooms/void-portal.lua"
     },
     {
       "repository": "Astrobirth",
-      "commit": "b917194b24401214dc67510748335c3eab88cd32",
+      "commit": "02b31e7c07ff496d1ec1d15ae851e6e7620d9924",
       "path": "astro-fight/collectibles/vanillas/card-reading.lua",
-      "url": "https://github.com/TeamHY/Astrobirth/blob/b917194b24401214dc67510748335c3eab88cd32/astro-fight/collectibles/vanillas/card-reading.lua"
+      "url": "https://github.com/TeamHY/Astrobirth/blob/02b31e7c07ff496d1ec1d15ae851e6e7620d9924/astro-fight/collectibles/vanillas/card-reading.lua"
     }
   ]
 }
@@ -257,21 +257,21 @@
   "sources": [
     {
       "repository": "Astrobirth",
-      "commit": "b917194b24401214dc67510748335c3eab88cd32",
+      "commit": "02b31e7c07ff496d1ec1d15ae851e6e7620d9924",
       "path": "astro-fight/rooms/init.lua",
-      "url": "https://github.com/TeamHY/Astrobirth/blob/b917194b24401214dc67510748335c3eab88cd32/astro-fight/rooms/init.lua"
+      "url": "https://github.com/TeamHY/Astrobirth/blob/02b31e7c07ff496d1ec1d15ae851e6e7620d9924/astro-fight/rooms/init.lua"
     },
     {
       "repository": "Astrobirth",
-      "commit": "b917194b24401214dc67510748335c3eab88cd32",
+      "commit": "02b31e7c07ff496d1ec1d15ae851e6e7620d9924",
       "path": "astro-fight/rooms/death-certificate-room.lua",
-      "url": "https://github.com/TeamHY/Astrobirth/blob/b917194b24401214dc67510748335c3eab88cd32/astro-fight/rooms/death-certificate-room.lua"
+      "url": "https://github.com/TeamHY/Astrobirth/blob/02b31e7c07ff496d1ec1d15ae851e6e7620d9924/astro-fight/rooms/death-certificate-room.lua"
     },
     {
       "repository": "Astro-Items",
-      "commit": "6c848aa371c9f9ca2faa8bac8988397e932b1dbf",
+      "commit": "4b17dcbdda521ef29b059250844420ddb6046c14",
       "path": "astro/room.lua",
-      "url": "https://github.com/TeamHY/Astro-Items/blob/6c848aa371c9f9ca2faa8bac8988397e932b1dbf/astro/room.lua"
+      "url": "https://github.com/TeamHY/Astro-Items/blob/4b17dcbdda521ef29b059250844420ddb6046c14/astro/room.lua"
     }
   ]
 }
@@ -283,9 +283,9 @@
   "sources": [
     {
       "repository": "Astrobirth",
-      "commit": "b917194b24401214dc67510748335c3eab88cd32",
+      "commit": "02b31e7c07ff496d1ec1d15ae851e6e7620d9924",
       "path": "astro-fight/stage.lua",
-      "url": "https://github.com/TeamHY/Astrobirth/blob/b917194b24401214dc67510748335c3eab88cd32/astro-fight/stage.lua"
+      "url": "https://github.com/TeamHY/Astrobirth/blob/02b31e7c07ff496d1ec1d15ae851e6e7620d9924/astro-fight/stage.lua"
     }
   ]
 }
@@ -297,9 +297,9 @@
   "sources": [
     {
       "repository": "Astrobirth",
-      "commit": "b917194b24401214dc67510748335c3eab88cd32",
+      "commit": "02b31e7c07ff496d1ec1d15ae851e6e7620d9924",
       "path": "astro-fight/init.lua",
-      "url": "https://github.com/TeamHY/Astrobirth/blob/b917194b24401214dc67510748335c3eab88cd32/astro-fight/init.lua"
+      "url": "https://github.com/TeamHY/Astrobirth/blob/02b31e7c07ff496d1ec1d15ae851e6e7620d9924/astro-fight/init.lua"
     }
   ]
 }
@@ -311,9 +311,9 @@
   "sources": [
     {
       "repository": "Astrobirth",
-      "commit": "b917194b24401214dc67510748335c3eab88cd32",
+      "commit": "02b31e7c07ff496d1ec1d15ae851e6e7620d9924",
       "path": "astro-fight/stage.lua",
-      "url": "https://github.com/TeamHY/Astrobirth/blob/b917194b24401214dc67510748335c3eab88cd32/astro-fight/stage.lua"
+      "url": "https://github.com/TeamHY/Astrobirth/blob/02b31e7c07ff496d1ec1d15ae851e6e7620d9924/astro-fight/stage.lua"
     }
   ]
 }
@@ -325,9 +325,9 @@
   "sources": [
     {
       "repository": "Astrobirth",
-      "commit": "b917194b24401214dc67510748335c3eab88cd32",
+      "commit": "02b31e7c07ff496d1ec1d15ae851e6e7620d9924",
       "path": "astro-fight/stage.lua",
-      "url": "https://github.com/TeamHY/Astrobirth/blob/b917194b24401214dc67510748335c3eab88cd32/astro-fight/stage.lua"
+      "url": "https://github.com/TeamHY/Astrobirth/blob/02b31e7c07ff496d1ec1d15ae851e6e7620d9924/astro-fight/stage.lua"
     }
   ],
   "references": [
@@ -345,41 +345,41 @@
   "sources": [
     {
       "repository": "Astrobirth",
-      "commit": "b917194b24401214dc67510748335c3eab88cd32",
+      "commit": "02b31e7c07ff496d1ec1d15ae851e6e7620d9924",
       "path": "astro-fight/rooms/room-boss.lua",
-      "url": "https://github.com/TeamHY/Astrobirth/blob/b917194b24401214dc67510748335c3eab88cd32/astro-fight/rooms/room-boss.lua"
+      "url": "https://github.com/TeamHY/Astrobirth/blob/02b31e7c07ff496d1ec1d15ae851e6e7620d9924/astro-fight/rooms/room-boss.lua"
     },
     {
       "repository": "Astrobirth",
-      "commit": "b917194b24401214dc67510748335c3eab88cd32",
+      "commit": "02b31e7c07ff496d1ec1d15ae851e6e7620d9924",
       "path": "resources/entities2.xml",
-      "url": "https://github.com/TeamHY/Astrobirth/blob/b917194b24401214dc67510748335c3eab88cd32/resources/entities2.xml"
+      "url": "https://github.com/TeamHY/Astrobirth/blob/02b31e7c07ff496d1ec1d15ae851e6e7620d9924/resources/entities2.xml"
     }
   ]
 }
 -->
-</div></details></section><section class="guide-section" id="combat-rules" aria-labelledby="heading-combat-rules"><div class="section-heading"><span class="section-index">04</span><h2 id="heading-combat-rules">피격과 주요 보스전</h2><p>제거 목록 · 보호막 · 입력 제한</p></div><details class="entry" id="penalty-details" data-keywords=""><summary><span class="entry-title-row"><span class="entry-title">패널티 피격의 전체 제거 목록</span><a class="permalink" href="#penalty-details" aria-label="패널티 피격의 전체 제거 목록 고유 링크" title="이 설명의 고유 링크"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 13a5 5 0 0 0 7.1 0l3-3a5 5 0 0 0-7.1-7.1l-1.7 1.7M14 11a5 5 0 0 0-7.1 0l-3 3a5 5 0 0 0 7.1 7.1l1.7-1.7"/></svg></a></span></summary><div class="entry-body"><p>패널티 제외 또는 빨간 하트 전용 피해가 아닌 피격을 받으면 아래 소지품을 제거합니다. 같은 아이템의 복사본을 여러 개 소지한 경우 모두 제거하며, 그림자의 책은 충전량을 따로 차감합니다.</p><ul class="rule-list"><li>그림자의 책을 주 슬롯·보조 슬롯·포켓 슬롯에 소지한 경우 각 해당 슬롯의 차지를 1씩 줄입니다. 차지가 0 미만으로 내려가지는 않습니다.</li><li>클리어되지 않은 지정 보스방에서 패널티 피격을 받으면 일반 Death’s Head 2마리를 확정 생성합니다. 대상은 엄마 발, 허쉬 구간, Sheol·Cathedral 구간, Chest·Dark Room·메가 사탄 구간, 보이드 구간, 마더와 비스트방입니다.</li><li>지정 보스전 피격으로 추가하는 깨진 하트의 값은 현재 0입니다. 후반 체력 제한의 깨진 하트 증가와 구분합니다.</li><li>올백·낙제 소실, 쉬움 모드·아이작의 심장으로 대체되는 패널티, 로스트 보호막 능력치 감소는 각각 별도 처리를 적용합니다.</li><li>동일 종류 장신구의 제거는 최대 3번 시도합니다. 여러 번 흡수한 경우를 아이템 복사본의 일괄 제거와 동일하게 보장하는 처리는 아닙니다.</li></ul><section class="effect-group"><h3>제거 아이템 22종</h3><ul class="rule-list"><li>천칭자리</li><li>죽은 고양이</li><li>황소자리</li><li>나침반</li><li>보물 지도</li><li>파란 지도</li><li>수정구슬</li><li>탐험가 모자</li><li>정신</li><li>염소 머리</li><li>성찬</li><li>태양</li><li>아이작의 액자</li><li>불경스런 망토</li><li>오메가 321</li><li>더 로스트의 액자</li><li>더 로스트의 액자?</li><li>슈뢰딩거의 고양이</li><li>퍼즐 주사위</li><li>강력한 밑바닥</li><li>황금 사과</li><li>금이빨</li></ul></section><section class="effect-group"><h3>제거 장신구 1종</h3><ul class="rule-list"><li>눈깔사탕</li></ul></section><div class="entry-links"><a class="related-link" href="./index.html#damage-penalty">입문 Q&amp;A · 피격 손실 <span aria-hidden="true">↗</span></a><a class="related-link" href="./index.html#perfection-damage">올백 피격 예외 전체 목록 <span aria-hidden="true">↗</span></a><a class="related-link" href="./items.html#isaacs-heart">아이작의 심장 변경사항 <span aria-hidden="true">↗</span></a><a class="related-link" href="./index.html#ez-mode">쉬움 모드 <span aria-hidden="true">↗</span></a></div>
+</div></details></section><section class="guide-section" id="combat-rules" aria-labelledby="heading-combat-rules"><div class="section-heading"><span class="section-index">04</span><h2 id="heading-combat-rules">피격과 주요 보스전</h2><p>제거 목록 · 보호막 · 입력 제한</p></div><details class="entry" id="penalty-details" data-keywords=""><summary><span class="entry-title-row"><span class="entry-title">패널티 피격의 전체 제거 목록</span><a class="permalink" href="#penalty-details" aria-label="패널티 피격의 전체 제거 목록 고유 링크" title="이 설명의 고유 링크"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 13a5 5 0 0 0 7.1 0l3-3a5 5 0 0 0-7.1-7.1l-1.7 1.7M14 11a5 5 0 0 0-7.1 0l-3 3a5 5 0 0 0 7.1 7.1l1.7-1.7"/></svg></a></span></summary><div class="entry-body"><p>패널티 제외 또는 빨간 하트 전용 피해가 아닌 피격을 받으면 아래 소지품을 제거합니다. 같은 아이템의 복사본을 여러 개 소지한 경우 모두 제거하며, 그림자의 책은 충전량을 따로 차감합니다.</p><ul class="rule-list"><li>그림자의 책을 주 슬롯·보조 슬롯·포켓 슬롯에 소지한 경우 각 해당 슬롯의 차지를 1씩 줄입니다. 차지가 0 미만으로 내려가지는 않습니다.</li><li>클리어되지 않은 지정 보스방에서 패널티 피격을 받으면 일반 Death’s Head 2마리를 확정 생성합니다. 대상은 엄마 발, 허쉬 구간, Sheol·Cathedral 구간, Chest·Dark Room·메가 사탄 구간, 보이드 구간, 마더와 비스트방입니다.</li><li>지정 보스전 피격으로 추가하는 깨진 하트의 값은 현재 0입니다. 후반 체력 제한의 깨진 하트 증가와 구분합니다.</li><li>올백·낙제 소실, 쉬움 모드·아이작의 심장으로 대체되는 패널티, 로스트 보호막 능력치 감소는 각각 별도 처리를 적용합니다.</li><li>동일 종류 장신구의 제거는 최대 3번 시도합니다. 여러 번 흡수한 경우를 아이템 복사본의 일괄 제거와 동일하게 보장하는 처리는 아닙니다.</li></ul><section class="effect-group"><h3>제거 아이템 18종</h3><ul class="rule-list"><li>죽은 고양이</li><li>나침반</li><li>보물 지도</li><li>파란 지도</li><li>수정구슬</li><li>탐험가 모자</li><li>정신</li><li>염소 머리</li><li>성찬</li><li>태양</li><li>아이작의 액자</li><li>불경스런 망토</li><li>더 로스트의 액자</li><li>더 로스트의 액자?</li><li>슈뢰딩거의 고양이</li><li>강력한 밑바닥</li><li>황금 사과</li><li>금이빨</li></ul></section><section class="effect-group"><h3>제거 장신구 1종</h3><ul class="rule-list"><li>눈깔사탕</li></ul></section><div class="entry-links"><a class="related-link" href="./index.html#damage-penalty">입문 Q&amp;A · 피격 손실 <span aria-hidden="true">↗</span></a><a class="related-link" href="./index.html#perfection-damage">올백 피격 예외 전체 목록 <span aria-hidden="true">↗</span></a><a class="related-link" href="./items.html#isaacs-heart">아이작의 심장 변경사항 <span aria-hidden="true">↗</span></a><a class="related-link" href="./index.html#ez-mode">쉬움 모드 <span aria-hidden="true">↗</span></a></div>
 <!-- Agent reference material
 {
   "entry": "penalty-details",
   "sources": [
     {
       "repository": "Astrobirth",
-      "commit": "b917194b24401214dc67510748335c3eab88cd32",
+      "commit": "02b31e7c07ff496d1ec1d15ae851e6e7620d9924",
       "path": "astro-fight/penalty.lua",
-      "url": "https://github.com/TeamHY/Astrobirth/blob/b917194b24401214dc67510748335c3eab88cd32/astro-fight/penalty.lua"
+      "url": "https://github.com/TeamHY/Astrobirth/blob/02b31e7c07ff496d1ec1d15ae851e6e7620d9924/astro-fight/penalty.lua"
     },
     {
       "repository": "Astro-Items",
-      "commit": "6c848aa371c9f9ca2faa8bac8988397e932b1dbf",
+      "commit": "4b17dcbdda521ef29b059250844420ddb6046c14",
       "path": "astro/collectibles/penalty.lua",
-      "url": "https://github.com/TeamHY/Astro-Items/blob/6c848aa371c9f9ca2faa8bac8988397e932b1dbf/astro/collectibles/penalty.lua"
+      "url": "https://github.com/TeamHY/Astro-Items/blob/4b17dcbdda521ef29b059250844420ddb6046c14/astro/collectibles/penalty.lua"
     },
     {
       "repository": "Astro-Items",
-      "commit": "6c848aa371c9f9ca2faa8bac8988397e932b1dbf",
+      "commit": "4b17dcbdda521ef29b059250844420ddb6046c14",
       "path": "astro/callbacks.lua",
-      "url": "https://github.com/TeamHY/Astro-Items/blob/6c848aa371c9f9ca2faa8bac8988397e932b1dbf/astro/callbacks.lua"
+      "url": "https://github.com/TeamHY/Astro-Items/blob/4b17dcbdda521ef29b059250844420ddb6046c14/astro/callbacks.lua"
     }
   ]
 }
@@ -391,15 +391,15 @@
   "sources": [
     {
       "repository": "Astrobirth",
-      "commit": "b917194b24401214dc67510748335c3eab88cd32",
+      "commit": "02b31e7c07ff496d1ec1d15ae851e6e7620d9924",
       "path": "astro-fight/penalty.lua",
-      "url": "https://github.com/TeamHY/Astrobirth/blob/b917194b24401214dc67510748335c3eab88cd32/astro-fight/penalty.lua"
+      "url": "https://github.com/TeamHY/Astrobirth/blob/02b31e7c07ff496d1ec1d15ae851e6e7620d9924/astro-fight/penalty.lua"
     },
     {
       "repository": "Astrobirth",
-      "commit": "b917194b24401214dc67510748335c3eab88cd32",
+      "commit": "02b31e7c07ff496d1ec1d15ae851e6e7620d9924",
       "path": "astro-fight/rooms/init.lua",
-      "url": "https://github.com/TeamHY/Astrobirth/blob/b917194b24401214dc67510748335c3eab88cd32/astro-fight/rooms/init.lua"
+      "url": "https://github.com/TeamHY/Astrobirth/blob/02b31e7c07ff496d1ec1d15ae851e6e7620d9924/astro-fight/rooms/init.lua"
     }
   ]
 }
@@ -411,9 +411,9 @@
   "sources": [
     {
       "repository": "Astrobirth",
-      "commit": "b917194b24401214dc67510748335c3eab88cd32",
+      "commit": "02b31e7c07ff496d1ec1d15ae851e6e7620d9924",
       "path": "astro-fight/entities/init.lua",
-      "url": "https://github.com/TeamHY/Astrobirth/blob/b917194b24401214dc67510748335c3eab88cd32/astro-fight/entities/init.lua"
+      "url": "https://github.com/TeamHY/Astrobirth/blob/02b31e7c07ff496d1ec1d15ae851e6e7620d9924/astro-fight/entities/init.lua"
     }
   ]
 }
@@ -425,9 +425,9 @@
   "sources": [
     {
       "repository": "Astrobirth",
-      "commit": "b917194b24401214dc67510748335c3eab88cd32",
+      "commit": "02b31e7c07ff496d1ec1d15ae851e6e7620d9924",
       "path": "astro-fight/entities/dark-esau.lua",
-      "url": "https://github.com/TeamHY/Astrobirth/blob/b917194b24401214dc67510748335c3eab88cd32/astro-fight/entities/dark-esau.lua"
+      "url": "https://github.com/TeamHY/Astrobirth/blob/02b31e7c07ff496d1ec1d15ae851e6e7620d9924/astro-fight/entities/dark-esau.lua"
     }
   ]
 }
@@ -439,29 +439,29 @@
   "sources": [
     {
       "repository": "Astrobirth",
-      "commit": "b917194b24401214dc67510748335c3eab88cd32",
+      "commit": "02b31e7c07ff496d1ec1d15ae851e6e7620d9924",
       "path": "astro-fight/rooms/init.lua",
-      "url": "https://github.com/TeamHY/Astrobirth/blob/b917194b24401214dc67510748335c3eab88cd32/astro-fight/rooms/init.lua"
+      "url": "https://github.com/TeamHY/Astrobirth/blob/02b31e7c07ff496d1ec1d15ae851e6e7620d9924/astro-fight/rooms/init.lua"
     },
     {
       "repository": "Astro-Items",
-      "commit": "6c848aa371c9f9ca2faa8bac8988397e932b1dbf",
+      "commit": "4b17dcbdda521ef29b059250844420ddb6046c14",
       "path": "astro/room.lua",
-      "url": "https://github.com/TeamHY/Astro-Items/blob/6c848aa371c9f9ca2faa8bac8988397e932b1dbf/astro/room.lua"
+      "url": "https://github.com/TeamHY/Astro-Items/blob/4b17dcbdda521ef29b059250844420ddb6046c14/astro/room.lua"
     }
   ]
 }
 -->
-</div></details><details class="entry" id="pause-details" data-keywords=""><summary><span class="entry-title-row"><span class="entry-title">일시정지와 뒤로 가기 제한</span><a class="permalink" href="#pause-details" aria-label="일시정지와 뒤로 가기 제한 고유 링크" title="이 설명의 고유 링크"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 13a5 5 0 0 0 7.1 0l3-3a5 5 0 0 0-7.1-7.1l-1.7 1.7M14 11a5 5 0 0 0-7.1 0l-3 3a5 5 0 0 0 7.1 7.1l1.7-1.7"/></svg></a></span></summary><div class="entry-body"><p>주요 보스전과 Home 구간에서 일시정지·뒤로 가기 입력을 제한합니다.</p><ul class="rule-list"><li>주요 보스 대상은 엄마, 사탄, 핏덩이, 아이작, ???, 어린 양, 메가 사탄, 허쉬, 섬망, 마더, 도그마와 비스트입니다.</li><li>방에 들어갈 때 현재 구간과 보스 정보를 기록하고 해당 조건에서 제한합니다. 클리어 보상 처리가 실행되면 기록을 비워 제한을 해제하며, 다음 방에 들어가면 조건을 다시 평가합니다.</li></ul><div class="entry-links"><a class="related-link" href="./index.html#pause">입문 Q&amp;A · 일시정지 <span aria-hidden="true">↗</span></a></div>
+</div></details><details class="entry" id="pause-details" data-keywords=""><summary><span class="entry-title-row"><span class="entry-title">일시정지와 뒤로 가기 제한</span><a class="permalink" href="#pause-details" aria-label="일시정지와 뒤로 가기 제한 고유 링크" title="이 설명의 고유 링크"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 13a5 5 0 0 0 7.1 0l3-3a5 5 0 0 0-7.1-7.1l-1.7 1.7M14 11a5 5 0 0 0-7.1 0l-3 3a5 5 0 0 0 7.1 7.1l1.7-1.7"/></svg></a></span></summary><div class="entry-body"><p>주요 보스전과 Home 구간에서 일시정지·뒤로 가기·콘솔 입력을 제한합니다.</p><ul class="rule-list"><li>주요 보스 대상은 엄마, 사탄, 핏덩이, 아이작, ???, 어린 양, 메가 사탄, 허쉬, 섬망, 마더, 도그마와 비스트입니다.</li><li>방에 들어갈 때 현재 구간과 보스 정보를 기록하고 해당 조건에서 제한합니다. 클리어 보상 처리가 실행되면 기록을 비워 제한을 해제하며, 다음 방에 들어가면 조건을 다시 평가합니다.</li></ul><div class="entry-links"><a class="related-link" href="./index.html#pause">입문 Q&amp;A · 일시정지 <span aria-hidden="true">↗</span></a></div>
 <!-- Agent reference material
 {
   "entry": "pause-details",
   "sources": [
     {
       "repository": "Astrobirth",
-      "commit": "b917194b24401214dc67510748335c3eab88cd32",
+      "commit": "02b31e7c07ff496d1ec1d15ae851e6e7620d9924",
       "path": "astro-fight/penalty.lua",
-      "url": "https://github.com/TeamHY/Astrobirth/blob/b917194b24401214dc67510748335c3eab88cd32/astro-fight/penalty.lua"
+      "url": "https://github.com/TeamHY/Astrobirth/blob/02b31e7c07ff496d1ec1d15ae851e6e7620d9924/astro-fight/penalty.lua"
     }
   ],
   "agentNotes": [
@@ -476,9 +476,9 @@
   "sources": [
     {
       "repository": "Astrobirth",
-      "commit": "b917194b24401214dc67510748335c3eab88cd32",
+      "commit": "02b31e7c07ff496d1ec1d15ae851e6e7620d9924",
       "path": "astro-fight/ban.lua",
-      "url": "https://github.com/TeamHY/Astrobirth/blob/b917194b24401214dc67510748335c3eab88cd32/astro-fight/ban.lua"
+      "url": "https://github.com/TeamHY/Astrobirth/blob/02b31e7c07ff496d1ec1d15ae851e6e7620d9924/astro-fight/ban.lua"
     }
   ]
 }
@@ -490,9 +490,9 @@
   "sources": [
     {
       "repository": "Astrobirth",
-      "commit": "b917194b24401214dc67510748335c3eab88cd32",
+      "commit": "02b31e7c07ff496d1ec1d15ae851e6e7620d9924",
       "path": "astro-fight/cards/init.lua",
-      "url": "https://github.com/TeamHY/Astrobirth/blob/b917194b24401214dc67510748335c3eab88cd32/astro-fight/cards/init.lua"
+      "url": "https://github.com/TeamHY/Astrobirth/blob/02b31e7c07ff496d1ec1d15ae851e6e7620d9924/astro-fight/cards/init.lua"
     }
   ]
 }
@@ -504,21 +504,21 @@
   "sources": [
     {
       "repository": "Astrobirth",
-      "commit": "b917194b24401214dc67510748335c3eab88cd32",
+      "commit": "02b31e7c07ff496d1ec1d15ae851e6e7620d9924",
       "path": "resources/players.xml",
-      "url": "https://github.com/TeamHY/Astrobirth/blob/b917194b24401214dc67510748335c3eab88cd32/resources/players.xml"
+      "url": "https://github.com/TeamHY/Astrobirth/blob/02b31e7c07ff496d1ec1d15ae851e6e7620d9924/resources/players.xml"
     },
     {
       "repository": "Astrobirth",
-      "commit": "b917194b24401214dc67510748335c3eab88cd32",
+      "commit": "02b31e7c07ff496d1ec1d15ae851e6e7620d9924",
       "path": "astro-fight/player.lua",
-      "url": "https://github.com/TeamHY/Astrobirth/blob/b917194b24401214dc67510748335c3eab88cd32/astro-fight/player.lua"
+      "url": "https://github.com/TeamHY/Astrobirth/blob/02b31e7c07ff496d1ec1d15ae851e6e7620d9924/astro-fight/player.lua"
     },
     {
       "repository": "Astro-Items",
-      "commit": "6c848aa371c9f9ca2faa8bac8988397e932b1dbf",
+      "commit": "4b17dcbdda521ef29b059250844420ddb6046c14",
       "path": "content/players.xml",
-      "url": "https://github.com/TeamHY/Astro-Items/blob/6c848aa371c9f9ca2faa8bac8988397e932b1dbf/content/players.xml"
+      "url": "https://github.com/TeamHY/Astro-Items/blob/4b17dcbdda521ef29b059250844420ddb6046c14/content/players.xml"
     }
   ]
 }
@@ -530,9 +530,9 @@
   "sources": [
     {
       "repository": "Astrobirth",
-      "commit": "b917194b24401214dc67510748335c3eab88cd32",
+      "commit": "02b31e7c07ff496d1ec1d15ae851e6e7620d9924",
       "path": "astro-fight/collectibles/transformation.lua",
-      "url": "https://github.com/TeamHY/Astrobirth/blob/b917194b24401214dc67510748335c3eab88cd32/astro-fight/collectibles/transformation.lua"
+      "url": "https://github.com/TeamHY/Astrobirth/blob/02b31e7c07ff496d1ec1d15ae851e6e7620d9924/astro-fight/collectibles/transformation.lua"
     }
   ]
 }
@@ -544,15 +544,15 @@
   "sources": [
     {
       "repository": "Astrobirth",
-      "commit": "b917194b24401214dc67510748335c3eab88cd32",
+      "commit": "02b31e7c07ff496d1ec1d15ae851e6e7620d9924",
       "path": "astro-greedier/award.lua",
-      "url": "https://github.com/TeamHY/Astrobirth/blob/b917194b24401214dc67510748335c3eab88cd32/astro-greedier/award.lua"
+      "url": "https://github.com/TeamHY/Astrobirth/blob/02b31e7c07ff496d1ec1d15ae851e6e7620d9924/astro-greedier/award.lua"
     },
     {
       "repository": "Astro-Items",
-      "commit": "6c848aa371c9f9ca2faa8bac8988397e932b1dbf",
+      "commit": "4b17dcbdda521ef29b059250844420ddb6046c14",
       "path": "astro/callbacks.lua",
-      "url": "https://github.com/TeamHY/Astro-Items/blob/6c848aa371c9f9ca2faa8bac8988397e932b1dbf/astro/callbacks.lua"
+      "url": "https://github.com/TeamHY/Astro-Items/blob/4b17dcbdda521ef29b059250844420ddb6046c14/astro/callbacks.lua"
     }
   ]
 }
@@ -564,21 +564,21 @@
   "sources": [
     {
       "repository": "Astrobirth",
-      "commit": "b917194b24401214dc67510748335c3eab88cd32",
+      "commit": "02b31e7c07ff496d1ec1d15ae851e6e7620d9924",
       "path": "resources/items.xml",
-      "url": "https://github.com/TeamHY/Astrobirth/blob/b917194b24401214dc67510748335c3eab88cd32/resources/items.xml"
+      "url": "https://github.com/TeamHY/Astrobirth/blob/02b31e7c07ff496d1ec1d15ae851e6e7620d9924/resources/items.xml"
     },
     {
       "repository": "Astrobirth",
-      "commit": "b917194b24401214dc67510748335c3eab88cd32",
+      "commit": "02b31e7c07ff496d1ec1d15ae851e6e7620d9924",
       "path": "resources/items_metadata.xml",
-      "url": "https://github.com/TeamHY/Astrobirth/blob/b917194b24401214dc67510748335c3eab88cd32/resources/items_metadata.xml"
+      "url": "https://github.com/TeamHY/Astrobirth/blob/02b31e7c07ff496d1ec1d15ae851e6e7620d9924/resources/items_metadata.xml"
     },
     {
       "repository": "Astrobirth",
-      "commit": "b917194b24401214dc67510748335c3eab88cd32",
+      "commit": "02b31e7c07ff496d1ec1d15ae851e6e7620d9924",
       "path": "resources/itempools.xml",
-      "url": "https://github.com/TeamHY/Astrobirth/blob/b917194b24401214dc67510748335c3eab88cd32/resources/itempools.xml"
+      "url": "https://github.com/TeamHY/Astrobirth/blob/02b31e7c07ff496d1ec1d15ae851e6e7620d9924/resources/itempools.xml"
     }
   ],
   "references": [
@@ -600,15 +600,15 @@
   "sources": [
     {
       "repository": "Astrobirth",
-      "commit": "b917194b24401214dc67510748335c3eab88cd32",
+      "commit": "02b31e7c07ff496d1ec1d15ae851e6e7620d9924",
       "path": "resources/itempools.xml",
-      "url": "https://github.com/TeamHY/Astrobirth/blob/b917194b24401214dc67510748335c3eab88cd32/resources/itempools.xml"
+      "url": "https://github.com/TeamHY/Astrobirth/blob/02b31e7c07ff496d1ec1d15ae851e6e7620d9924/resources/itempools.xml"
     },
     {
       "repository": "Astrobirth",
-      "commit": "b917194b24401214dc67510748335c3eab88cd32",
+      "commit": "02b31e7c07ff496d1ec1d15ae851e6e7620d9924",
       "path": "resources/items.xml",
-      "url": "https://github.com/TeamHY/Astrobirth/blob/b917194b24401214dc67510748335c3eab88cd32/resources/items.xml"
+      "url": "https://github.com/TeamHY/Astrobirth/blob/02b31e7c07ff496d1ec1d15ae851e6e7620d9924/resources/items.xml"
     }
   ]
 }
@@ -620,9 +620,9 @@
   "sources": [
     {
       "repository": "Astrobirth",
-      "commit": "b917194b24401214dc67510748335c3eab88cd32",
+      "commit": "02b31e7c07ff496d1ec1d15ae851e6e7620d9924",
       "path": "resources/pocketitems.xml",
-      "url": "https://github.com/TeamHY/Astrobirth/blob/b917194b24401214dc67510748335c3eab88cd32/resources/pocketitems.xml"
+      "url": "https://github.com/TeamHY/Astrobirth/blob/02b31e7c07ff496d1ec1d15ae851e6e7620d9924/resources/pocketitems.xml"
     }
   ]
 }
@@ -634,15 +634,15 @@
   "sources": [
     {
       "repository": "Astrobirth",
-      "commit": "b917194b24401214dc67510748335c3eab88cd32",
+      "commit": "02b31e7c07ff496d1ec1d15ae851e6e7620d9924",
       "path": "astro-fight/translate.lua",
-      "url": "https://github.com/TeamHY/Astrobirth/blob/b917194b24401214dc67510748335c3eab88cd32/astro-fight/translate.lua"
+      "url": "https://github.com/TeamHY/Astrobirth/blob/02b31e7c07ff496d1ec1d15ae851e6e7620d9924/astro-fight/translate.lua"
     },
     {
       "repository": "Astrobirth",
-      "commit": "b917194b24401214dc67510748335c3eab88cd32",
+      "commit": "02b31e7c07ff496d1ec1d15ae851e6e7620d9924",
       "path": "astro-fight/cards/init.lua",
-      "url": "https://github.com/TeamHY/Astrobirth/blob/b917194b24401214dc67510748335c3eab88cd32/astro-fight/cards/init.lua"
+      "url": "https://github.com/TeamHY/Astrobirth/blob/02b31e7c07ff496d1ec1d15ae851e6e7620d9924/astro-fight/cards/init.lua"
     }
   ]
 }
@@ -654,9 +654,9 @@
   "sources": [
     {
       "repository": "Astrobirth",
-      "commit": "b917194b24401214dc67510748335c3eab88cd32",
+      "commit": "02b31e7c07ff496d1ec1d15ae851e6e7620d9924",
       "path": "astro-fight/init.lua",
-      "url": "https://github.com/TeamHY/Astrobirth/blob/b917194b24401214dc67510748335c3eab88cd32/astro-fight/init.lua"
+      "url": "https://github.com/TeamHY/Astrobirth/blob/02b31e7c07ff496d1ec1d15ae851e6e7620d9924/astro-fight/init.lua"
     }
   ]
 }
@@ -668,21 +668,21 @@
   "sources": [
     {
       "repository": "Astrobirth",
-      "commit": "b917194b24401214dc67510748335c3eab88cd32",
+      "commit": "02b31e7c07ff496d1ec1d15ae851e6e7620d9924",
       "path": "resources/giantbook.xml",
-      "url": "https://github.com/TeamHY/Astrobirth/blob/b917194b24401214dc67510748335c3eab88cd32/resources/giantbook.xml"
+      "url": "https://github.com/TeamHY/Astrobirth/blob/02b31e7c07ff496d1ec1d15ae851e6e7620d9924/resources/giantbook.xml"
     },
     {
       "repository": "Astrobirth",
-      "commit": "b917194b24401214dc67510748335c3eab88cd32",
+      "commit": "02b31e7c07ff496d1ec1d15ae851e6e7620d9924",
       "path": "resources/cutscenes.xml",
-      "url": "https://github.com/TeamHY/Astrobirth/blob/b917194b24401214dc67510748335c3eab88cd32/resources/cutscenes.xml"
+      "url": "https://github.com/TeamHY/Astrobirth/blob/02b31e7c07ff496d1ec1d15ae851e6e7620d9924/resources/cutscenes.xml"
     },
     {
       "repository": "Astrobirth",
-      "commit": "b917194b24401214dc67510748335c3eab88cd32",
+      "commit": "02b31e7c07ff496d1ec1d15ae851e6e7620d9924",
       "path": "content/entities2.xml",
-      "url": "https://github.com/TeamHY/Astrobirth/blob/b917194b24401214dc67510748335c3eab88cd32/content/entities2.xml"
+      "url": "https://github.com/TeamHY/Astrobirth/blob/02b31e7c07ff496d1ec1d15ae851e6e7620d9924/content/entities2.xml"
     }
   ]
 }
@@ -694,9 +694,9 @@
   "sources": [
     {
       "repository": "Astrobirth",
-      "commit": "b917194b24401214dc67510748335c3eab88cd32",
+      "commit": "02b31e7c07ff496d1ec1d15ae851e6e7620d9924",
       "path": "astro-fight/trinkets/auto-smelter.lua",
-      "url": "https://github.com/TeamHY/Astrobirth/blob/b917194b24401214dc67510748335c3eab88cd32/astro-fight/trinkets/auto-smelter.lua"
+      "url": "https://github.com/TeamHY/Astrobirth/blob/02b31e7c07ff496d1ec1d15ae851e6e7620d9924/astro-fight/trinkets/auto-smelter.lua"
     }
   ]
 }
@@ -708,15 +708,15 @@
   "sources": [
     {
       "repository": "Astrobirth",
-      "commit": "b917194b24401214dc67510748335c3eab88cd32",
+      "commit": "02b31e7c07ff496d1ec1d15ae851e6e7620d9924",
       "path": "resources/entities2.xml",
-      "url": "https://github.com/TeamHY/Astrobirth/blob/b917194b24401214dc67510748335c3eab88cd32/resources/entities2.xml"
+      "url": "https://github.com/TeamHY/Astrobirth/blob/02b31e7c07ff496d1ec1d15ae851e6e7620d9924/resources/entities2.xml"
     },
     {
       "repository": "Astrobirth",
-      "commit": "b917194b24401214dc67510748335c3eab88cd32",
+      "commit": "02b31e7c07ff496d1ec1d15ae851e6e7620d9924",
       "path": "astro-fight/collectibles/init.lua",
-      "url": "https://github.com/TeamHY/Astrobirth/blob/b917194b24401214dc67510748335c3eab88cd32/astro-fight/collectibles/init.lua"
+      "url": "https://github.com/TeamHY/Astrobirth/blob/02b31e7c07ff496d1ec1d15ae851e6e7620d9924/astro-fight/collectibles/init.lua"
     }
   ]
 }
@@ -728,9 +728,9 @@
   "sources": [
     {
       "repository": "Astrobirth",
-      "commit": "b917194b24401214dc67510748335c3eab88cd32",
+      "commit": "02b31e7c07ff496d1ec1d15ae851e6e7620d9924",
       "path": "resources/entities2.xml",
-      "url": "https://github.com/TeamHY/Astrobirth/blob/b917194b24401214dc67510748335c3eab88cd32/resources/entities2.xml"
+      "url": "https://github.com/TeamHY/Astrobirth/blob/02b31e7c07ff496d1ec1d15ae851e6e7620d9924/resources/entities2.xml"
     }
   ]
 }
@@ -742,9 +742,9 @@
   "sources": [
     {
       "repository": "Astrobirth",
-      "commit": "b917194b24401214dc67510748335c3eab88cd32",
+      "commit": "02b31e7c07ff496d1ec1d15ae851e6e7620d9924",
       "path": "resources/entities2.xml",
-      "url": "https://github.com/TeamHY/Astrobirth/blob/b917194b24401214dc67510748335c3eab88cd32/resources/entities2.xml"
+      "url": "https://github.com/TeamHY/Astrobirth/blob/02b31e7c07ff496d1ec1d15ae851e6e7620d9924/resources/entities2.xml"
     }
   ]
 }
@@ -756,9 +756,9 @@
   "sources": [
     {
       "repository": "Astrobirth",
-      "commit": "b917194b24401214dc67510748335c3eab88cd32",
+      "commit": "02b31e7c07ff496d1ec1d15ae851e6e7620d9924",
       "path": "resources/entities2.xml",
-      "url": "https://github.com/TeamHY/Astrobirth/blob/b917194b24401214dc67510748335c3eab88cd32/resources/entities2.xml"
+      "url": "https://github.com/TeamHY/Astrobirth/blob/02b31e7c07ff496d1ec1d15ae851e6e7620d9924/resources/entities2.xml"
     }
   ]
 }
@@ -770,9 +770,9 @@
   "sources": [
     {
       "repository": "Astrobirth",
-      "commit": "b917194b24401214dc67510748335c3eab88cd32",
+      "commit": "02b31e7c07ff496d1ec1d15ae851e6e7620d9924",
       "path": "resources/entities2.xml",
-      "url": "https://github.com/TeamHY/Astrobirth/blob/b917194b24401214dc67510748335c3eab88cd32/resources/entities2.xml"
+      "url": "https://github.com/TeamHY/Astrobirth/blob/02b31e7c07ff496d1ec1d15ae851e6e7620d9924/resources/entities2.xml"
     }
   ]
 }
@@ -784,9 +784,9 @@
   "sources": [
     {
       "repository": "Astrobirth",
-      "commit": "b917194b24401214dc67510748335c3eab88cd32",
+      "commit": "02b31e7c07ff496d1ec1d15ae851e6e7620d9924",
       "path": "resources/entities2.xml",
-      "url": "https://github.com/TeamHY/Astrobirth/blob/b917194b24401214dc67510748335c3eab88cd32/resources/entities2.xml"
+      "url": "https://github.com/TeamHY/Astrobirth/blob/02b31e7c07ff496d1ec1d15ae851e6e7620d9924/resources/entities2.xml"
     }
   ]
 }
@@ -798,27 +798,27 @@
   "sources": [
     {
       "repository": "Astrobirth",
-      "commit": "b917194b24401214dc67510748335c3eab88cd32",
+      "commit": "02b31e7c07ff496d1ec1d15ae851e6e7620d9924",
       "path": "content/entities2.xml",
-      "url": "https://github.com/TeamHY/Astrobirth/blob/b917194b24401214dc67510748335c3eab88cd32/content/entities2.xml"
+      "url": "https://github.com/TeamHY/Astrobirth/blob/02b31e7c07ff496d1ec1d15ae851e6e7620d9924/content/entities2.xml"
     },
     {
       "repository": "Astrobirth",
-      "commit": "b917194b24401214dc67510748335c3eab88cd32",
+      "commit": "02b31e7c07ff496d1ec1d15ae851e6e7620d9924",
       "path": "astro-fight/entities/ban-beggar.lua",
-      "url": "https://github.com/TeamHY/Astrobirth/blob/b917194b24401214dc67510748335c3eab88cd32/astro-fight/entities/ban-beggar.lua"
+      "url": "https://github.com/TeamHY/Astrobirth/blob/02b31e7c07ff496d1ec1d15ae851e6e7620d9924/astro-fight/entities/ban-beggar.lua"
     },
     {
       "repository": "Astrobirth",
-      "commit": "b917194b24401214dc67510748335c3eab88cd32",
+      "commit": "02b31e7c07ff496d1ec1d15ae851e6e7620d9924",
       "path": "astro-fight/entities/restock-machine.lua",
-      "url": "https://github.com/TeamHY/Astrobirth/blob/b917194b24401214dc67510748335c3eab88cd32/astro-fight/entities/restock-machine.lua"
+      "url": "https://github.com/TeamHY/Astrobirth/blob/02b31e7c07ff496d1ec1d15ae851e6e7620d9924/astro-fight/entities/restock-machine.lua"
     },
     {
       "repository": "Astrobirth",
-      "commit": "b917194b24401214dc67510748335c3eab88cd32",
+      "commit": "02b31e7c07ff496d1ec1d15ae851e6e7620d9924",
       "path": "astro-fight/entities/shortcut-portal.lua",
-      "url": "https://github.com/TeamHY/Astrobirth/blob/b917194b24401214dc67510748335c3eab88cd32/astro-fight/entities/shortcut-portal.lua"
+      "url": "https://github.com/TeamHY/Astrobirth/blob/02b31e7c07ff496d1ec1d15ae851e6e7620d9924/astro-fight/entities/shortcut-portal.lua"
     }
   ]
 }
@@ -830,29 +830,29 @@
   "sources": [
     {
       "repository": "Astrobirth",
-      "commit": "b917194b24401214dc67510748335c3eab88cd32",
+      "commit": "02b31e7c07ff496d1ec1d15ae851e6e7620d9924",
       "path": "resources/entities2.xml",
-      "url": "https://github.com/TeamHY/Astrobirth/blob/b917194b24401214dc67510748335c3eab88cd32/resources/entities2.xml"
+      "url": "https://github.com/TeamHY/Astrobirth/blob/02b31e7c07ff496d1ec1d15ae851e6e7620d9924/resources/entities2.xml"
     }
   ]
 }
 -->
 </div></details></section></section>
-<aside class="catalog-end"><p>설명 기준 Astrobirth v1.398 · 확인 2026-11-23</p><a href="./index.html">입문 Q&amp;A로 돌아가기 ↗</a></aside>
+<aside class="catalog-end"><p>설명 기준 Astrobirth v1.401 · 확인 2026-11-30</p><a href="./index.html">입문 Q&amp;A로 돌아가기 ↗</a></aside>
   </main>
   <!-- Guide maintenance baseline
 {
-  "reviewed": "2026-11-23",
-  "version": "1.398",
+  "reviewed": "2026-11-30",
+  "version": "1.401",
   "sources": {
-    "Astrobirth": "b917194b24401214dc67510748335c3eab88cd32",
-    "Astro-Items": "6c848aa371c9f9ca2faa8bac8988397e932b1dbf"
+    "Astrobirth": "02b31e7c07ff496d1ec1d15ae851e6e7620d9924",
+    "Astro-Items": "4b17dcbdda521ef29b059250844420ddb6046c14"
   }
 }
   -->
-  <footer><span>Astrobirth · 시청자 가이드</span><span>설명 확인 2026-11-23 · <a href="https://github.com/TeamHY/Astrobirth/issues" target="_blank" rel="noopener noreferrer">내용 오류 제보</a></span></footer>
+  <footer><span>Astrobirth · 시청자 가이드</span><span>설명 확인 2026-11-30 · <a href="https://github.com/TeamHY/Astrobirth/issues" target="_blank" rel="noopener noreferrer">내용 오류 제보</a></span></footer>
 </div>
-<dialog class="global-search-dialog" id="global-search-dialog" aria-labelledby="global-search-title" data-index="./search-index.json?v=e68327fdb4c9">
+<dialog class="global-search-dialog" id="global-search-dialog" aria-labelledby="global-search-title" data-index="./search-index.json?v=dff03011281b">
   <div class="search-dialog-heading"><h2 id="global-search-title">통합 검색</h2><button type="button" id="close-global-search" aria-label="검색 닫기">×</button></div>
   <form id="global-search-form" role="search">
     <div class="searchbox"><label for="global-search-input" class="sr-only">전체 가이드 검색</label><span class="search-icon" aria-hidden="true"></span><input type="search" id="global-search-input" placeholder="에이플, 아이템, 캐릭터…" autocomplete="off" spellcheck="false" autofocus><button class="global-search-clear" id="clear-global-search" type="button" aria-label="검색어 지우기" hidden>×</button></div>

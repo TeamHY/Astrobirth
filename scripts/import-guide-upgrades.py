@@ -96,7 +96,7 @@ direct = [
     ('astro-skeleton-guppy', '구피 세트 아이템', '구피 변신 상태에서 뼈 하트 개수가 줄어들 때 방 바닥의 구피 아이템을 변환합니다.', 'special-upgrades'),
     ('astro-p-key', 'R 키', 'R 키를 소지하고 P 키를 누르면 R 키를 소모하고 P키를 바닥에 생성합니다.', 'special-upgrades'),
     ('astro-marigold', '미다스의 손길', '미다스의 손길을 소지하거나 방 바닥에 둔 상태에서 꿀꺽! 알약 또는 용광로를 사용합니다.', 'special-upgrades')]
-payload = {'schema': 1, 'reviewed': '2026-11-02', 'commit': sha,
+payload = {'schema': 1, 'reviewed': '2026-11-30', 'commit': sha,
            'sourceSHA256': hashlib.sha256(source.encode()).hexdigest(),
            'intro': '원본 아이템이 새로 등장할 때 정해진 확률로 강화 아이템이 대신 나오는 패턴을 모두 정리했습니다. 일반 아이템·행성의 확률과 자동 변환이 없는 대상을 구분합니다.',
            'entries': entries, 'patterns': patterns,

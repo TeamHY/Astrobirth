@@ -291,8 +291,13 @@ for definition in definitions:
         if link not in existing.setdefault('relatedLinks',[]):existing['relatedLinks'].append(link)
     existing['eidEffects']=effects(description)
     groups=[group for group in existing.get('effectGroups',[]) if group.get('generatedBy')!='astro-items']
+    copied=captured.get('copied')
+    for change in correction.get('replaceCopied',[]):
+        assert copied and copied.count(change['before'])==1,(name,change['before'])
+        copied=copied.replace(change['before'],change['after'])
     for field,label in [('copied','중첩 효과'),('golden','황금 장신구 효과')]:
-        if captured.get(field):groups.append({'title':label,'items':[plain(line) for line in [[row] for row in effects(captured[field])]],'generatedBy':'astro-items'})
+        text=copied if field=='copied' else captured.get(field)
+        if text:groups.append({'title':label,'items':[plain(line) for line in [[row] for row in effects(text)]],'generatedBy':'astro-items'})
     for group in REVIEW['conditions'].get(name,[]):groups.append({**group,'generatedBy':'astro-items'})
     existing['effectGroups']=groups
     existing.setdefault('itemSources',[])
@@ -307,9 +312,9 @@ for definition in definitions:
                                 'eidEffects':existing['eidEffects'],'source':captured['file'],
                                 'imagePlaceholder':key in placeholder_ids,
                                 'image':existing['image'],'imageSHA256':digest((DOCS/existing['image']).read_bytes())})
-assert len(manifest['entries'])==270
+assert len(manifest['entries'])==276
 manifest['sources']=list(sources.values())
 catalog['intro']='기존 아이템의 변경사항과 Astro-Items가 추가한 아이템·장신구의 효과를 확인할 수 있습니다. 출처와 종류를 선택하거나 통합 검색으로 이름과 효과를 찾을 수 있습니다.'
 for file,data in [('items-content.json',catalog),('guide-icons.json',registry),('astro-items.json',manifest)]:
     (DOCS/file).write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
-print('Astro-Items 등록 270종 반영:',new,'개 신규 카드,',270-new,'개 기존 카드에 효과 병합.')
+print('Astro-Items 등록 276종 반영:',new,'개 신규 카드,',276-new,'개 기존 카드에 효과 병합.')

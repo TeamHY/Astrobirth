@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "reviewed": "2026-11-02",
-  "commit": "6c848aa371c9f9ca2faa8bac8988397e932b1dbf",
-  "sourceSHA256": "18e390a11c4b314626087494769fca59675c6060a9d2e55a1023778d7ffa5996",
+  "reviewed": "2026-11-30",
+  "commit": "4b17dcbdda521ef29b059250844420ddb6046c14",
+  "sourceSHA256": "2b22917fb9b0beb9bd61f972dfb1fb3519a2aeb2dafb95c65bf86d4fe826344f",
   "intro": "원본 아이템이 새로 등장할 때 정해진 확률로 강화 아이템이 대신 나오는 패턴을 모두 정리했습니다. 일반 아이템·행성의 확률과 자동 변환이 없는 대상을 구분합니다.",
   "entries": [
     {
@@ -10,7 +10,7 @@
       "title": "일반 아이템의 자동 업그레이드",
       "body": "원본이 새로 등장할 때 적용하는 아이템별 대체 확률입니다. 방 종류나 행운에 따른 추가 제한은 이 업그레이드 판정에 없습니다.",
       "open": true,
-      "keywords": "업글 업그레이드 확률 강화 대체 원본 Death's List Black List Maw of the Void Maw Of The Void EX Black Candle Purple Candle Rocket in a Jar Super Rocket in a Jar Humbleing Bundle Steam Bundle Lil Chest Big Chest Cricket's Head Max's Head Birthright Legacy The D6 Mega D6 D8 Mega D8 Midas' Touch Marigold My Little Unicorn Bicorn Euthanasia Life-Sustaining Treatment Amazing Chaos Scroll Amazing Chaos Scroll of Goodness Magic Mushroom Rainbow Mushroom Hive Mind Overmind The Small Rock David's Stone Guppy's Collar Guppy's Name Tag Experimental Treatment Experimental Serum Red Cube Black Cube Sinus Infection Acute Sinusitis Champion Belt Tyrant’s Belt Rosary Luxury Rosary Lead Pencil Quill Pen Serpent's Kiss Serpent's Kiss EX Holy Light Divine Light Apple! Golden Apple Tough Love Gold Tooth The Mark 777 The Pact Liberation Marbles Giant Marble Bomber Boy Water Balloon Unholy Mantle Holy Mantle Fallen Orb Sacred Orb Ward Pink Ward Qubit Dice Hyper Quantum Dice Godhead Astro Godhead Star of Bethlehem Astro Star of Bethlehem We Need To Go Deeper! We Need To Go Astro!",
+      "keywords": "업글 업그레이드 확률 강화 대체 원본 Death's List Black List Maw of the Void Maw Of The Void EX Black Candle Purple Candle Rocket in a Jar Super Rocket in a Jar Humbleing Bundle Steam Bundle Lil Chest Big Chest Cricket's Head Max's Head Birthright Legacy The D6 Mega D6 D8 Mega D8 Midas' Touch Marigold My Little Unicorn Bicorn Euthanasia Life-Sustaining Treatment Amazing Chaos Scroll Amazing Chaos Scroll of Goodness Magic Mushroom Rainbow Mushroom Hive Mind Overmind The Small Rock David's Stone Guppy's Collar Guppy's Name Tag Experimental Treatment Experimental Serum Red Cube Black Cube Sinus Infection Acute Sinusitis Champion Belt Tyrant’s Belt Rosary Luxury Rosary Lead Pencil Quill Pen Serpent's Kiss Serpent's Kiss EX Holy Light Divine Light Apple! Golden Apple Tough Love Gold Tooth The Mark 777 The Pact Liberation Marbles Giant Marble Bomber Boy Water Balloon Unholy Mantle Holy Mantle Fallen Orb Sacred Orb Ward Pink Ward Qubit Dice Hyper Quantum Dice 20/20 AI Glasses Duality Sigil of Duality Eraser Love Letter Purgatory Limbo Playdough Cookie RGB Smelter Molten Core Mom's Coin Purse Mom's Giant Coin Purse Voodoo Head Bisque Doll Crooked Penny Leverage Infestation Entoma Vasilissa Zeta Remote Detonator Coin Detonator Godhead Astro Godhead Star of Bethlehem Astro Star of Bethlehem We Need To Go Deeper! We Need To Go Astro!",
       "rewardTable": {
         "caption": "일반 아이템의 자동 업그레이드 전체 목록",
         "columns": [
@@ -198,6 +198,61 @@
             "양자 주사위",
             "초양자 주사위",
             "10%"
+          ],
+          [
+            "시력 2.0",
+            "AI 안경",
+            "10%"
+          ],
+          [
+            "이중성",
+            "이중성의 인장",
+            "30%"
+          ],
+          [
+            "지우개",
+            "고백 편지",
+            "50%"
+          ],
+          [
+            "연옥",
+            "변옥",
+            "50%"
+          ],
+          [
+            "찰흙 쿠키",
+            "삼원색",
+            "40%"
+          ],
+          [
+            "용광로",
+            "초고열 용광로",
+            "50%"
+          ],
+          [
+            "엄마의 동전 지갑",
+            "엄마의 거대 동전 지갑",
+            "30%"
+          ],
+          [
+            "부두 머리",
+            "비스크 돌",
+            "30%"
+          ],
+          [
+            "구부러진 동전",
+            "레버리지",
+            "50%"
+          ],
+          [
+            "감염",
+            "엔토마 바실리사 제타",
+            "10%"
+          ],
+          [
+            "원격 폭파기",
+            "동전 기폭제",
+            "30%"
           ],
           [
             "신",
@@ -394,6 +449,61 @@
           [
             "astro-qubit-dice",
             "astro-hyper-quantum-dice",
+            null
+          ],
+          [
+            "20-20-245",
+            "astro-ai-glasses",
+            null
+          ],
+          [
+            "duality-498",
+            "astro-sigil-of-duality",
+            null
+          ],
+          [
+            "eraser-638",
+            "astro-love-letter",
+            null
+          ],
+          [
+            "purgatory-634",
+            "astro-limbo",
+            null
+          ],
+          [
+            null,
+            "astro-rgb",
+            null
+          ],
+          [
+            "smelter-479",
+            "astro-molten-core",
+            null
+          ],
+          [
+            "mom-s-coin-purse-195",
+            "astro-mom-s-giant-coin-purse",
+            null
+          ],
+          [
+            "voodoo-head",
+            "astro-bisque-doll",
+            null
+          ],
+          [
+            "crooked-penny-485",
+            "astro-leverage",
+            null
+          ],
+          [
+            "infestation",
+            "astro-entoma-vasilissa-zeta",
+            null
+          ],
+          [
+            "remote-detonator-137",
+            "coin-detonator",
             null
           ],
           [
@@ -1391,6 +1501,204 @@
       "sourceTable": "UPGRADE_LIST",
       "originalSymbol": "Astro.Collectible.QUBIT_DICE",
       "targetSymbol": "Astro.Collectible.HYPER_QUANTUM_DICE"
+    },
+    {
+      "original": {
+        "id": "20-20-245",
+        "title": "시력 2.0",
+        "name": "20/20"
+      },
+      "target": {
+        "id": "astro-ai-glasses",
+        "title": "AI 안경",
+        "name": "AI Glasses"
+      },
+      "chance": 10,
+      "group": "standard-auto",
+      "condition": "",
+      "sourceTable": "UPGRADE_LIST",
+      "originalSymbol": "CollectibleType.COLLECTIBLE_20_20",
+      "targetSymbol": "Astro.Collectible.AI_GLASSES"
+    },
+    {
+      "original": {
+        "id": "duality-498",
+        "title": "이중성",
+        "name": "Duality"
+      },
+      "target": {
+        "id": "astro-sigil-of-duality",
+        "title": "이중성의 인장",
+        "name": "Sigil of Duality"
+      },
+      "chance": 30,
+      "group": "standard-auto",
+      "condition": "",
+      "sourceTable": "UPGRADE_LIST",
+      "originalSymbol": "CollectibleType.COLLECTIBLE_DUALITY",
+      "targetSymbol": "Astro.Collectible.SIGIL_OF_DUALITY"
+    },
+    {
+      "original": {
+        "id": "eraser-638",
+        "title": "지우개",
+        "name": "Eraser"
+      },
+      "target": {
+        "id": "astro-love-letter",
+        "title": "고백 편지",
+        "name": "Love Letter"
+      },
+      "chance": 50,
+      "group": "standard-auto",
+      "condition": "",
+      "sourceTable": "UPGRADE_LIST",
+      "originalSymbol": "CollectibleType.COLLECTIBLE_ERASER",
+      "targetSymbol": "Astro.Collectible.LOVE_LETTER"
+    },
+    {
+      "original": {
+        "id": "purgatory-634",
+        "title": "연옥",
+        "name": "Purgatory"
+      },
+      "target": {
+        "id": "astro-limbo",
+        "title": "변옥",
+        "name": "Limbo"
+      },
+      "chance": 50,
+      "group": "standard-auto",
+      "condition": "",
+      "sourceTable": "UPGRADE_LIST",
+      "originalSymbol": "CollectibleType.COLLECTIBLE_PURGATORY",
+      "targetSymbol": "Astro.Collectible.LIMBO"
+    },
+    {
+      "original": {
+        "id": null,
+        "title": "찰흙 쿠키",
+        "name": "Playdough Cookie"
+      },
+      "target": {
+        "id": "astro-rgb",
+        "title": "삼원색",
+        "name": "RGB"
+      },
+      "chance": 40,
+      "group": "standard-auto",
+      "condition": "",
+      "sourceTable": "UPGRADE_LIST",
+      "originalSymbol": "CollectibleType.COLLECTIBLE_PLAYDOUGH_COOKIE",
+      "targetSymbol": "Astro.Collectible.RGB"
+    },
+    {
+      "original": {
+        "id": "smelter-479",
+        "title": "용광로",
+        "name": "Smelter"
+      },
+      "target": {
+        "id": "astro-molten-core",
+        "title": "초고열 용광로",
+        "name": "Molten Core"
+      },
+      "chance": 50,
+      "group": "standard-auto",
+      "condition": "",
+      "sourceTable": "UPGRADE_LIST",
+      "originalSymbol": "CollectibleType.COLLECTIBLE_SMELTER",
+      "targetSymbol": "Astro.Collectible.MOLTEN_CORE"
+    },
+    {
+      "original": {
+        "id": "mom-s-coin-purse-195",
+        "title": "엄마의 동전 지갑",
+        "name": "Mom's Coin Purse"
+      },
+      "target": {
+        "id": "astro-mom-s-giant-coin-purse",
+        "title": "엄마의 거대 동전 지갑",
+        "name": "Mom's Giant Coin Purse"
+      },
+      "chance": 30,
+      "group": "standard-auto",
+      "condition": "",
+      "sourceTable": "UPGRADE_LIST",
+      "originalSymbol": "CollectibleType.COLLECTIBLE_MOMS_COIN_PURSE",
+      "targetSymbol": "Astro.Collectible.MOMS_GIANT_COIN_PURSE"
+    },
+    {
+      "original": {
+        "id": "voodoo-head",
+        "title": "부두 머리",
+        "name": "Voodoo Head"
+      },
+      "target": {
+        "id": "astro-bisque-doll",
+        "title": "비스크 돌",
+        "name": "Bisque Doll"
+      },
+      "chance": 30,
+      "group": "standard-auto",
+      "condition": "",
+      "sourceTable": "UPGRADE_LIST",
+      "originalSymbol": "CollectibleType.COLLECTIBLE_VOODOO_HEAD",
+      "targetSymbol": "Astro.Collectible.BISQUE_DOLL"
+    },
+    {
+      "original": {
+        "id": "crooked-penny-485",
+        "title": "구부러진 동전",
+        "name": "Crooked Penny"
+      },
+      "target": {
+        "id": "astro-leverage",
+        "title": "레버리지",
+        "name": "Leverage"
+      },
+      "chance": 50,
+      "group": "standard-auto",
+      "condition": "",
+      "sourceTable": "UPGRADE_LIST",
+      "originalSymbol": "CollectibleType.COLLECTIBLE_CROOKED_PENNY",
+      "targetSymbol": "Astro.Collectible.LEVERAGE"
+    },
+    {
+      "original": {
+        "id": "infestation",
+        "title": "감염",
+        "name": "Infestation"
+      },
+      "target": {
+        "id": "astro-entoma-vasilissa-zeta",
+        "title": "엔토마 바실리사 제타",
+        "name": "Entoma Vasilissa Zeta"
+      },
+      "chance": 10,
+      "group": "standard-auto",
+      "condition": "",
+      "sourceTable": "UPGRADE_LIST",
+      "originalSymbol": "CollectibleType.COLLECTIBLE_INFESTATION",
+      "targetSymbol": "Astro.Collectible.ENTOMA_VASILISSA_ZETA"
+    },
+    {
+      "original": {
+        "id": "remote-detonator-137",
+        "title": "원격 폭파기",
+        "name": "Remote Detonator"
+      },
+      "target": {
+        "id": "coin-detonator",
+        "title": "동전 기폭제",
+        "name": "Coin Detonator"
+      },
+      "chance": 30,
+      "group": "standard-auto",
+      "condition": "",
+      "sourceTable": "UPGRADE_LIST",
+      "originalSymbol": "CollectibleType.COLLECTIBLE_REMOTE_DETONATOR",
+      "targetSymbol": "Astro.Collectible.COIN_DETONATOR"
     },
     {
       "original": {

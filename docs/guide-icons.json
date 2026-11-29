@@ -3981,6 +3981,57 @@
       "name": "Sigil of Duality",
       "source": "resources/gfx/items/collectibles/Sigil of Duality.png",
       "sourceSHA256": "b1098d5a00ec9c3a8b06fce6fa45c0fe7248fbbd7026595ebe45e4525f5714fa"
+    },
+    "AI 안경": {
+      "image": "assets/astro-items/c-254.png",
+      "name": "AI Glasses",
+      "source": "resources/gfx/items/collectibles/AI Glasses.png",
+      "sourceSHA256": "00f508962545ddacc9eaef2d9a156ae99de028f5047959921a5a8a840981362d"
+    },
+    "변옥": {
+      "image": "assets/astro-items/c-255.png",
+      "name": "Limbo",
+      "source": "resources/gfx/items/collectibles/Limbo.png",
+      "sourceSHA256": "585cecc17832b67eb55641b7bdaf185b0be1c08c2474d68a889e684e1d6a7601"
+    },
+    "초고열 용광로": {
+      "image": "assets/astro-items/c-256.png",
+      "name": "Molten Core",
+      "source": "resources/gfx/items/collectibles/Molten Core.png",
+      "sourceSHA256": "96f8878d1c1a15617fd78612db887619045bb88a774d51a7d5a6c4491166a3e1"
+    },
+    "엄마의 거대 동전 지갑": {
+      "image": "assets/astro-items/c-257.png",
+      "name": "Mom's Giant Coin Purse",
+      "source": "resources/gfx/items/collectibles/Mom's Giant Coin Purse.png",
+      "sourceSHA256": "fad625cfcd18e2ceef76afd30684d10da5bc1f2141184477493c6dfcb2fab62c"
+    },
+    "비스크 돌": {
+      "image": "assets/astro-items/c-258.png",
+      "name": "Bisque Doll",
+      "source": "resources/gfx/items/collectibles/Bisque Doll.png",
+      "sourceSHA256": "60b61f48a0d4b0cb53d90aabcf22b4f055e33a40c7c240a9a9bea46e3c958bbb"
+    },
+    "레버리지": {
+      "image": "assets/astro-items/c-259.png",
+      "name": "Leverage",
+      "source": "resources/gfx/items/collectibles/Leverage.png",
+      "sourceSHA256": "5fee1092b8f7b3b6ba126a943ac9b31a59cd065286229ba992a0c0140f08edf6"
+    },
+    "황소자리": {
+      "image": "assets/astro-items/c_id-299.png",
+      "eid": "C_ID299",
+      "sourceSHA256": "f4e601c50999ab2d833eb0fb735d6deb6d2a31fc3e20ad4fabe90388905a32c4"
+    },
+    "천칭자리": {
+      "image": "assets/astro-items/c_id-304.png",
+      "eid": "C_ID304",
+      "sourceSHA256": "2bd6c2f667067c0aab421c648b739945a8e6837afc76d817036035282299c19a"
+    },
+    "소행성": {
+      "image": "assets/astro-items/c_id-233.png",
+      "eid": "C_ID233",
+      "sourceSHA256": "fcc73067c9c3de03ce4704a6788eac1fc7d634ee50fb3ec743dd88585214b330"
     }
   },
   "sprites": {

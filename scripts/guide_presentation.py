@@ -13,6 +13,7 @@ CONFIG_FIELDS = {
     '획득 시 초기 충전 지정값': ('초기 충전', 'initcharge', 'Battery'),
     '사용 효과의 기본 지속 시간': ('지속 시간', 'cooldown', ''),
     '획득 시 폭탄 지급량': ('획득 시 폭탄', 'addbombs', 'Bomb'),
+    '획득 시 열쇠 지급량': ('획득 시 열쇠', 'addkeys', 'Key'),
     '획득 시 빨간 하트 회복': ('획득 시 회복', 'hearts', 'Heart'),
     '획득 시 소울 하트 지급': ('획득 시 소울 하트', 'soulhearts', 'SoulHeart'),
 }

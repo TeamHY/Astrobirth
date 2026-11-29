@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "reviewed": "2026-11-23",
+  "reviewed": "2026-11-30",
   "sources": {
-    "Astrobirth": "b917194b24401214dc67510748335c3eab88cd32",
-    "Astro-Items": "6c848aa371c9f9ca2faa8bac8988397e932b1dbf"
+    "Astrobirth": "02b31e7c07ff496d1ec1d15ae851e6e7620d9924",
+    "Astro-Items": "4b17dcbdda521ef29b059250844420ddb6046c14"
   },
   "reviewMethod": "Reachable released Lua reviewed by functional groups; XML semantic differences; EID name comparison.",
   "limits": [
@@ -12,20 +12,21 @@
     "Entity definitions describe available data; spawn conditions are stated separately."
   ],
   "counts": {
-    "activeLuaModules": 57,
+    "activeLuaModules": 60,
     "baseFightModules": 22,
     "qa": 25,
-    "items": 949,
+    "items": 956,
     "players": 46
   },
   "files": [
     {
       "project": "Astrobirth",
       "file": "astro-fight/1stage-quality.lua",
-      "sha256": "43863002315e7c7a25fd1c3b8054832ff55699589dc58435acbfe1a0b7e7c198",
+      "sha256": "f973d59fb4329630fc829741018be727c036261d2e70450612278d29178eeaab",
       "refs": [
         "index.html#first-treasure",
         "items.html#1up-11",
+        "items.html#a-dollar-18",
         "rules.html#choice-details"
       ],
       "activeModule": true,
@@ -34,11 +35,12 @@
     {
       "project": "Astrobirth",
       "file": "astro-fight/ban.lua",
-      "sha256": "5619a8b18fb37c456eb98f9e9977a012c39d64041e0007ff678dd76fabbe3e01",
+      "sha256": "7d31b9d5d30400c1f2c12891277e3b0cb80aaeb82b56f1f88e5af7e199bd393d",
       "refs": [
         "index.html#next-ban",
         "items.html#book-of-life",
         "items.html#damocles",
+        "items.html#dream-catcher-566",
         "items.html#unholy-mantle",
         "players.html#ainz-ooal-gown",
         "players.html#ainz-ooal-gown_b",
@@ -115,7 +117,7 @@
     {
       "project": "Astrobirth",
       "file": "astro-fight/collectibles/init.lua",
-      "sha256": "9dd32d8ee8bb93f446c7c74611b86a17d1ea7b4aa95372e3d58fd3c1580a10d8",
+      "sha256": "607d7224888a56f1422050d8c63c6a12d047b70e38b9f32d0a8fe0c07a49d172",
       "refs": [
         "items.html#aries",
         "items.html#bloody-gust",
@@ -144,8 +146,9 @@
     {
       "project": "Astrobirth",
       "file": "astro-fight/collectibles/status.lua",
-      "sha256": "f57da4863dce3346a998d57a0a929da9e72d8a362e254465624122c8e6014743",
+      "sha256": "817f15ffebb92574484376a14914dc442d8b96f8015b370066917cd57a3e5501",
       "refs": [
+        "items.html#20-20-245",
         "items.html#apple",
         "items.html#athame",
         "items.html#birds-eye",
@@ -332,6 +335,16 @@
     },
     {
       "project": "Astrobirth",
+      "file": "astro-fight/collectibles/vanillas/isaacs-tomb.lua",
+      "sha256": "ee219942395905eacffac09cf50db5748924bc5151c2771b8fee28d5f71e2134",
+      "refs": [
+        "items.html#isaac-s-tomb-701"
+      ],
+      "activeModule": true,
+      "baseFightBranch": false
+    },
+    {
+      "project": "Astrobirth",
       "file": "astro-fight/collectibles/vanillas/king-baby.lua",
       "sha256": "b85bea857822991c702e3b4384c36b3b8427a2857808b5ef912888aa205b95ed",
       "refs": [
@@ -396,6 +409,26 @@
       "sha256": "b7056cb7abb22a6ba6ff55a69940665f9565ec94a72cbceb7e2dc91299c93ad5",
       "refs": [
         "items.html#odd-mushroom-large"
+      ],
+      "activeModule": true,
+      "baseFightBranch": false
+    },
+    {
+      "project": "Astrobirth",
+      "file": "astro-fight/collectibles/vanillas/red-key.lua",
+      "sha256": "b57600caf35597e0fe0e4107902658922f8110973fc05e9815edc4fbd6449e23",
+      "refs": [
+        "items.html#red-key-580"
+      ],
+      "activeModule": true,
+      "baseFightBranch": false
+    },
+    {
+      "project": "Astrobirth",
+      "file": "astro-fight/collectibles/vanillas/rune-bag.lua",
+      "sha256": "56279f47f113a1c633106f3ced894383812a5674ed9a83ac892fea8a79912cd8",
+      "refs": [
+        "items.html#rune-bag-389"
       ],
       "activeModule": true,
       "baseFightBranch": false
@@ -552,7 +585,7 @@
     {
       "project": "Astrobirth",
       "file": "astro-fight/penalty.lua",
-      "sha256": "764edc0de6fbe5ac73734b4d74e845e6c2438186afbe292affdd6641f25f2c88",
+      "sha256": "6564c2bb5e87ba796644da15bbcfcc454614a331fc7cd6ea7fbd18a7724c1a39",
       "refs": [
         "index.html#lost-shield",
         "index.html#pause",
@@ -785,9 +818,9 @@
     {
       "project": "Astrobirth",
       "file": "astro-fight/use-limit.lua",
-      "sha256": "809a89aeab91b2cf5d4c3c45f0c0f5b621a4b11470c48cfc289c86512e0c169f",
+      "sha256": "9b179534dfd8723899454e77f0887d25d77b2d452ef0c81bbf88ba7d5d5e59d4",
       "refs": [
-        "items.html#crystal-ball-158",
+        "items.html#eden-s-soul-490",
         "items.html#teleport-2-0-419",
         "items.html#teleport-44"
       ],
@@ -882,7 +915,7 @@
     {
       "project": "Astrobirth",
       "file": "resources/itempools.xml",
-      "sha256": "242c4858bb7e25cf77d5988ea9f7fa88ea8bef7da9d02128e20a7cb3d30e899f",
+      "sha256": "8a5f8cd7cfa516de008d54614effff0e19c65752dd71ba9142dffe56eb616920",
       "refs": [
         "items.html#1up-11",
         "items.html#20-20-245",
@@ -1245,6 +1278,7 @@
         "items.html#mom-s-underwear-29",
         "items.html#mom-s-wig-217",
         "items.html#money-power-109",
+        "items.html#mongo-baby-322",
         "items.html#monster-manual",
         "items.html#monstrance-574",
         "items.html#monstro-s-lung-229",
@@ -1383,6 +1417,7 @@
         "items.html#steam-sale-64",
         "items.html#stem-cells-176",
         "items.html#steven-50",
+        "items.html#sticky-bombs-367",
         "items.html#stigmata-138",
         "items.html#stop-watch-232",
         "items.html#strawman-667",
@@ -1494,7 +1529,7 @@
     {
       "project": "Astrobirth",
       "file": "resources/items.xml",
-      "sha256": "c1175fa6731bfa7bf4ec07c21548dada05c647dd921d04ae862e88330ed27c63",
+      "sha256": "4c83bd320f99610d6298fe5fca4acef14a363bc6864610f8629de9bf14092b50",
       "refs": [
         "items.html#1up-11",
         "items.html#20-20-245",
@@ -1686,7 +1721,6 @@
         "items.html#dog-tooth-445",
         "items.html#dogma-633",
         "items.html#dr-fetus",
-        "items.html#dream-catcher-566",
         "items.html#dry-baby-265",
         "items.html#duality-498",
         "items.html#dull-razor-486",
@@ -1888,6 +1922,7 @@
         "items.html#mom-s-underwear-29",
         "items.html#mom-s-wig-217",
         "items.html#money-power-109",
+        "items.html#mongo-baby-322",
         "items.html#monster-manual",
         "items.html#monstrance-574",
         "items.html#monstro-s-lung-229",
@@ -2148,7 +2183,7 @@
     {
       "project": "Astrobirth",
       "file": "resources/items_metadata.xml",
-      "sha256": "b4dc5d70b0bd061e8a602b829a035b10807524242dc65dc11dbb6b6f9f26254f",
+      "sha256": "529eccb812d656654097f4ed00dce95c971c2b58ec125cad8974b773a0f37fc9",
       "refs": [
         "items.html#1up-11",
         "items.html#2spooky-554",
@@ -2458,6 +2493,7 @@
         "items.html#spoon-bender-3",
         "items.html#sprinkler-516",
         "items.html#squeezy-196",
+        "items.html#stapler-708",
         "items.html#star-of-bethlehem-651",
         "items.html#starter-deck-251",
         "items.html#steam-sale-64",
@@ -2616,8 +2652,12 @@
         "index.html#perfection-damage",
         "index.html#perfection-get",
         "index.html#perfection-loss",
+        "items.html#20-20-245",
         "items.html#flunk",
+        "items.html#isaac-s-tomb-701",
         "items.html#isaacs-heart",
+        "items.html#red-key-580",
+        "items.html#rune-bag-389",
         "rules.html#greed-wave-rewards",
         "rules.html#penalty-details"
       ],
@@ -2660,6 +2700,16 @@
       "sha256": "3b87ed2366b86c18bac7409d8e8215ec8e18d07839bdc8c02d3a0cf6ec5488bb",
       "refs": [
         "items.html#astro-acute-sinusitis"
+      ],
+      "activeModule": false,
+      "baseFightBranch": false
+    },
+    {
+      "project": "Astro-Items",
+      "file": "astro/collectibles/customs/ai-glasses.lua",
+      "sha256": "455da105345ca900cfc1cf95dc2ba61cf4055abb719aba7a48b64b896fa2ed5e",
+      "refs": [
+        "items.html#astro-ai-glasses"
       ],
       "activeModule": false,
       "baseFightBranch": false
@@ -2808,7 +2858,7 @@
     {
       "project": "Astro-Items",
       "file": "astro/collectibles/customs/astrophage.lua",
-      "sha256": "c1c597bf87048b527b6214d20959320837a5099522c9580b0059d4cdf087158e",
+      "sha256": "7f6519aac910f50eadfe05c1612198b9e7c41ff281cb06b172ffa46a8a6eb00b",
       "refs": [
         "items.html#astro-astrophage"
       ],
@@ -2983,6 +3033,16 @@
       "sha256": "d0af3d8ce1abbdb34f671f06e2f463bf1f6f8899c147455deeda3244d466b12f",
       "refs": [
         "items.html#astro-the-lost-s-frame"
+      ],
+      "activeModule": false,
+      "baseFightBranch": false
+    },
+    {
+      "project": "Astro-Items",
+      "file": "astro/collectibles/customs/bisque-doll.lua",
+      "sha256": "5571490c829a3c925b1712a3274c0b5d5486b46706a7a3145d9583c143abf3e5",
+      "refs": [
+        "items.html#astro-bisque-doll"
       ],
       "activeModule": false,
       "baseFightBranch": false
@@ -3188,7 +3248,7 @@
     {
       "project": "Astro-Items",
       "file": "astro/collectibles/customs/cleaner.lua",
-      "sha256": "7c4308f0aad1d357c9bfe4941a567b16eeefc42ccf5f06e77ac19db2424899bb",
+      "sha256": "c6c3c8ef724bc4bd79cb739779f29f22607b5e0a1a5184974e57cd2b09e7a397",
       "refs": [
         "index.html#perfection",
         "items.html#cleaner"
@@ -3199,7 +3259,7 @@
     {
       "project": "Astro-Items",
       "file": "astro/collectibles/customs/clover.lua",
-      "sha256": "5f219a09dd13f52d466d90fc9e8e5db355de35720158da7445364aaed3c35089",
+      "sha256": "f15ca477f0291ed34042103e47788fa02d02d057c6817edab6ab9db289750cfe",
       "refs": [
         "items.html#astro-clover"
       ],
@@ -3501,7 +3561,7 @@
     {
       "project": "Astro-Items",
       "file": "astro/collectibles/customs/fortune-coin.lua",
-      "sha256": "661d832e9943bfbc38ffb5b190542542b397dd3ada6aa914c20abfa55120e78f",
+      "sha256": "ba33f0e7e1543d6749a91053aedbcb72ea657dc6cf9afe43740d5249b289b0d4",
       "refs": [
         "items.html#astro-fortune-coin"
       ],
@@ -3714,6 +3774,16 @@
     },
     {
       "project": "Astro-Items",
+      "file": "astro/collectibles/customs/leverage.lua",
+      "sha256": "97d0fa6d8bdbb8def79b231b0c3f3d0370e50da3cd1e7bde9702bc103ef2b664",
+      "refs": [
+        "items.html#astro-leverage"
+      ],
+      "activeModule": false,
+      "baseFightBranch": false
+    },
+    {
+      "project": "Astro-Items",
       "file": "astro/collectibles/customs/liberation.lua",
       "sha256": "6091319eeaa5ae32bb1f40e927570192082e986c3a53a288f777eca0efdaa1de",
       "refs": [
@@ -3728,6 +3798,16 @@
       "sha256": "b38210c27a674330d62350c31c5058ede5083f0e98072a180669fa4e16fd4fab",
       "refs": [
         "items.html#astro-life-sustaining-treatment"
+      ],
+      "activeModule": false,
+      "baseFightBranch": false
+    },
+    {
+      "project": "Astro-Items",
+      "file": "astro/collectibles/customs/limbo.lua",
+      "sha256": "eca33eacccb88d389652a2e06fbbbe03caeb736f35604a2cf4c2b80182b31e3b",
+      "refs": [
+        "items.html#astro-limbo"
       ],
       "activeModule": false,
       "baseFightBranch": false
@@ -3953,6 +4033,26 @@
     },
     {
       "project": "Astro-Items",
+      "file": "astro/collectibles/customs/molten-core.lua",
+      "sha256": "4a82fd58c13723891b170f2ee1eb94f7b7c9ed7163bdc3c0546e430026ab0486",
+      "refs": [
+        "items.html#astro-molten-core"
+      ],
+      "activeModule": false,
+      "baseFightBranch": false
+    },
+    {
+      "project": "Astro-Items",
+      "file": "astro/collectibles/customs/moms-giant-coin-purse.lua",
+      "sha256": "1bac812228f7af7d556807876fe4ffb40ac48e0a9e0d87f653a04919be4cb4d5",
+      "refs": [
+        "items.html#astro-mom-s-giant-coin-purse"
+      ],
+      "activeModule": false,
+      "baseFightBranch": false
+    },
+    {
+      "project": "Astro-Items",
       "file": "astro/collectibles/customs/money-is-sorrow.lua",
       "sha256": "3819a44f2a7f18d6e1868d3a898b0557b831c7888f12a9846a8c5213a9101167",
       "refs": [
@@ -3974,7 +4074,7 @@
     {
       "project": "Astro-Items",
       "file": "astro/collectibles/customs/my-moon-my-man.lua",
-      "sha256": "5e2b3daa01a2b41ce7bd57b7937395feaa4209072e4c23caaa396c80726ca99f",
+      "sha256": "c8fc0cc232c36adc30a706a405e0927041dc8650c3552803a02bb73a7b26f991",
       "refs": [
         "items.html#astro-my-moon-my-man",
         "players.html#david-martinez",
@@ -4223,7 +4323,7 @@
     {
       "project": "Astro-Items",
       "file": "astro/collectibles/customs/planetarium/libra-ex.lua",
-      "sha256": "01488677423f2246249d3ba8e79cc2c6ff2c9c08b88280c57d25e7ef7581f3e3",
+      "sha256": "b43baac12bd1f735b4ceba6f0aea3c3af8e7c9d9fbf0cf067b605a5c7490b221",
       "refs": [
         "items.html#astro-libra-ex"
       ],
@@ -4489,7 +4589,7 @@
     {
       "project": "Astro-Items",
       "file": "astro/collectibles/customs/pure-white-heart.lua",
-      "sha256": "eefe956229d1710d236733922514b22cfae9f0b7115c46c85038c07900cd47e3",
+      "sha256": "103ed95f5f2c1983ad359b6cea7d7a649e17797e550bc57f68cae4a9a4261806",
       "refs": [
         "items.html#astro-pure-white-heart"
       ],
@@ -4499,7 +4599,7 @@
     {
       "project": "Astro-Items",
       "file": "astro/collectibles/customs/purple-candle.lua",
-      "sha256": "dc2cf5bf108f2f49fd0987da191ada43849b63d15a2a6180c7fdd170240758c5",
+      "sha256": "426a4e156f4792192b7d06d673a27d7cd1a8c83054cf82a8d53e42ff94f930b6",
       "refs": [
         "items.html#astro-purple-candle"
       ],
@@ -4519,7 +4619,7 @@
     {
       "project": "Astro-Items",
       "file": "astro/collectibles/customs/quasar.lua",
-      "sha256": "e6c2c0d51b2ae57192522814113a3c9ceabeb47728e1182bf4cd8e8de4d813f8",
+      "sha256": "f6798da8f104d2dd42c4a500b2d5b8938815b027b903c9f813ad4e4758840ce7",
       "refs": [
         "items.html#astro-quasar"
       ],
@@ -4589,7 +4689,7 @@
     {
       "project": "Astro-Items",
       "file": "astro/collectibles/customs/rgb.lua",
-      "sha256": "bf2d235e7e382812ab6546e0b01e544411423337e43762435291782824c3fc7f",
+      "sha256": "c0b5f04ae7910e66af44d871573a43c81c8c5039f319b6d78382b67802e09938",
       "refs": [
         "items.html#astro-rgb"
       ],
@@ -4687,7 +4787,7 @@
     {
       "project": "Astro-Items",
       "file": "astro/collectibles/customs/sigil-of-duality.lua",
-      "sha256": "d9ebda9a7fb2db2c07cd2437a77ea3818244c852ab5949c16c1e497b43125906",
+      "sha256": "fb99f8023603da243319320dc2430d66cc63d00e8419ffc99f021782eb4da2af",
       "refs": [
         "index.html#upgrade-combinations",
         "items.html#astro-sigil-of-duality"
@@ -4816,7 +4916,7 @@
     {
       "project": "Astro-Items",
       "file": "astro/collectibles/customs/strawberry-medicine.lua",
-      "sha256": "b585b15d6a507b502a54f071ea3191ed3e47cb646afd128daedd755d867b55ba",
+      "sha256": "4affa6c84ab2c9d2f94446e8a23cb6307bd4eced25e261e3191f86bc8f497752",
       "refs": [
         "items.html#astro-strawberry-medicine"
       ],
@@ -4897,7 +4997,7 @@
     {
       "project": "Astro-Items",
       "file": "astro/collectibles/customs/three-body-problem.lua",
-      "sha256": "e4adc48d3f1e7e9d34ef9c5c4432bc3c2c6cfa1603e411f84e86044789093489",
+      "sha256": "92c30c03e2ffab7ec26d9d65e36074834e9874cfc53e988cb96dd901b1eeaa52",
       "refs": [
         "items.html#astro-3-body-problem"
       ],
@@ -5039,7 +5139,7 @@
     {
       "project": "Astro-Items",
       "file": "astro/collectibles/ex-upgrade.lua",
-      "sha256": "18e390a11c4b314626087494769fca59675c6060a9d2e55a1023778d7ffa5996",
+      "sha256": "2b22917fb9b0beb9bd61f972dfb1fb3519a2aeb2dafb95c65bf86d4fe826344f",
       "refs": [
         "index.html#item-upgrade",
         "index.html#planet-upgrade",
@@ -5056,7 +5156,7 @@
     {
       "project": "Astro-Items",
       "file": "astro/collectibles/init.lua",
-      "sha256": "acea900757f7c31a9b3d06c5fd2a613dda4272c02ec97791d66e7625cb443b47",
+      "sha256": "82352469ce4a0daa6a51d7640e4cb135e1283dc235fb2f0da624c8f3d6269523",
       "refs": [
         "index.html#upgrade-combinations"
       ],
@@ -5066,7 +5166,7 @@
     {
       "project": "Astro-Items",
       "file": "astro/collectibles/penalty.lua",
-      "sha256": "5a1fc5b18a811032845b777d2a0dc17465edc599034e43a5344a0408fbd1c14a",
+      "sha256": "f765cca5d612000ec236643aa3c64cb43fb60924eceef2d0c12c901872eb4fde",
       "refs": [
         "index.html#damage-penalty",
         "index.html#perfection-basics",
@@ -5132,6 +5232,16 @@
     },
     {
       "project": "Astro-Items",
+      "file": "astro/entities/ibn-5100.lua",
+      "sha256": "16087f8cfeeccec8c607e65ccf37cbfc2ad9551f263e19219e49e3829253c226",
+      "refs": [
+        "items.html#astro-ibn-5100"
+      ],
+      "activeModule": false,
+      "baseFightBranch": false
+    },
+    {
+      "project": "Astro-Items",
       "file": "astro/entities/lava-beggar.lua",
       "sha256": "4d3e889e86145ae45721cda38b11782ce1c5fd34f18ba19584d68d688cac398e",
       "refs": [
@@ -5174,7 +5284,7 @@
     {
       "project": "Astro-Items",
       "file": "astro/mcm.lua",
-      "sha256": "ac7d82f077db422f6d2698edebc9168e21059dd007c3edb5cb5b6d10305aa697",
+      "sha256": "a8222b568777450bc1ea1ef155dde3d74160e6b9a345e1cbce41694fc08fc666",
       "refs": [
         "index.html#upgrade-combinations"
       ],
@@ -5222,6 +5332,16 @@
       ],
       "activeModule": false,
       "baseFightBranch": true
+    },
+    {
+      "project": "Astro-Items",
+      "file": "astro/transformations/onion.lua",
+      "sha256": "28a1fb1bc9abf0fb695723b72851c2185483b071f243eda17be1f0c69e7639c2",
+      "refs": [
+        "items.html#the-sad-onion-1"
+      ],
+      "activeModule": false,
+      "baseFightBranch": false
     },
     {
       "project": "Astro-Items",
@@ -5434,7 +5554,7 @@
     {
       "project": "Astro-Items",
       "file": "content/items.xml",
-      "sha256": "af60d573fce83e3918dc50b0dc943784625827d630aa732b29684ef5dcceee57",
+      "sha256": "edb38a8e1ff5c1c8be092594df88c60f5aef101c24acf6dddd2734ca4caccb25",
       "refs": [
         "items.html#astro-24k-copter",
         "items.html#astro-3-body-problem",
@@ -5444,6 +5564,7 @@
         "items.html#astro-absolut-guppy",
         "items.html#astro-absolute-zero",
         "items.html#astro-acute-sinusitis",
+        "items.html#astro-ai-glasses",
         "items.html#astro-akashic-records",
         "items.html#astro-albireo",
         "items.html#astro-alcohol-bottle",
@@ -5469,6 +5590,7 @@
         "items.html#astro-bicorn",
         "items.html#astro-big-chest",
         "items.html#astro-birth-certificate",
+        "items.html#astro-bisque-doll",
         "items.html#astro-black-cube",
         "items.html#astro-black-list",
         "items.html#astro-black-mirror",
@@ -5569,9 +5691,11 @@
         "items.html#astro-lava-hand",
         "items.html#astro-legacy",
         "items.html#astro-leo-ex",
+        "items.html#astro-leverage",
         "items.html#astro-liberation",
         "items.html#astro-libra-ex",
         "items.html#astro-life-sustaining-treatment",
+        "items.html#astro-limbo",
         "items.html#astro-love-letter",
         "items.html#astro-lucky-coin-bundle",
         "items.html#astro-lucky-mind",
@@ -5592,6 +5716,8 @@
         "items.html#astro-mercurius-ex",
         "items.html#astro-mineral-shard",
         "items.html#astro-mirror-dice",
+        "items.html#astro-molten-core",
+        "items.html#astro-mom-s-giant-coin-purse",
         "items.html#astro-morphine",
         "items.html#astro-moxie-s-eyes",
         "items.html#astro-my-moon-my-man",
