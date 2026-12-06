@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "reviewed": "2026-11-30",
+  "reviewed": "2026-12-07",
   "sources": {
-    "Astrobirth": "02b31e7c07ff496d1ec1d15ae851e6e7620d9924",
-    "Astro-Items": "4b17dcbdda521ef29b059250844420ddb6046c14"
+    "Astrobirth": "eaae067627542684a840574d8abc0b607652d7e7",
+    "Astro-Items": "53474d4e1af2ffebeaa1d219ee7d415c304e06ee"
   },
   "reviewMethod": "Reachable released Lua reviewed by functional groups; XML semantic differences; EID name comparison.",
   "limits": [
@@ -15,7 +15,7 @@
     "activeLuaModules": 60,
     "baseFightModules": 22,
     "qa": 25,
-    "items": 956,
+    "items": 957,
     "players": 46
   },
   "files": [
@@ -2727,7 +2727,7 @@
     {
       "project": "Astro-Items",
       "file": "astro/collectibles/customs/alcohol-bottle.lua",
-      "sha256": "5c506feaf647767d24199a31ada3404b22393062c0e6c5b8f1d89d8b91d47140",
+      "sha256": "8e575d12b68ed64c10d249dac531f2d2e14c0ec16b4368c6e05745c21fbcc797",
       "refs": [
         "items.html#astro-alcohol-bottle"
       ],
@@ -2969,7 +2969,7 @@
     {
       "project": "Astro-Items",
       "file": "astro/collectibles/customs/birthright-eve.lua",
-      "sha256": "76ea19e0d5de205284c3214e3ceac0d876d2a8efd0800c65cd8cae7f245ffaa5",
+      "sha256": "6021c22dbf7445f2e6fe40b87a9bc83ed2e1b475cf92644d56fa2e4ad7f1b07d",
       "refs": [
         "items.html#astro-eve-s-frame"
       ],
@@ -2992,6 +2992,16 @@
       "sha256": "0b96d2aaf9b19e9429d10a7cc90da96e5ce2b57b64ea4d3ae49d528ec584588a",
       "refs": [
         "items.html#astro-judas-frame"
+      ],
+      "activeModule": false,
+      "baseFightBranch": false
+    },
+    {
+      "project": "Astro-Items",
+      "file": "astro/collectibles/customs/birthright-keeper.lua",
+      "sha256": "9c206723465259fe8f746251f2b4e3fca2329c39103f639c0f7a92badfccbfd8",
+      "refs": [
+        "items.html#astro-keeper-s-frame"
       ],
       "activeModule": false,
       "baseFightBranch": false
@@ -3040,7 +3050,7 @@
     {
       "project": "Astro-Items",
       "file": "astro/collectibles/customs/bisque-doll.lua",
-      "sha256": "5571490c829a3c925b1712a3274c0b5d5486b46706a7a3145d9583c143abf3e5",
+      "sha256": "f0f08851763a436e3c113b69b880c88a50431198651015208cfad2586ba62582",
       "refs": [
         "items.html#astro-bisque-doll"
       ],
@@ -3050,7 +3060,7 @@
     {
       "project": "Astro-Items",
       "file": "astro/collectibles/customs/black-list.lua",
-      "sha256": "f39922a1466cd9a52acb4b1a926cf48c4b7bfe9b5c4ef163134bbfc52bab81e7",
+      "sha256": "a82afeae9e1094bfd3758664fb8323e3c5a2db67e5bb55bcbebbab0881d4d7f7",
       "refs": [
         "items.html#astro-black-list"
       ],
@@ -3775,7 +3785,7 @@
     {
       "project": "Astro-Items",
       "file": "astro/collectibles/customs/leverage.lua",
-      "sha256": "97d0fa6d8bdbb8def79b231b0c3f3d0370e50da3cd1e7bde9702bc103ef2b664",
+      "sha256": "fb25becfb9215996a62a3c3f8d695847a551467ce35a59d556bdc6378606e1be",
       "refs": [
         "items.html#astro-leverage"
       ],
@@ -3935,7 +3945,7 @@
     {
       "project": "Astro-Items",
       "file": "astro/collectibles/customs/maw-of-the-void-ex.lua",
-      "sha256": "a8158f862f8db473a428f8f4b520c6a7de2fca9262db48d1401d614ef58f58b1",
+      "sha256": "5f6f5730e1d08155450c46cfc98ba7acfcaf629f876063834a357616fd5319bb",
       "refs": [
         "items.html#astro-maw-of-the-void-ex"
       ],
@@ -4293,7 +4303,7 @@
     {
       "project": "Astro-Items",
       "file": "astro/collectibles/customs/planetarium/jupiter-ex.lua",
-      "sha256": "5a28e0f324e6f19b25edacba4fe67c393b15c36cca36383d1cb50c0c80f9e576",
+      "sha256": "211ef39127b9012b7a2c9f1692c17fd02841d8eb1278855364418f72f1125ba3",
       "refs": [
         "items.html#astro-jupiter-ex"
       ],
@@ -4333,7 +4343,7 @@
     {
       "project": "Astro-Items",
       "file": "astro/collectibles/customs/planetarium/luna-ex.lua",
-      "sha256": "5aef276653ea7dd4ac0e3eb8b038693f6cb478311d2f490fdb332616f4660661",
+      "sha256": "27ca63f0ffd1bd5e757371486f50f6c88176bebbc5716a70022c12a792c26d56",
       "refs": [
         "items.html#astro-luna-ex"
       ],
@@ -4343,7 +4353,7 @@
     {
       "project": "Astro-Items",
       "file": "astro/collectibles/customs/planetarium/mars-ex.lua",
-      "sha256": "64384d74bc775f24b10d812dca7e415c0684af31fd8cafaa8d863bac9d621553",
+      "sha256": "008aee65809a9e1a21885a086e034c1d222483ac9899d98f524a688efe01d019",
       "refs": [
         "items.html#astro-mars-ex"
       ],
@@ -4353,7 +4363,7 @@
     {
       "project": "Astro-Items",
       "file": "astro/collectibles/customs/planetarium/mercurius-ex.lua",
-      "sha256": "0c9d986a0553922604659865e22d8c0034d68d7fb17893b63788b78bddd83010",
+      "sha256": "260ae9bca6c6637f50d48e7aa519c4c566507eb755062e8bf7050c2ec8344c41",
       "refs": [
         "items.html#astro-mercurius-ex"
       ],
@@ -4363,7 +4373,7 @@
     {
       "project": "Astro-Items",
       "file": "astro/collectibles/customs/planetarium/neptunus-ex.lua",
-      "sha256": "a7a9627d926df04d3845cf768a69b6876774ff08e10485c93bfd2781b870375a",
+      "sha256": "bd9baec93143667ca828b26c6530a2b9e2f0da965cfec8eb8512b9edc066c883",
       "refs": [
         "items.html#astro-neptunus-ex"
       ],
@@ -4393,7 +4403,7 @@
     {
       "project": "Astro-Items",
       "file": "astro/collectibles/customs/planetarium/pluto-ex.lua",
-      "sha256": "f63646af90946eda7be7379af3c6b0152fdd439128bb5f092b36869060733251",
+      "sha256": "a074968b2506eee7226e16b192ce589dd92fa32556ec18c7adba8c21a9047cd2",
       "refs": [
         "items.html#astro-pluto-ex"
       ],
@@ -4423,7 +4433,7 @@
     {
       "project": "Astro-Items",
       "file": "astro/collectibles/customs/planetarium/saturnus-ex.lua",
-      "sha256": "55681b464dcb4e0082797cc0377c6adabdd4ae2af3e23ccfe95d8ca0af9b4844",
+      "sha256": "36211b8ad0d660d38552d639ca6c2f93137cb14c3379bda1cff1fca1d5febf86",
       "refs": [
         "items.html#astro-saturnus-ex"
       ],
@@ -4473,7 +4483,7 @@
     {
       "project": "Astro-Items",
       "file": "astro/collectibles/customs/planetarium/terra-ex.lua",
-      "sha256": "0574d1ba02ad31358165ff8d1bd9e64b94d959e412e7213e3e0460a1b2defe30",
+      "sha256": "147f64a7a56a7e97ff71fc4b52da04f03762c44ea18a6562c9b77f8279ba17bc",
       "refs": [
         "items.html#astro-terra-ex"
       ],
@@ -4483,7 +4493,7 @@
     {
       "project": "Astro-Items",
       "file": "astro/collectibles/customs/planetarium/uranus-ex.lua",
-      "sha256": "3ea4504677311891f831c2e020f6f2cbe7c5d8f39c1a6fa157b65b68f0647076",
+      "sha256": "30aff34b22db2f3035f322b65d3803804aabe33aa4e1b93e4cf2f21766fc8f2a",
       "refs": [
         "items.html#astro-uranus-ex"
       ],
@@ -4503,7 +4513,7 @@
     {
       "project": "Astro-Items",
       "file": "astro/collectibles/customs/planetarium/venus-ex.lua",
-      "sha256": "7d5713a6c4fa6738bb32ba40f3f059b263454ee404cce67dddcabb1fdd035be8",
+      "sha256": "4086c7311f6792797772fceeba39874fff80dc2fde9494fb5308a8c94d5970d7",
       "refs": [
         "items.html#astro-venus-ex",
         "players.html#leah"
@@ -4599,7 +4609,7 @@
     {
       "project": "Astro-Items",
       "file": "astro/collectibles/customs/purple-candle.lua",
-      "sha256": "426a4e156f4792192b7d06d673a27d7cd1a8c83054cf82a8d53e42ff94f930b6",
+      "sha256": "4590e3f6c9cc5d14c78a1f5d6eca33663cae819cb264be5eb909446b7d664c98",
       "refs": [
         "items.html#astro-purple-candle"
       ],
@@ -5037,7 +5047,7 @@
     {
       "project": "Astro-Items",
       "file": "astro/collectibles/customs/unholy-mantle.lua",
-      "sha256": "83d93374b5c381ee93b2c6a97c79de9944eb2dcbae3d284343fc61842711c808",
+      "sha256": "f7f36ad4c4fcfb990a4624f9f86557c396939b39d8b9acad9bbca1ea60832b3c",
       "refs": [
         "items.html#unholy-mantle",
         "players.html#thelost_b"
@@ -5109,7 +5119,7 @@
     {
       "project": "Astro-Items",
       "file": "astro/collectibles/customs/witchcraft.lua",
-      "sha256": "02dff7e14bb0edbe40bd3e4b8ce0e06e35e08ed7c41c0542514f36a2a61386aa",
+      "sha256": "2827c3d65fb96f288808610cbd5bb52b5d94286dc94a45c18f0d6deac41d2f75",
       "refs": [
         "items.html#astro-witchcraft"
       ],
@@ -5156,7 +5166,7 @@
     {
       "project": "Astro-Items",
       "file": "astro/collectibles/init.lua",
-      "sha256": "82352469ce4a0daa6a51d7640e4cb135e1283dc235fb2f0da624c8f3d6269523",
+      "sha256": "8c03702dc51dd03a1c7e2679d367d465b9e0221f330eba41e12fa8a2c1e37080",
       "refs": [
         "index.html#upgrade-combinations"
       ],
@@ -5553,8 +5563,18 @@
     },
     {
       "project": "Astro-Items",
+      "file": "content/info_display.xml",
+      "sha256": "465537b2d7083ecaafda652db195f9e53e27b8dcc16cdb86c94a29da543cad2f",
+      "refs": [
+        "items.html#astro-keeper-s-frame"
+      ],
+      "activeModule": false,
+      "baseFightBranch": false
+    },
+    {
+      "project": "Astro-Items",
       "file": "content/items.xml",
-      "sha256": "edb38a8e1ff5c1c8be092594df88c60f5aef101c24acf6dddd2734ca4caccb25",
+      "sha256": "22be91f2e9defaf7e49ab27977f10ed93adce58b3dc210a058839bb92aec8a98",
       "refs": [
         "items.html#astro-24k-copter",
         "items.html#astro-3-body-problem",
@@ -5686,6 +5706,7 @@
         "items.html#astro-judas-frame",
         "items.html#astro-jupiter-ex",
         "items.html#astro-kaaen-auto-reloader",
+        "items.html#astro-keeper-s-frame",
         "items.html#astro-key-is-power",
         "items.html#astro-laniakea-supercluster",
         "items.html#astro-lava-hand",

@@ -4032,6 +4032,12 @@
       "image": "assets/astro-items/c_id-233.png",
       "eid": "C_ID233",
       "sourceSHA256": "fcc73067c9c3de03ce4704a6788eac1fc7d634ee50fb3ec743dd88585214b330"
+    },
+    "키퍼의 액자": {
+      "image": "assets/astro-items/c-260.png",
+      "name": "Keeper's Frame",
+      "source": "resources/gfx/items/collectibles/Birthright - Keeper.png",
+      "sourceSHA256": "1bf9a4f9e43f3ad7fe73145f0c927f8f17e895e2a071a05a2f05b771a4edeb8a"
     }
   },
   "sprites": {

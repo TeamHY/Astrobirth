@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "reviewed": "2026-11-30",
-  "commit": "4b17dcbdda521ef29b059250844420ddb6046c14",
+  "reviewed": "2026-12-07",
+  "commit": "53474d4e1af2ffebeaa1d219ee7d415c304e06ee",
   "conditions": {
     "Bonfire": [
       {
@@ -349,6 +349,12 @@
     ],
     "Bisque Doll": [
       {
+        "title": "변신 세트",
+        "items": [
+          "Conjoined 세트에 포함됩니다."
+        ]
+      },
+      {
         "title": "획득 방법",
         "items": [
           "아이템 배열에 등록되어 있지 않아 원본 아이템의 업그레이드로만 등장합니다."
@@ -360,6 +366,15 @@
         "title": "획득 방법",
         "items": [
           "아이템 배열에 등록되어 있지 않아 원본 아이템의 업그레이드로만 등장합니다."
+        ]
+      }
+    ],
+    "Alcohol Bottle": [
+      {
+        "title": "재시작 조건",
+        "items": [
+          "보스방에는 다시 입장해도 방이 다시 시작되지 않습니다.",
+          "여러 캐릭터가 소지해도 한 번 입장할 때 방은 한 번만 다시 시작합니다."
         ]
       }
     ]
@@ -893,6 +908,45 @@
       ],
       "sources": [
         "astro/collectibles/customs/love-letter.lua"
+      ]
+    },
+    "Keeper's Frame": {
+      "replace": [
+        {
+          "before": "적 처치 시 2초 후 사라지는 동전을 뿌립니다.",
+          "after": "상점 주인이 항상 특수 상점 주인으로 바뀝니다."
+        },
+        {
+          "before": "#이미 Greed를 처치하였을 경우 재입장 시 상점이 복원됩니다.",
+          "after": ""
+        }
+      ],
+      "notes": [
+        "2026-12-07: Astro-Items 53474d4 검토. c36eb48 효과 변경에서 적 처치 시 동전을 뿌리는 MC_POST_NPC_DEATH 처리가 상점 주인을 특수 상점 주인(Variant +3)으로 바꾸는 MC_POST_NPC_INIT 처리로 교체되었지만 한국어 EID 첫 줄은 남아 있어 실제 효과로 고쳤습니다. Greed 처치 후 상점 복원은 구현 코드가 없어 지웠습니다. 영문 EID·info_display·심플 EID는 특수 상점 주인, Greed 미등장, 열쇠 없는 상점 입장의 3가지입니다."
+      ],
+      "sources": [
+        "content/info_display.xml"
+      ]
+    },
+    "Leverage": {
+      "replace": [
+        {
+          "before": "!!! 사용 시 50% 확률로:#{{ArrowGrayRight}} 그 방의 아이템, 픽업을 4배로 복사하거나;#{{ArrowGrayRight}} 그 스테이지에서 {{DamageSmall}}공격력 배율이 10% ~ 50% 감소합니다. (합연산 누적)#3회 실패 시 잠시동안 사용할 수 없으며,",
+          "after": "사용 시 50% 확률로 성공합니다.#{{ArrowGrayRight}} 성공 시 그 방의 아이템과 픽업을 4배로 복사하며, 60초 동안 사용할 수 없습니다.#{{ArrowGrayRight}} 실패 시 그 스테이지에서 {{DamageSmall}}공격력 배율이 10~50% 감소합니다. (합연산 누적)#3회 실패 시 60초 동안 사용할 수 없으며,"
+        }
+      ],
+      "notes": [
+        "2026-12-07: Astro-Items 53474d4 검토. EID가 두 결과를 '복사하거나;'로 나열하는 형식으로 바뀌어 성공·실패를 구분했습니다. 성공 시 사용 금지(VI_DURATION 60초)는 코드에 그대로 있지만 새 EID에서 빠져 되살렸고, 사이드카 사용 금지 시간도 SIDECAR_DURATION 60초로 적었습니다. 성공 효과는 복제(Diplopia) 2회 사용입니다."
+      ]
+    },
+    "Bisque Doll": {
+      "notes": [
+        "2026-12-07: Astro-Items 53474d4 검토. EID가 부두 머리·넘나 무서운 것 효과를 실제 결과(주변 적 공포, 저주방 추가·위치 표시, 저주방 구조 변경과 동전)로 풀어 쓰고 Conjoined 세트 문구를 지웠습니다. content/items.xml의 baby 태그는 그대로여서 변신 세트 조건으로 옮겼습니다."
+      ]
+    },
+    "Alcohol Bottle": {
+      "notes": [
+        "2026-12-07: Astro-Items 53474d4 검토. 4c64265 버프로 방 재시작 시 그림자의 책을 사용해 10초 무적이 생겼고(EID 반영), 보스방은 재시작 대상에서 빠졌습니다. 첫 번째로 발동한 캐릭터에서 반복을 멈추므로(break) 방은 한 번만 다시 시작합니다."
       ]
     }
   },

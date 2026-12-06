@@ -1,9 +1,9 @@
 {
-  "reviewed": "2026-11-30",
-  "version": "1.401",
+  "reviewed": "2026-12-07",
+  "version": "1.405",
   "sources": {
-    "Astrobirth": "02b31e7c07ff496d1ec1d15ae851e6e7620d9924",
-    "Astro-Items": "4b17dcbdda521ef29b059250844420ddb6046c14"
+    "Astrobirth": "eaae067627542684a840574d8abc0b607652d7e7",
+    "Astro-Items": "53474d4e1af2ffebeaa1d219ee7d415c304e06ee"
   },
   "sections": [
     {
