@@ -216,7 +216,7 @@ Astro:AddCallback(
             return
         end
 
-        if Input.IsButtonPressed(Keyboard.KEY_LEFT_SHIFT, 0) then
+        if buttonAction ~= 33 and Input.IsButtonPressed(Keyboard.KEY_LEFT_SHIFT, 0) then
             return
         end
 
