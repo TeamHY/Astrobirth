@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "reviewed": "2026-12-07",
+  "reviewed": "2026-12-14",
   "sources": {
-    "Astrobirth": "eaae067627542684a840574d8abc0b607652d7e7",
-    "Astro-Items": "53474d4e1af2ffebeaa1d219ee7d415c304e06ee"
+    "Astrobirth": "9b222ea3a78206203b3004729ee4a35d7fc5c8bf",
+    "Astro-Items": "0508a0e30a2850177d38fd371197b734956c4339"
   },
   "reviewMethod": "Reachable released Lua reviewed by functional groups; XML semantic differences; EID name comparison.",
   "limits": [
@@ -585,7 +585,7 @@
     {
       "project": "Astrobirth",
       "file": "astro-fight/penalty.lua",
-      "sha256": "6564c2bb5e87ba796644da15bbcfcc454614a331fc7cd6ea7fbd18a7724c1a39",
+      "sha256": "0ba58b335001d9e7a710dc792a471914152b9e65b086c7bbfe4ec014f5d26945",
       "refs": [
         "index.html#lost-shield",
         "index.html#pause",
@@ -2999,7 +2999,7 @@
     {
       "project": "Astro-Items",
       "file": "astro/collectibles/customs/birthright-keeper.lua",
-      "sha256": "9c206723465259fe8f746251f2b4e3fca2329c39103f639c0f7a92badfccbfd8",
+      "sha256": "668fdf79941a4a985b3ea946d6aaf8fe233ad36bca99bf50baa049c788595277",
       "refs": [
         "items.html#astro-keeper-s-frame"
       ],
@@ -5149,7 +5149,7 @@
     {
       "project": "Astro-Items",
       "file": "astro/collectibles/ex-upgrade.lua",
-      "sha256": "2b22917fb9b0beb9bd61f972dfb1fb3519a2aeb2dafb95c65bf86d4fe826344f",
+      "sha256": "59cc00a7756da74eb0e7de4c462c5f4876a703322bf1ef0bacd5bfa4683d8abb",
       "refs": [
         "index.html#item-upgrade",
         "index.html#planet-upgrade",

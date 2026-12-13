@@ -729,7 +729,7 @@ class Verification:
         guide = self.load_json(DOCS / "guide-content.json")
         self.require(upgrades["commit"] == guide["sources"]["Astro-Items"], "업그레이드 확률의 기준 커밋이 가이드와 다릅니다.")
         patterns = upgrades["patterns"]
-        self.require(Counter(p["group"] for p in patterns) == {"standard-auto": 50, "planet-auto": 11, "manual-only": 13}, "업그레이드 전체 목록에서 패턴이 누락되거나 중복되었습니다.")
+        self.require(Counter(p["group"] for p in patterns) == {"standard-auto": 51, "planet-auto": 11, "manual-only": 13}, "업그레이드 전체 목록에서 패턴이 누락되거나 중복되었습니다.")
         self.require(len({p["originalSymbol"] for p in patterns}) == len(patterns), "행성의 별도 판정을 포함해 동일 원본의 업그레이드가 중복되었습니다.")
         for entry in upgrades["entries"]:
             expected = [[p["original"]["title"], p["target"]["title"], str(p["chance"]) + "%"] for p in patterns if p["group"] == entry["id"]]

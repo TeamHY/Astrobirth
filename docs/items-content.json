@@ -54627,9 +54627,9 @@
           "generatedBy": "astro-items"
         },
         {
-          "title": "획득 경로",
+          "title": "획득 방법",
           "items": [
-            "성스러운 심장에서 이 아이템으로 바뀌는 업그레이드는 현재 비활성화되어 있습니다. 성스러운 심장의 업그레이드 대상이 성스러운 심장 자신으로 등록되어 있습니다."
+            "숨김 아이템이며 아이템 배열에 등록되어 있지 않아 성스러운 심장의 업그레이드로만 등장합니다. 방 바닥의 성스러운 심장에 알비레오를 사용해도 이 아이템으로 바뀝니다."
           ],
           "generatedBy": "astro-items"
         }
@@ -54671,7 +54671,8 @@
         "astro/collectibles/ex-upgrade.lua"
       ],
       "agentNotes": [
-        "2026-11-02: 숨김 아이템이며 ex-upgrade.lua의 PLANETARIUM_UPGRADE_LIST에서 Sacred Heart의 Id가 Sacred Heart 자신으로 바뀌었습니다(커밋 메시지: 아스트로 불심 임시 조정). 효과는 숨김 성스러운 심장 대신 캐시 평가로 사거리 +3·유도·눈물 색을 적용합니다."
+        "2026-11-02: 숨김 아이템이며 ex-upgrade.lua의 PLANETARIUM_UPGRADE_LIST에서 Sacred Heart의 Id가 Sacred Heart 자신으로 바뀌었습니다(커밋 메시지: 아스트로 불심 임시 조정). 효과는 숨김 성스러운 심장 대신 캐시 평가로 사거리 +3·유도·눈물 색을 적용합니다.",
+        "2026-12-14: Astro-Items 0508a0e 검토. PLANETARIUM_UPGRADE_LIST에서 Sacred Heart의 Id가 다시 Astro Sacred Heart가 되어 원본 등장 시 10% 자동 대체와 알비레오 직접 변환이 복귀했습니다. 획득 방법 조건을 비활성화 안내에서 업그레이드 경로로 바꿨습니다."
       ]
     },
     {
@@ -60770,7 +60771,8 @@
         "content/info_display.xml"
       ],
       "agentNotes": [
-        "2026-12-07: Astro-Items 53474d4 검토. c36eb48 효과 변경에서 적 처치 시 동전을 뿌리는 MC_POST_NPC_DEATH 처리가 상점 주인을 특수 상점 주인(Variant +3)으로 바꾸는 MC_POST_NPC_INIT 처리로 교체되었지만 한국어 EID 첫 줄은 남아 있어 실제 효과로 고쳤습니다. Greed 처치 후 상점 복원은 구현 코드가 없어 지웠습니다. 영문 EID·info_display·심플 EID는 특수 상점 주인, Greed 미등장, 열쇠 없는 상점 입장의 3가지입니다."
+        "2026-12-07: Astro-Items 53474d4 검토. c36eb48 효과 변경에서 적 처치 시 동전을 뿌리는 MC_POST_NPC_DEATH 처리가 상점 주인을 특수 상점 주인(Variant +3)으로 바꾸는 MC_POST_NPC_INIT 처리로 교체되었지만 한국어 EID 첫 줄은 남아 있어 실제 효과로 고쳤습니다. Greed 처치 후 상점 복원은 구현 코드가 없어 지웠습니다. 영문 EID·info_display·심플 EID는 특수 상점 주인, Greed 미등장, 열쇠 없는 상점 입장의 3가지입니다.",
+        "2026-12-14: Astro-Items c2471fe 검토. 한국어·영문 EID에서 적 처치 시 동전을 뿌리는 첫 줄이 삭제되었습니다. 구현은 그대로이므로 EID에 없는 특수 상점 주인 변환을 첫 줄로 넣고, 구현이 없는 Greed 처치 후 상점 복원 문구는 계속 지웁니다."
       ]
     }
   ]
