@@ -202,7 +202,7 @@
     <item id="203" quality="3" tags="summonable offensive nocantrip"/>
     <item id="204" quality="1" tags="nolostbr summonable"/>
     <item id="205" quality="2" tags="nolostbr summonable nocantrip"/>
-    <item id="206" quality="2" tags="summonable tearsup offensive"/>
+    <item id="206" quality="2" tags="noeden summonable tearsup offensive"/>
     <item id="207" quality="2" tags="summonable monstermanual"/>
     <item id="208" quality="2" tags="summonable offensive"/>
     <item id="209" quality="2" tags="poop summonable offensive"/>
@@ -574,7 +574,7 @@
     <item id="576" quality="1" tags="poop summonable offensive"/>
     <item id="577" quality="4" tags="offensive nocantrip noeden"/>
     <item id="578" quality="1" tags="offensive"/>
-    <item id="579" quality="3" tags="summonable offensive"/>
+    <item id="579" quality="3" tags="noeden summonable offensive"/>
     <item id="580" quality="3" tags="offensive nogreed"/>
     <item id="581" quality="4" tags="summonable monstermanual fly"/>
     <item id="582" quality="1" tags="mushroom offensive"/>
