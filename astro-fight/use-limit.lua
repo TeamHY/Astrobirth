@@ -1,6 +1,8 @@
 ---@type table<CollectibleType, integer>
 local STAGE_LIMIT = {
     [CollectibleType.COLLECTIBLE_TELEPORT] = 10,
+    [Astro.Collectible.HYPER_QUANTUM_DICE] = 2,
+    [Astro.Collectible.ALMAGEST] = 1,
 }
 
 ---@type table<CollectibleType, integer>
