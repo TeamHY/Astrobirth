@@ -10,6 +10,7 @@ require "astro-fight.rooms.chest-room"
 require "astro-fight.rooms.death-certificate-room"
 require "astro-fight.rooms.room-boss"
 require "astro-fight.rooms.void-portal"
+require "astro-fight.rooms.door-lock"
 
 -- Backdrop Start
 
