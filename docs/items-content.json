@@ -7778,15 +7778,14 @@
       "name": "1up!",
       "number": 11,
       "kind": "passive",
-      "scene": "첫 층 등장 제한 · 가격·퀄리티·충전 · 배열 설정 변경",
-      "body": "첫 층에서는 선택되어도 다른 아이템으로 다시 뽑습니다. 기본 게임과 달라진 설정은 아래에 정리했습니다.",
+      "scene": "가격·퀄리티·충전 · 배열 설정 변경",
+      "body": "기본 게임과 달라진 설정은 아래에 정리했습니다.",
       "tag": "설정 변경",
       "image": "assets/items/1up-11.png",
       "keywords": "1up! 11",
       "source": "resources/items.xml",
       "resourceOnly": true,
       "changeKinds": [
-        "effect",
         "config",
         "pool"
       ],
@@ -7806,13 +7805,9 @@
       ],
       "extraSources": [
         "resources/itempools.xml",
-        "resources/items_metadata.xml",
-        "astro-fight/1stage-quality.lua"
+        "resources/items_metadata.xml"
       ],
       "origin": "base",
-      "rules": [
-        "첫 층에서는 방 종류와 루트에 관계없이 1up!이 선택되면 다른 아이템으로 다시 뽑습니다."
-      ],
       "poolTable": {
         "caption": "배열별 등장 설정 변경",
         "columns": [
@@ -20153,10 +20148,17 @@
           "items": [
             "악마 거래의 빨간 하트 기본 가격: 기본 가격 → 2칸입니다. 체력 구성에 따른 거래 방식은 별도로 적용됩니다."
           ]
+        },
+        {
+          "title": "퀄리티·분류 설정",
+          "items": [
+            "아이템 퀄리티: 3 → 2입니다. 다음 판 금지 후보 등 퀄리티를 검사하는 규칙에도 적용됩니다."
+          ]
         }
       ],
       "extraSources": [
-        "resources/itempools.xml"
+        "resources/itempools.xml",
+        "resources/items_metadata.xml"
       ],
       "origin": "base",
       "poolTable": {
@@ -20822,7 +20824,7 @@
         {
           "title": "퀄리티·분류 설정",
           "items": [
-            "아이템 퀄리티: 4 → 3입니다. 다음 판 금지 후보 등 퀄리티를 검사하는 규칙에도 적용됩니다."
+            "아이템 퀄리티: 4 → 5입니다. 다음 판 금지 후보 등 퀄리티를 검사하는 규칙에도 적용됩니다."
           ]
         }
       ],
@@ -26046,7 +26048,8 @@
           "title": "퀄리티·분류 설정",
           "items": [
             "조합용 퀄리티: 1 → 기본 퀄리티입니다.",
-            "아이템 퀄리티: 0 → 2입니다. 다음 판 금지 후보 등 퀄리티를 검사하는 규칙에도 적용됩니다."
+            "아이템 퀄리티: 0 → 2입니다. 다음 판 금지 후보 등 퀄리티를 검사하는 규칙에도 적용됩니다.",
+            "분류 추가: 에덴 무작위 시작 아이템 제외입니다."
           ]
         }
       ],
@@ -40338,7 +40341,7 @@
       "name": "Spirit Sword",
       "number": 579,
       "kind": "passive",
-      "scene": "배열 설정 변경",
+      "scene": "가격·퀄리티·충전 · 배열 설정 변경",
       "body": "기본 게임과 달라진 설정은 아래에 정리했습니다.",
       "tag": "설정 변경",
       "image": "assets/items/spirit-sword-579.png",
@@ -40346,12 +40349,21 @@
       "source": "resources/items.xml",
       "resourceOnly": true,
       "changeKinds": [
+        "config",
         "pool"
       ],
       "extraSources": [
-        "resources/itempools.xml"
+        "resources/itempools.xml",
+        "resources/items_metadata.xml"
       ],
-      "effectGroups": [],
+      "effectGroups": [
+        {
+          "title": "퀄리티·분류 설정",
+          "items": [
+            "분류 추가: 에덴 무작위 시작 아이템 제외입니다."
+          ]
+        }
+      ],
       "origin": "base",
       "poolTable": {
         "caption": "배열별 등장 설정 변경",
@@ -53367,7 +53379,15 @@
       "tag": "Astro-Items 추가",
       "keywords": "Amazing Chaos Scroll of Goodness 놀라운 긍정의 혼돈의 주문서",
       "rules": [],
-      "effectGroups": [],
+      "effectGroups": [
+        {
+          "title": "획득 방법",
+          "items": [
+            "아이템 배열에 등록되어 있지 않아 원본 아이템의 업그레이드로만 등장합니다."
+          ],
+          "generatedBy": "astro-items"
+        }
+      ],
       "changeKinds": [
         "effect"
       ],
@@ -53460,6 +53480,9 @@
       "itemSources": [
         "content/items.xml",
         "astro/collectibles/customs/amazing-chaos-scroll-of-goodness.lua"
+      ],
+      "agentNotes": [
+        "2026-12-21: Astro-Items 5fb56390 검토. 모든 아이템 배열에서 빠졌고 ex-upgrade.lua UPGRADE_LIST의 놀라운 혼돈의 주문서 40% 업그레이드로만 등장합니다. 놀라운 혼돈의 주문서는 여러 배열에서 가중치 1로 재설정되었습니다."
       ]
     },
     {
@@ -53816,7 +53839,15 @@
       "tag": "Astro-Items 추가",
       "keywords": "TAANA - Defense Helper TAANA - 방어 도우미",
       "rules": [],
-      "effectGroups": [],
+      "effectGroups": [
+        {
+          "title": "방어막 조건",
+          "items": [
+            "방어막은 한 게임에서 이 아이템을 처음 획득할 때만 제공합니다. 다시 획득해도 추가로 제공하지 않습니다."
+          ],
+          "generatedBy": "astro-items"
+        }
+      ],
       "changeKinds": [
         "effect"
       ],
@@ -53830,6 +53861,11 @@
       "eidEffects": [
         [
           {
+            "text": "피격 시 피해를 1회 무시하는 방어막을 제공합니다."
+          }
+        ],
+        [
+          {
             "item": "올백"
           },
           {
@@ -53840,6 +53876,9 @@
       "itemSources": [
         "content/items.xml",
         "astro/collectibles/customs/manapoly-dolls-sets.lua"
+      ],
+      "agentNotes": [
+        "2026-12-21: Astro-Items 345ce1c8·6dad513b 검토. 첫 획득(IsFirstAdded) 시 Holy Card 효과와 신성한 망토 효과를 부여하는 처리와 EID 첫 줄이 추가되었습니다. 상점 가격 7, 상점 계열 배열 가중치 1로 바뀌었습니다."
       ]
     },
     {
@@ -59991,6 +60030,14 @@
             "선택 화면에서 버리기 버튼을 누르면 적용하지 않고 닫습니다."
           ],
           "generatedBy": "astro-items"
+        },
+        {
+          "title": "대결 사용 횟수",
+          "items": [
+            "대결에서는 스테이지당 2번까지 사용할 수 있습니다. 선택 화면을 여는 사용과 고른 값을 적용하는 사용을 각각 1번으로 세므로, 한 스테이지에서 값을 적용할 수 있는 횟수는 사실상 1번입니다.",
+            "횟수를 모두 쓴 뒤 사용하면 효과가 나가지 않고 충전도 그대로 남습니다. 남은 횟수는 사용할 때마다 캐릭터 위에 잠시 표시합니다."
+          ],
+          "generatedBy": "astro-items"
         }
       ],
       "changeKinds": [
@@ -60025,7 +60072,11 @@
       ],
       "agentNotes": [
         "2026-11-02 문장 검토: EID 원문은 보존하고 어색한 표현과 아이콘으로만 표시된 능력치 이름을 정리했습니다.",
-        "Astro.MegaUI 선택 화면을 사용합니다. 첫 사용은 화면만 열고 충전을 소모하지 않으며, 다시 사용하면 선택한 값만큼 스핀업 주사위(+) 또는 스핀다운 주사위(-)를 반복 사용합니다."
+        "Astro.MegaUI 선택 화면을 사용합니다. 첫 사용은 화면만 열고 충전을 소모하지 않으며, 다시 사용하면 선택한 값만큼 스핀업 주사위(+) 또는 스핀다운 주사위(-)를 반복 사용합니다.",
+        "2026-12-21: Astrobirth 928f02a 검토. use-limit.lua STAGE_LIMIT에 2회로 추가되었습니다. MegaUI는 화면 열기와 적용 모두 MC_USE_ITEM(activeSlot ≥ 0)을 거치고, Astrobirth 카운터는 IMPORTANT 우선순위로 먼저 실행되므로 두 사용을 각각 셉니다."
+      ],
+      "extraSources": [
+        "astro-fight/use-limit.lua"
       ]
     },
     {
@@ -60143,6 +60194,14 @@
             "사용해도 사라지지 않습니다."
           ],
           "generatedBy": "astro-items"
+        },
+        {
+          "title": "대결 사용 횟수",
+          "items": [
+            "대결에서는 스테이지당 1번만 사용할 수 있습니다. 횟수를 모두 쓴 뒤 사용하면 효과가 나가지 않고 충전도 그대로 남습니다.",
+            "처음 획득할 때 12칸 중 6칸이 충전된 상태입니다."
+          ],
+          "generatedBy": "astro-items"
         }
       ],
       "changeKinds": [
@@ -60173,6 +60232,12 @@
       "itemSources": [
         "content/items.xml",
         "astro/collectibles/customs/almagest.lua"
+      ],
+      "extraSources": [
+        "astro-fight/use-limit.lua"
+      ],
+      "agentNotes": [
+        "2026-12-21: Astrobirth 928f02a 검토. use-limit.lua STAGE_LIMIT에 1회로 추가되었습니다. Astro-Items fffa4a31·34554a4a에서 initcharge=6, 상점 가격 15로 바뀌고 책방 배열(가중치 0.2)에 추가되었습니다."
       ]
     },
     {

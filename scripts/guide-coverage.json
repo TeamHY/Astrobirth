@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "reviewed": "2026-12-14",
+  "reviewed": "2026-12-21",
   "sources": {
-    "Astrobirth": "9b222ea3a78206203b3004729ee4a35d7fc5c8bf",
-    "Astro-Items": "0508a0e30a2850177d38fd371197b734956c4339"
+    "Astrobirth": "318d5dd28e9219765ec6a2cdfcbd7284d3d0a405",
+    "Astro-Items": "6dad513b1bc52f6180764d9f8dc3554af93fe4ff"
   },
   "reviewMethod": "Reachable released Lua reviewed by functional groups; XML semantic differences; EID name comparison.",
   "limits": [
@@ -12,7 +12,7 @@
     "Entity definitions describe available data; spawn conditions are stated separately."
   ],
   "counts": {
-    "activeLuaModules": 60,
+    "activeLuaModules": 61,
     "baseFightModules": 22,
     "qa": 25,
     "items": 957,
@@ -22,10 +22,9 @@
     {
       "project": "Astrobirth",
       "file": "astro-fight/1stage-quality.lua",
-      "sha256": "f973d59fb4329630fc829741018be727c036261d2e70450612278d29178eeaab",
+      "sha256": "3ca1f8de881e81322169348c67b691fcb74496f77caffc6ebd844cf587910863",
       "refs": [
         "index.html#first-treasure",
-        "items.html#1up-11",
         "items.html#a-dollar-18",
         "rules.html#choice-details"
       ],
@@ -682,8 +681,19 @@
     },
     {
       "project": "Astrobirth",
+      "file": "astro-fight/rooms/door-lock.lua",
+      "sha256": "a8f8589778b6548b5dd3c07c6780e50148ef0b1d7243ab1fa3b9b665d0453102",
+      "refs": [
+        "index.html#choice",
+        "rules.html#door-lock"
+      ],
+      "activeModule": true,
+      "baseFightBranch": false
+    },
+    {
+      "project": "Astrobirth",
       "file": "astro-fight/rooms/init.lua",
-      "sha256": "fccbbf85e1a73cc480482de7578e83b6dc02c2391cb86fb8b136f9f2f7776819",
+      "sha256": "2b29159286d6df462e8f7d913140c169913b690e1f9d1c273602637772780814",
       "refs": [
         "index.html#choice",
         "index.html#ez-mode",
@@ -696,6 +706,7 @@
         "rules.html#boss-common-rewards",
         "rules.html#choice-details",
         "rules.html#dogma-transition",
+        "rules.html#door-lock",
         "rules.html#extra-room-items",
         "rules.html#holy-shield-penalty",
         "rules.html#machines",
@@ -818,8 +829,10 @@
     {
       "project": "Astrobirth",
       "file": "astro-fight/use-limit.lua",
-      "sha256": "9b179534dfd8723899454e77f0887d25d77b2d452ef0c81bbf88ba7d5d5e59d4",
+      "sha256": "df5b3bbd82e6e0307c8c189776c00d42f12054a21e0f392dba1bf4dbb20e43fe",
       "refs": [
+        "items.html#astro-almagest",
+        "items.html#astro-hyper-quantum-dice",
         "items.html#eden-s-soul-490",
         "items.html#teleport-2-0-419",
         "items.html#teleport-44"
@@ -2183,7 +2196,7 @@
     {
       "project": "Astrobirth",
       "file": "resources/items_metadata.xml",
-      "sha256": "529eccb812d656654097f4ed00dce95c971c2b58ec125cad8974b773a0f37fc9",
+      "sha256": "6aadcac4d32fb59adb1c70b7acd0343fe494f0fabf266d9a6f0a46596bdc478f",
       "refs": [
         "items.html#1up-11",
         "items.html#2spooky-554",
@@ -2490,6 +2503,7 @@
         "items.html#spin-to-win-655",
         "items.html#spirit-of-the-night-159",
         "items.html#spirit-shackles-674",
+        "items.html#spirit-sword-579",
         "items.html#spoon-bender-3",
         "items.html#sprinkler-516",
         "items.html#squeezy-196",
@@ -2509,6 +2523,7 @@
         "items.html#tech-5-244",
         "items.html#technology",
         "items.html#technology-2-152",
+        "items.html#technology-zero-524",
         "items.html#teleport-2-0-419",
         "items.html#terra-592",
         "items.html#the-belt-28",
@@ -3875,7 +3890,7 @@
     {
       "project": "Astro-Items",
       "file": "astro/collectibles/customs/manapoly-dolls-sets.lua",
-      "sha256": "8abc7965ff08912de8df2501985c27fe2d6fffab4b06bc561d8354a283863206",
+      "sha256": "c28383ee66032c0a1f8d4865821fdd8658dfd96991465b74f6349b20a52a341f",
       "refs": [
         "index.html#perfection",
         "index.html#perfection-loss",
@@ -5564,7 +5579,7 @@
     {
       "project": "Astro-Items",
       "file": "content/info_display.xml",
-      "sha256": "465537b2d7083ecaafda652db195f9e53e27b8dcc16cdb86c94a29da543cad2f",
+      "sha256": "9ea9ce307c731cf5ca7f38c1acb041bc853a2a2213ab45f9c85a2e90c9fe6566",
       "refs": [
         "items.html#astro-keeper-s-frame"
       ],
@@ -5574,7 +5589,7 @@
     {
       "project": "Astro-Items",
       "file": "content/items.xml",
-      "sha256": "22be91f2e9defaf7e49ab27977f10ed93adce58b3dc210a058839bb92aec8a98",
+      "sha256": "210e89b49f9e0b6c0247e283154e2476720edcccbcf57ef8f9345badb38ac016",
       "refs": [
         "items.html#astro-24k-copter",
         "items.html#astro-3-body-problem",
@@ -6271,6 +6286,15 @@
       "group": "timed-pickup-removal-and-quickpickup-flag",
       "refs": [
         "rules.html#chest-room"
+      ]
+    },
+    {
+      "project": "Astrobirth",
+      "file": "astro-fight/rooms/door-lock.lua",
+      "group": "special-room-door-lock-by-stage",
+      "refs": [
+        "index.html#choice",
+        "rules.html#door-lock"
       ]
     },
     {

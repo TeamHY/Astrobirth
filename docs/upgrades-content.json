@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "reviewed": "2026-12-14",
-  "commit": "0508a0e30a2850177d38fd371197b734956c4339",
+  "reviewed": "2026-12-21",
+  "commit": "6dad513b1bc52f6180764d9f8dc3554af93fe4ff",
   "sourceSHA256": "59cc00a7756da74eb0e7de4c462c5f4876a703322bf1ef0bacd5bfa4683d8abb",
   "intro": "원본 아이템이 새로 등장할 때 정해진 확률로 강화 아이템이 대신 나오는 패턴을 모두 정리했습니다. 일반 아이템·행성의 확률과 자동 변환이 없는 대상을 구분합니다.",
   "entries": [

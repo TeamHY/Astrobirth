@@ -4529,13 +4529,17 @@
       "number": 206,
       "entry": "guillotine-206",
       "changes": {
-        "quality": {
-          "before": "0",
-          "after": "2"
-        },
         "craftquality": {
           "before": "1",
           "after": null
+        },
+        "tags": {
+          "before": "summonable tearsup offensive",
+          "after": "noeden summonable tearsup offensive"
+        },
+        "quality": {
+          "before": "0",
+          "after": "2"
         }
       }
     },
@@ -6158,6 +6162,17 @@
     },
     {
       "kind": "item",
+      "number": 524,
+      "entry": "technology-zero-524",
+      "changes": {
+        "quality": {
+          "before": "3",
+          "after": "2"
+        }
+      }
+    },
+    {
+      "kind": "item",
       "number": 525,
       "entry": "leprosy-525",
       "changes": {
@@ -6362,7 +6377,7 @@
       "changes": {
         "quality": {
           "before": "4",
-          "after": "3"
+          "after": "5"
         }
       }
     },
@@ -6481,6 +6496,17 @@
         "quality": {
           "before": "0",
           "after": "1"
+        }
+      }
+    },
+    {
+      "kind": "item",
+      "number": 579,
+      "entry": "spirit-sword-579",
+      "changes": {
+        "tags": {
+          "before": "summonable offensive",
+          "after": "noeden summonable offensive"
         }
       }
     },
