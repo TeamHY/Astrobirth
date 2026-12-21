@@ -1,10 +1,10 @@
 ---
 
 local LOCK_SECONDS = {
-    [LevelStage.STAGE1_1] = { [RoomType.ROOM_TREASURE] = 10, [RoomType.ROOM_DEVIL] = 15, [RoomType.ROOM_ANGEL] = 15, [RoomType.ROOM_SHOP] = 5, [RoomType.ROOM_SECRET] = 3 },
-    [LevelStage.STAGE1_2] = { [RoomType.ROOM_TREASURE] = 10, [RoomType.ROOM_DEVIL] = 15, [RoomType.ROOM_ANGEL] = 15, [RoomType.ROOM_SHOP] = 5, [RoomType.ROOM_SECRET] = 3 },
-    [LevelStage.STAGE2_1] = { [RoomType.ROOM_TREASURE] = 10, [RoomType.ROOM_DEVIL] = 15, [RoomType.ROOM_ANGEL] = 15, [RoomType.ROOM_SHOP] = 5, [RoomType.ROOM_SECRET] = 3 },
-    [LevelStage.STAGE2_2] = { [RoomType.ROOM_TREASURE] = 10, [RoomType.ROOM_DEVIL] = 15, [RoomType.ROOM_ANGEL] = 15, [RoomType.ROOM_SHOP] = 5, [RoomType.ROOM_SECRET] = 3 },
+    [LevelStage.STAGE1_1] = { [RoomType.ROOM_TREASURE] = 10, [RoomType.ROOM_DEVIL] = 15, [RoomType.ROOM_ANGEL] = 15, [RoomType.ROOM_SHOP] = 10, [RoomType.ROOM_SECRET] = 3 },
+    [LevelStage.STAGE1_2] = { [RoomType.ROOM_TREASURE] = 10, [RoomType.ROOM_DEVIL] = 15, [RoomType.ROOM_ANGEL] = 15, [RoomType.ROOM_SHOP] = 10, [RoomType.ROOM_SECRET] = 3 },
+    [LevelStage.STAGE2_1] = { [RoomType.ROOM_TREASURE] = 10, [RoomType.ROOM_DEVIL] = 15, [RoomType.ROOM_ANGEL] = 15, [RoomType.ROOM_SHOP] = 10, [RoomType.ROOM_SECRET] = 3 },
+    [LevelStage.STAGE2_2] = { [RoomType.ROOM_TREASURE] = 10, [RoomType.ROOM_DEVIL] = 15, [RoomType.ROOM_ANGEL] = 15, [RoomType.ROOM_SHOP] = 10, [RoomType.ROOM_SECRET] = 3 },
     [LevelStage.STAGE3_1] = { [RoomType.ROOM_TREASURE] = 7, [RoomType.ROOM_DEVIL] = 10, [RoomType.ROOM_ANGEL] = 10, [RoomType.ROOM_SHOP] = 3, [RoomType.ROOM_SECRET] = 2 },
     [LevelStage.STAGE3_2] = { [RoomType.ROOM_TREASURE] = 7, [RoomType.ROOM_DEVIL] = 10, [RoomType.ROOM_ANGEL] = 10, [RoomType.ROOM_SHOP] = 3, [RoomType.ROOM_SECRET] = 2 },
     [LevelStage.STAGE4_1] = { [RoomType.ROOM_TREASURE] = 5, [RoomType.ROOM_DEVIL] = 7, [RoomType.ROOM_ANGEL] = 7, [RoomType.ROOM_SHOP] = 2, [RoomType.ROOM_SECRET] = 0 },
@@ -25,6 +25,9 @@ local notifiedSeconds = 0
 ---@type table<DoorSlot, integer>
 local closedSlots = {}
 
+---@type table<integer, boolean>
+local triggeredRoomIndices = {}
+
 local function HasCollectible()
     for _, entity in ipairs(Isaac.FindByType(EntityType.ENTITY_PICKUP, PickupVariant.PICKUP_COLLECTIBLE)) do
         if entity.SubType ~= CollectibleType.COLLECTIBLE_NULL then
@@ -36,6 +39,13 @@ local function HasCollectible()
 end
 
 Astro:AddCallback(
+    ModCallbacks.MC_POST_NEW_LEVEL,
+    function(_)
+        triggeredRoomIndices = {}
+    end
+)
+
+Astro:AddCallback(
     ModCallbacks.MC_POST_NEW_ROOM,
     function(_)
         unlockFrame = 0
@@ -44,9 +54,11 @@ Astro:AddCallback(
 
         local level = Game():GetLevel()
         local room = Game():GetRoom()
+        local roomIndex = level:GetCurrentRoomIndex()
         local seconds = (LOCK_SECONDS[level:GetAbsoluteStage()] or {})[room:GetType()] or 0
 
-        if seconds > 0 and HasCollectible() then
+        if seconds > 0 and not triggeredRoomIndices[roomIndex] and HasCollectible() then
+            triggeredRoomIndices[roomIndex] = true
             unlockFrame = Game():GetFrameCount() + seconds * 30
         end
     end
