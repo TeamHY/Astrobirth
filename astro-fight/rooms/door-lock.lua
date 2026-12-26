@@ -14,6 +14,17 @@ local LOCK_SECONDS = {
     [LevelStage.STAGE6] = { [RoomType.ROOM_TREASURE] = 0, [RoomType.ROOM_DEVIL] = 3, [RoomType.ROOM_ANGEL] = 3, [RoomType.ROOM_SHOP] = 0, [RoomType.ROOM_SECRET] = 0 },
 }
 
+local REPENTANCE_LOCK_SECONDS = {
+    [LevelStage.STAGE1_1] = { [RoomType.ROOM_TREASURE] = 7, [RoomType.ROOM_DEVIL] = 7, [RoomType.ROOM_ANGEL] = 7, [RoomType.ROOM_SHOP] = 7, [RoomType.ROOM_SECRET] = 0 },
+    [LevelStage.STAGE1_2] = { [RoomType.ROOM_TREASURE] = 7, [RoomType.ROOM_DEVIL] = 7, [RoomType.ROOM_ANGEL] = 7, [RoomType.ROOM_SHOP] = 7, [RoomType.ROOM_SECRET] = 0 },
+    [LevelStage.STAGE2_1] = { [RoomType.ROOM_TREASURE] = 7, [RoomType.ROOM_DEVIL] = 7, [RoomType.ROOM_ANGEL] = 7, [RoomType.ROOM_SHOP] = 7, [RoomType.ROOM_SECRET] = 0 },
+    [LevelStage.STAGE2_2] = { [RoomType.ROOM_TREASURE] = 7, [RoomType.ROOM_DEVIL] = 7, [RoomType.ROOM_ANGEL] = 7, [RoomType.ROOM_SHOP] = 7, [RoomType.ROOM_SECRET] = 0 },
+    [LevelStage.STAGE3_1] = { [RoomType.ROOM_TREASURE] = 7, [RoomType.ROOM_DEVIL] = 7, [RoomType.ROOM_ANGEL] = 7, [RoomType.ROOM_SHOP] = 3, [RoomType.ROOM_SECRET] = 0 },
+    [LevelStage.STAGE3_2] = { [RoomType.ROOM_TREASURE] = 7, [RoomType.ROOM_DEVIL] = 7, [RoomType.ROOM_ANGEL] = 7, [RoomType.ROOM_SHOP] = 3, [RoomType.ROOM_SECRET] = 2 },
+    [LevelStage.STAGE4_1] = { [RoomType.ROOM_TREASURE] = 5, [RoomType.ROOM_DEVIL] = 7, [RoomType.ROOM_ANGEL] = 7, [RoomType.ROOM_SHOP] = 2, [RoomType.ROOM_SECRET] = 0 },
+    [LevelStage.STAGE4_2] = { [RoomType.ROOM_TREASURE] = 5, [RoomType.ROOM_DEVIL] = 7, [RoomType.ROOM_ANGEL] = 7, [RoomType.ROOM_SHOP] = 2, [RoomType.ROOM_SECRET] = 0 },
+}
+
 ---
 
 local CLOSE_ANIMATION_FRAMES = 12
@@ -55,7 +66,8 @@ Astro:AddCallback(
         local level = Game():GetLevel()
         local room = Game():GetRoom()
         local roomIndex = level:GetCurrentRoomIndex()
-        local seconds = (LOCK_SECONDS[level:GetAbsoluteStage()] or {})[room:GetType()] or 0
+        local lockSeconds = level:GetStageType() >= StageType.STAGETYPE_REPENTANCE and REPENTANCE_LOCK_SECONDS or LOCK_SECONDS
+        local seconds = (lockSeconds[level:GetAbsoluteStage()] or {})[room:GetType()] or 0
 
         if seconds > 0 and not triggeredRoomIndices[roomIndex] and HasCollectible() then
             triggeredRoomIndices[roomIndex] = true
