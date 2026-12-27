@@ -1164,6 +1164,10 @@
         "devilprice": {
           "before": null,
           "after": "2"
+        },
+        "shopprice": {
+          "before": null,
+          "after": "25"
         }
       }
     },
@@ -2872,6 +2876,17 @@
         "shopprice": {
           "before": null,
           "after": "22"
+        }
+      }
+    },
+    {
+      "kind": "passive",
+      "number": 634,
+      "entry": "purgatory-634",
+      "changes": {
+        "shopprice": {
+          "before": null,
+          "after": "5"
         }
       }
     },
@@ -12636,11 +12651,6 @@
           "Weight": "1",
           "DecreaseBy": "1",
           "RemoveOn": "0.1"
-        },
-        {
-          "Weight": "1",
-          "DecreaseBy": "1",
-          "RemoveOn": "0.1"
         }
       ]
     },
@@ -13027,7 +13037,7 @@
       "before": null,
       "after": [
         {
-          "Weight": "3",
+          "Weight": "1",
           "DecreaseBy": "1",
           "RemoveOn": "0.1"
         }
@@ -13437,6 +13447,19 @@
     },
     {
       "pool": "shop",
+      "number": 245,
+      "entry": "20-20-245",
+      "before": null,
+      "after": [
+        {
+          "Weight": "1",
+          "DecreaseBy": "1",
+          "RemoveOn": "0.1"
+        }
+      ]
+    },
+    {
+      "pool": "shop",
       "number": 246,
       "entry": "blue-map-246",
       "before": [
@@ -13449,30 +13472,6 @@
       "after": [
         {
           "Weight": "0.25",
-          "DecreaseBy": "1",
-          "RemoveOn": "0.1"
-        }
-      ]
-    },
-    {
-      "pool": "shop",
-      "number": 249,
-      "entry": "there-s-options-249",
-      "before": [
-        {
-          "Weight": "1",
-          "DecreaseBy": "1",
-          "RemoveOn": "0.1"
-        }
-      ],
-      "after": [
-        {
-          "Weight": "1",
-          "DecreaseBy": "1",
-          "RemoveOn": "0.1"
-        },
-        {
-          "Weight": "1",
           "DecreaseBy": "1",
           "RemoveOn": "0.1"
         }
@@ -14418,7 +14417,7 @@
       "before": null,
       "after": [
         {
-          "Weight": "2",
+          "Weight": "1",
           "DecreaseBy": "1",
           "RemoveOn": "0.1"
         }
@@ -14841,6 +14840,19 @@
       "after": [
         {
           "Weight": "0.75",
+          "DecreaseBy": "1",
+          "RemoveOn": "0.1"
+        }
+      ]
+    },
+    {
+      "pool": "shop",
+      "number": 634,
+      "entry": "purgatory-634",
+      "before": null,
+      "after": [
+        {
+          "Weight": "1",
           "DecreaseBy": "1",
           "RemoveOn": "0.1"
         }
@@ -24605,6 +24617,19 @@
     },
     {
       "pool": "beggar",
+      "number": 1,
+      "entry": "the-sad-onion-1",
+      "before": null,
+      "after": [
+        {
+          "Weight": "1",
+          "DecreaseBy": "1",
+          "RemoveOn": "0.1"
+        }
+      ]
+    },
+    {
+      "pool": "beggar",
       "number": 3,
       "entry": "spoon-bender-3",
       "before": null,
@@ -24635,11 +24660,6 @@
       "entry": "halo-of-flies-10",
       "before": null,
       "after": [
-        {
-          "Weight": "1",
-          "DecreaseBy": "1",
-          "RemoveOn": "0.1"
-        },
         {
           "Weight": "1",
           "DecreaseBy": "1",
@@ -24921,6 +24941,19 @@
     },
     {
       "pool": "beggar",
+      "number": 48,
+      "entry": "cupid-s-arrow-48",
+      "before": null,
+      "after": [
+        {
+          "Weight": "1",
+          "DecreaseBy": "1",
+          "RemoveOn": "0.1"
+        }
+      ]
+    },
+    {
+      "pool": "beggar",
       "number": 54,
       "entry": "treasure-map-54",
       "before": [
@@ -25166,7 +25199,7 @@
       "before": null,
       "after": [
         {
-          "Weight": "3",
+          "Weight": "1",
           "DecreaseBy": "1",
           "RemoveOn": "0.1"
         }
@@ -25687,6 +25720,19 @@
     },
     {
       "pool": "beggar",
+      "number": 245,
+      "entry": "20-20-245",
+      "before": null,
+      "after": [
+        {
+          "Weight": "1",
+          "DecreaseBy": "1",
+          "RemoveOn": "0.1"
+        }
+      ]
+    },
+    {
+      "pool": "beggar",
       "number": 246,
       "entry": "blue-map-246",
       "before": [
@@ -25736,11 +25782,6 @@
       "entry": "there-s-options-249",
       "before": null,
       "after": [
-        {
-          "Weight": "1",
-          "DecreaseBy": "1",
-          "RemoveOn": "0.1"
-        },
         {
           "Weight": "1",
           "DecreaseBy": "1",
@@ -26071,6 +26112,19 @@
           "RemoveOn": "0.1"
         }
       ],
+      "after": [
+        {
+          "Weight": "1",
+          "DecreaseBy": "1",
+          "RemoveOn": "0.1"
+        }
+      ]
+    },
+    {
+      "pool": "beggar",
+      "number": 367,
+      "entry": "sticky-bombs-367",
+      "before": null,
       "after": [
         {
           "Weight": "1",
@@ -26592,7 +26646,7 @@
       "before": null,
       "after": [
         {
-          "Weight": "2",
+          "Weight": "1",
           "DecreaseBy": "1",
           "RemoveOn": "0.1"
         }
@@ -26654,6 +26708,19 @@
       "pool": "beggar",
       "number": 542,
       "entry": "slipped-rib-542",
+      "before": null,
+      "after": [
+        {
+          "Weight": "1",
+          "DecreaseBy": "1",
+          "RemoveOn": "0.1"
+        }
+      ]
+    },
+    {
+      "pool": "beggar",
+      "number": 549,
+      "entry": "brittle-bones-549",
       "before": null,
       "after": [
         {
@@ -26918,6 +26985,19 @@
       "after": [
         {
           "Weight": "0.75",
+          "DecreaseBy": "1",
+          "RemoveOn": "0.1"
+        }
+      ]
+    },
+    {
+      "pool": "beggar",
+      "number": 634,
+      "entry": "purgatory-634",
+      "before": null,
+      "after": [
+        {
+          "Weight": "1",
           "DecreaseBy": "1",
           "RemoveOn": "0.1"
         }
@@ -27217,6 +27297,19 @@
       "after": [
         {
           "Weight": "0.1",
+          "DecreaseBy": "1",
+          "RemoveOn": "0.1"
+        }
+      ]
+    },
+    {
+      "pool": "beggar",
+      "number": 729,
+      "entry": "decap-attack-729",
+      "before": null,
+      "after": [
+        {
+          "Weight": "1",
           "DecreaseBy": "1",
           "RemoveOn": "0.1"
         }
@@ -49496,7 +49589,13 @@
           "RemoveOn": "0.1"
         }
       ],
-      "after": null
+      "after": [
+        {
+          "Weight": "1",
+          "DecreaseBy": "1",
+          "RemoveOn": "0.1"
+        }
+      ]
     },
     {
       "pool": "craneGame",
@@ -49562,11 +49661,6 @@
       "entry": "halo-of-flies-10",
       "before": null,
       "after": [
-        {
-          "Weight": "1",
-          "DecreaseBy": "1",
-          "RemoveOn": "0.1"
-        },
         {
           "Weight": "1",
           "DecreaseBy": "1",
@@ -49830,7 +49924,13 @@
           "RemoveOn": "0.1"
         }
       ],
-      "after": null
+      "after": [
+        {
+          "Weight": "1",
+          "DecreaseBy": "1",
+          "RemoveOn": "0.1"
+        }
+      ]
     },
     {
       "pool": "craneGame",
@@ -50208,7 +50308,7 @@
       "before": null,
       "after": [
         {
-          "Weight": "3",
+          "Weight": "1",
           "DecreaseBy": "1",
           "RemoveOn": "0.1"
         }
@@ -50803,6 +50903,19 @@
     },
     {
       "pool": "craneGame",
+      "number": 245,
+      "entry": "20-20-245",
+      "before": null,
+      "after": [
+        {
+          "Weight": "1",
+          "DecreaseBy": "1",
+          "RemoveOn": "0.1"
+        }
+      ]
+    },
+    {
+      "pool": "craneGame",
       "number": 246,
       "entry": "blue-map-246",
       "before": null,
@@ -50846,11 +50959,6 @@
       "entry": "there-s-options-249",
       "before": null,
       "after": [
-        {
-          "Weight": "1",
-          "DecreaseBy": "1",
-          "RemoveOn": "0.1"
-        },
         {
           "Weight": "1",
           "DecreaseBy": "1",
@@ -51284,6 +51392,19 @@
           "RemoveOn": "0.1"
         }
       ],
+      "after": [
+        {
+          "Weight": "1",
+          "DecreaseBy": "1",
+          "RemoveOn": "0.1"
+        }
+      ]
+    },
+    {
+      "pool": "craneGame",
+      "number": 367,
+      "entry": "sticky-bombs-367",
+      "before": null,
       "after": [
         {
           "Weight": "1",
@@ -52045,7 +52166,7 @@
       "before": null,
       "after": [
         {
-          "Weight": "2",
+          "Weight": "1",
           "DecreaseBy": "1",
           "RemoveOn": "0.1"
         }
@@ -52152,6 +52273,19 @@
       "pool": "craneGame",
       "number": 542,
       "entry": "slipped-rib-542",
+      "before": null,
+      "after": [
+        {
+          "Weight": "1",
+          "DecreaseBy": "1",
+          "RemoveOn": "0.1"
+        }
+      ]
+    },
+    {
+      "pool": "craneGame",
+      "number": 549,
+      "entry": "brittle-bones-549",
       "before": null,
       "after": [
         {
@@ -52466,6 +52600,19 @@
       "after": [
         {
           "Weight": "0.75",
+          "DecreaseBy": "1",
+          "RemoveOn": "0.1"
+        }
+      ]
+    },
+    {
+      "pool": "craneGame",
+      "number": 634,
+      "entry": "purgatory-634",
+      "before": null,
+      "after": [
+        {
+          "Weight": "1",
           "DecreaseBy": "1",
           "RemoveOn": "0.1"
         }
@@ -52842,6 +52989,19 @@
       "after": [
         {
           "Weight": "0.1",
+          "DecreaseBy": "1",
+          "RemoveOn": "0.1"
+        }
+      ]
+    },
+    {
+      "pool": "craneGame",
+      "number": 729,
+      "entry": "decap-attack-729",
+      "before": null,
+      "after": [
+        {
+          "Weight": "1",
           "DecreaseBy": "1",
           "RemoveOn": "0.1"
         }

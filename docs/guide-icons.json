@@ -4038,6 +4038,12 @@
       "name": "Keeper's Frame",
       "source": "resources/gfx/items/collectibles/Birthright - Keeper.png",
       "sourceSHA256": "1bf9a4f9e43f3ad7fe73145f0c927f8f17e895e2a071a05a2f05b771a4edeb8a"
+    },
+    "낡은 손": {
+      "image": "assets/astro-items/t-18.png",
+      "name": "The Old Hand",
+      "source": "gfx/items/collectibles/questionmark.png",
+      "sourceSHA256": "0a7f0b4a15785896b598714cc4bed7977de1f631c396566b06b8ec14728b3976"
     }
   },
   "sprites": {

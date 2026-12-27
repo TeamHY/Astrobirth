@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "reviewed": "2026-12-21",
+  "reviewed": "2026-12-28",
   "sources": {
-    "Astrobirth": "318d5dd28e9219765ec6a2cdfcbd7284d3d0a405",
-    "Astro-Items": "6dad513b1bc52f6180764d9f8dc3554af93fe4ff"
+    "Astrobirth": "e2843c6dc507fe974fdfbaeccf62a9fc121553d8",
+    "Astro-Items": "7c883f6f3aa84bbc50a11786b61619a4cb908f7e"
   },
   "reviewMethod": "Reachable released Lua reviewed by functional groups; XML semantic differences; EID name comparison.",
   "limits": [
@@ -12,10 +12,10 @@
     "Entity definitions describe available data; spawn conditions are stated separately."
   ],
   "counts": {
-    "activeLuaModules": 61,
+    "activeLuaModules": 60,
     "baseFightModules": 22,
     "qa": 25,
-    "items": 957,
+    "items": 958,
     "players": 46
   },
   "files": [
@@ -34,7 +34,7 @@
     {
       "project": "Astrobirth",
       "file": "astro-fight/ban.lua",
-      "sha256": "7d31b9d5d30400c1f2c12891277e3b0cb80aaeb82b56f1f88e5af7e199bd393d",
+      "sha256": "464b4d15722b1fa0ce0c446a8e021eb1ab6e1b3af579653733565a380276c55f",
       "refs": [
         "index.html#next-ban",
         "items.html#book-of-life",
@@ -682,7 +682,7 @@
     {
       "project": "Astrobirth",
       "file": "astro-fight/rooms/door-lock.lua",
-      "sha256": "a8f8589778b6548b5dd3c07c6780e50148ef0b1d7243ab1fa3b9b665d0453102",
+      "sha256": "d3b2d96e961c696ff6b0edafb46c9ccfe17af4b01a8c0d7bfd9c89b8c3a331e0",
       "refs": [
         "index.html#choice",
         "rules.html#door-lock"
@@ -771,18 +771,8 @@
     },
     {
       "project": "Astrobirth",
-      "file": "astro-fight/trinkets/auto-smelter.lua",
-      "sha256": "6f7faa7d8cb971c84998f2f7ca50e09b05ba405a0b4c7ec4b8e2c248e32dbbb9",
-      "refs": [
-        "rules.html#auto-smelter-display"
-      ],
-      "activeModule": true,
-      "baseFightBranch": false
-    },
-    {
-      "project": "Astrobirth",
       "file": "astro-fight/trinkets/init.lua",
-      "sha256": "625fcd67368e99ac6f593b78ab92424825c897ca325eb2fc9fb9a46c8f074519",
+      "sha256": "985cf5f85c53febdf11238ba689bbda938778f3d6b0d5c2208252b437777849c",
       "refs": [
         "items.html#perfection"
       ],
@@ -928,7 +918,7 @@
     {
       "project": "Astrobirth",
       "file": "resources/itempools.xml",
-      "sha256": "8a5f8cd7cfa516de008d54614effff0e19c65752dd71ba9142dffe56eb616920",
+      "sha256": "02dfcfe873187307c0e509a61e020b81f6a958fff89704548f195e58bee01981",
       "refs": [
         "items.html#1up-11",
         "items.html#20-20-245",
@@ -1542,7 +1532,7 @@
     {
       "project": "Astrobirth",
       "file": "resources/items.xml",
-      "sha256": "4c83bd320f99610d6298fe5fca4acef14a363bc6864610f8629de9bf14092b50",
+      "sha256": "f43248dddecf9a1537b9ebc29cc18197f7d39ef1c3d0eabb2e2f6dea012571bf",
       "refs": [
         "items.html#1up-11",
         "items.html#20-20-245",
@@ -2660,7 +2650,7 @@
     {
       "project": "Astro-Items",
       "file": "astro/callbacks.lua",
-      "sha256": "4cd5e8bf75328c5a2660bd4304bfd25cf60715d820b4b5d511286f0a0414e741",
+      "sha256": "fffb6caecf17af08fd46b1bbf861deae0de3bd26dbd203590e295031a7c86525",
       "refs": [
         "index.html#damage-penalty",
         "index.html#perfection",
@@ -3904,7 +3894,7 @@
     {
       "project": "Astro-Items",
       "file": "astro/collectibles/customs/manyu-sets.lua",
-      "sha256": "35d8a6ccfd47d9fb085d92b487f3a9a0411e7cf2a2a70e2e0ba02b756813e86a",
+      "sha256": "165e1bafb13070af0038e687e6debc9c4835e5248bcd42c1f45873a0af50d98e",
       "refs": [
         "items.html#astro-matryoshka",
         "items.html#astro-reincarnation",
@@ -4205,7 +4195,7 @@
     {
       "project": "Astro-Items",
       "file": "astro/collectibles/customs/planetarium/albireo.lua",
-      "sha256": "2a274d52937705273b12e4e2fbf7db59e583de5e006ea51bced2cd5837829528",
+      "sha256": "ab4ae2b07d1121b927a28fad8007695259dfa37352ab32b6767c213da83c5871",
       "refs": [
         "index.html#planet-upgrade",
         "items.html#astro-albireo",
@@ -4654,7 +4644,7 @@
     {
       "project": "Astro-Items",
       "file": "astro/collectibles/customs/qubit-dice.lua",
-      "sha256": "cf17cf94878abad20d095d85ca953c2aa3d7c0c80d5d575121c67457a0f7ff65",
+      "sha256": "ac4cb11ecc9713e3ea184e9b65180b28f5d9befee6fb88c0355f6f8d6a5c6d00",
       "refs": [
         "items.html#astro-qubit-dice"
       ],
@@ -4736,7 +4726,7 @@
     {
       "project": "Astro-Items",
       "file": "astro/collectibles/customs/rite-of-aramesir.lua",
-      "sha256": "dab58dffef3b4e242aeaebe5016acc04547f25e96fa270d5c824598deeb63255",
+      "sha256": "b425766a9b733aa3ab907295126debdce67bab6726a7add22c5c5fa1190f2a84",
       "refs": [
         "items.html#astro-rite-of-aramesir",
         "players.html#water-enchantress",
@@ -5544,6 +5534,16 @@
     },
     {
       "project": "Astro-Items",
+      "file": "astro/trinkets/customs/the-old-hand.lua",
+      "sha256": "92afba8d63efc5ed09d989da0f0ee98ef3bc1de8e6b3f12335186188b11ebdf3",
+      "refs": [
+        "items.html#astro-the-old-hand"
+      ],
+      "activeModule": false,
+      "baseFightBranch": false
+    },
+    {
+      "project": "Astro-Items",
       "file": "astro/trinkets/customs/yes.lua",
       "sha256": "43905227d9f9c7177cf42dfa44cbb1731055296f9f26476b30daf28ab019603a",
       "refs": [
@@ -5579,7 +5579,7 @@
     {
       "project": "Astro-Items",
       "file": "content/info_display.xml",
-      "sha256": "9ea9ce307c731cf5ca7f38c1acb041bc853a2a2213ab45f9c85a2e90c9fe6566",
+      "sha256": "b69f196225706c76db76b1864ee8785443cc6942f11eacaf47c8b2596dd41a81",
       "refs": [
         "items.html#astro-keeper-s-frame"
       ],
@@ -5589,7 +5589,7 @@
     {
       "project": "Astro-Items",
       "file": "content/items.xml",
-      "sha256": "210e89b49f9e0b6c0247e283154e2476720edcccbcf57ef8f9345badb38ac016",
+      "sha256": "81f6226001a883781f4eb236f461c92adc6ef5eceff3962ea8ecc143e0df55fd",
       "refs": [
         "items.html#astro-24k-copter",
         "items.html#astro-3-body-problem",
@@ -5836,6 +5836,7 @@
         "items.html#astro-the-holy-blood-and-the-holy-grail",
         "items.html#astro-the-left-foot",
         "items.html#astro-the-lost-s-frame",
+        "items.html#astro-the-old-hand",
         "items.html#astro-throw-bomb",
         "items.html#astro-trinity",
         "items.html#astro-tyrant-s-belt",
