@@ -4,82 +4,42 @@ local BAN_COUNT = 7
 local MAX_ROW_NUM = 10
 
 local IGNORE_LIST = {
-    Astro.Collectible.SOL_EX,
-    Astro.Collectible.LUNA_EX,
-    Astro.Collectible.MERCURIUS_EX,
-    Astro.Collectible.VENUS_EX,
-    Astro.Collectible.TERRA_EX,
-    Astro.Collectible.MARS_EX,
-    Astro.Collectible.JUPITER_EX,
-    Astro.Collectible.SATURNUS_EX,
-    Astro.Collectible.URANUS_EX,
-    Astro.Collectible.NEPTUNUS_EX,
-    Astro.Collectible.PLUTO_EX,
-    Astro.Collectible.AQUARIUS_EX,
-    Astro.Collectible.PISCES_EX,
-    Astro.Collectible.ARIES_EX,
-    Astro.Collectible.TAURUS_EX,
-    Astro.Collectible.GEMINI_EX,
-    Astro.Collectible.CANCER_EX,
-    Astro.Collectible.LEO_EX,
-    Astro.Collectible.VIRGO_EX,
-    Astro.Collectible.LIBRA_EX,
-    Astro.Collectible.SCORPIO_EX,
-    Astro.Collectible.SAGITTARIUS_EX,
-    Astro.Collectible.CAPRICORN_EX,
-    Astro.Collectible.ASTRO_SACRED_HEART,
-    Astro.Collectible.ASTRO_GODHEAD,
-    Astro.Collectible.ASTRO_STAR_OF_BETHLEHEM,
-    Astro.Collectible.WE_NEED_TO_GO_DEEPER_ASTRO,
-    Astro.Collectible.BLACK_LIST,
-    Astro.Collectible.MAW_OF_THE_VOID_EX,
-    Astro.Collectible.PURPLE_CANDLE,
-    Astro.Collectible.SUPER_ROCKET_IN_A_JAR,
-    Astro.Collectible.STEAM_BUNDLE,
-    Astro.Collectible.BIG_CHEST,
-    Astro.Collectible.MAXS_HEAD,
-    Astro.Collectible.LEGACY,
-    Astro.Collectible.MEGA_D4,
-    Astro.Collectible.MEGA_D6,
-    Astro.Collectible.MEGA_D8,
-    Astro.Collectible.MARIGOLD,
-    Astro.Collectible.BICORN,
-    Astro.Collectible.LIFE_SUSTAINING_TREATMENT,
-    Astro.Collectible.AMAZING_CHAOS_SCROLL_OF_GOODNESS,
-    Astro.Collectible.RAINBOW_MUSHROOM,
-    Astro.Collectible.OVERMIND,
-    Astro.Collectible.DAVIDS_STONE,
-    Astro.Collectible.GUPPYS_NAME_TAG,
-    Astro.Collectible.EXPERIMENTAL_SERUM,
-    Astro.Collectible.BLACK_CUBE,
-    Astro.Collectible.ACUTE_SINUSITIS,
-    Astro.Collectible.TYRANTS_BELT,
-    Astro.Collectible.LUXURY_ROSARY,
-    Astro.Collectible.QUILL_PEN,
-    Astro.Collectible.SERPENTS_KISS_EX,
-    Astro.Collectible.DIVINE_LIGHT,
-    Astro.Collectible.GOLDEN_APPLE,
-    Astro.Collectible.GOLD_TOOTH,
-    Astro.Collectible.SEVEN_SEVEN_SEVEN,
-    Astro.Collectible.LIBERATION,
-    Astro.Collectible.GIANT_MARBLE,
-    Astro.Collectible.WATER_BALLOON,
-    CollectibleType.COLLECTIBLE_HOLY_MANTLE,
-    CollectibleType.COLLECTIBLE_SACRED_ORB,
-    Astro.Collectible.PINK_WARD,
-    Astro.Collectible.HYPER_QUANTUM_DICE,
-    Astro.Collectible.AI_GLASSES,
-    Astro.Collectible.SIGIL_OF_DUALITY,
-    Astro.Collectible.LOVE_LETTER,
-    Astro.Collectible.LIMBO,
-    Astro.Collectible.RGB,
-    Astro.Collectible.MOLTEN_CORE,
-    Astro.Collectible.MOMS_GIANT_COIN_PURSE,
-    Astro.Collectible.BISQUE_DOLL,
-    Astro.Collectible.LEVERAGE,
-    Astro.Collectible.ENTOMA_VASILISSA_ZETA,
-    Astro.Collectible.COIN_DETONATOR,
+    CollectibleType.COLLECTIBLE_DADS_NOTE,
 }
+
+local function BuildIgnoreList()
+    local list = {}
+    local seen = {}
+
+    local function Add(id)
+        if type(id) == "number" and not seen[id] then
+            seen[id] = true
+            table.insert(list, id)
+        end
+    end
+
+    for _, id in ipairs(IGNORE_LIST) do
+        Add(id)
+    end
+
+    local function AddUpgrades(upgradeList)
+        if type(upgradeList) ~= "table" then
+            return
+        end
+
+        for _, upgrade in pairs(upgradeList) do
+            if type(upgrade) == "table" then
+                Add(upgrade.Id)
+            end
+        end
+    end
+
+    AddUpgrades(Astro.PLANETARIUM_UPGRADE_LIST)
+    AddUpgrades(Astro.PLANET_UPGRADE_LIST)
+    AddUpgrades(Astro.UPGRADE_LIST)
+
+    return list
+end
 --
 
 local banAnimationList = {}
@@ -151,7 +111,7 @@ Astro:AddCallback(
                 local rng = RNG()
                 rng:SetSeed(Game():GetSeeds():GetStartSeed(), 35)
 
-                local ignoreList = {table.unpack(IGNORE_LIST)}
+                local ignoreList = BuildIgnoreList()
 
                 for _, value in ipairs(Astro.Data.currentBanItems) do
                     table.insert(ignoreList, value)
