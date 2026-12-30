@@ -8,13 +8,11 @@ local IGNORE_LIST = {
 }
 
 local function BuildIgnoreList()
-    local list = {}
-    local seen = {}
+    local ignored = {}
 
     local function Add(id)
-        if type(id) == "number" and not seen[id] then
-            seen[id] = true
-            table.insert(list, id)
+        if type(id) == "number" then
+            ignored[id] = true
         end
     end
 
@@ -38,41 +36,36 @@ local function BuildIgnoreList()
     AddUpgrades(Astro.PLANET_UPGRADE_LIST)
     AddUpgrades(Astro.UPGRADE_LIST)
 
-    return list
+    return ignored
 end
 --
 
 local banAnimationList = {}
 
-local function CreateBanAnimationSprite()
-    local banAnimationSprite = Sprite()
-    banAnimationSprite:Load("gfx/ban_collectible.anm2", true)
-    banAnimationSprite:Play("Idle", true)
-    banAnimationSprite:SetLastFrame()
+local function CreateBanAnimationSprite(gfx)
+    local sprite = Sprite()
+    sprite:Load("gfx/ban_collectible.anm2", false)
+    sprite:ReplaceSpritesheet(0, gfx)
+    sprite:LoadGraphics()
+    sprite:Play("Idle", true)
 
-    return banAnimationSprite
+    return sprite
 end
 
 ---@param collectibles CollectibleType[]
 ---@param rng RNG
 ---@param count integer
----@param ignoreCollectible CollectibleType | CollectibleType[]?
-local function GetRandomCollectibles(collectibles, rng, count, ignoreCollectible)
+---@param ignored table<integer, boolean>
+local function GetRandomCollectibles(collectibles, rng, count, ignored)
     ---@type CollectibleType[]
     local list = {}
 
     local itemConfig = Isaac.GetItemConfig()
 
     for _, value in pairs(collectibles) do
-        local isIgnore = value == ignoreCollectible
-
-        if type(ignoreCollectible) == "table" then
-            isIgnore = Astro:Contain(ignoreCollectible, value)
-        end
-
         local item = itemConfig:GetCollectible(value)
 
-        if item and not isIgnore and item.Tags & ItemConfig.TAG_QUEST ~= ItemConfig.TAG_QUEST then
+        if item and not ignored[value] and item.Tags & ItemConfig.TAG_QUEST ~= ItemConfig.TAG_QUEST then
             table.insert(list, value)
         end
     end
@@ -101,8 +94,6 @@ Astro:AddCallback(
         Astro.Data.currentRunItems = Astro.Data.currentRunItems or {}
         Astro.Data.currentBanItems = Astro.Data.currentBanItems or {}
 
-        banAnimationList = {}
-
         if not isContinued then
             if Astro.Data.disableNextBan then
                 Astro.Data.currentBanItems = {}
@@ -114,7 +105,7 @@ Astro:AddCallback(
                 local ignoreList = BuildIgnoreList()
 
                 for _, value in ipairs(Astro.Data.currentBanItems) do
-                    table.insert(ignoreList, value)
+                    ignoreList[value] = true
                 end
 
                 for _, value in ipairs(GetRandomCollectibles(Astro.Data.currentRunItems, rng, BAN_COUNT, ignoreList)) do
@@ -126,26 +117,42 @@ Astro:AddCallback(
         end
 
         local itemPool = Game():GetItemPool()
+        local itemConfig = Isaac.GetItemConfig()
+        local entries = {}
 
         for _, value in ipairs(Astro.Data.currentBanItems) do
-            if Isaac.GetItemConfig():GetCollectible(value) then
+            local config = itemConfig:GetCollectible(value)
+            if config then
                 itemPool:RemoveCollectible(value)
-                table.insert(banAnimationList, {value, CreateBanAnimationSprite(), 0})
+                local previous = banAnimationList[#entries + 1]
+                local gfx = config.GfxFileName
+                local sprite = previous and previous.gfx == gfx and previous.sprite or CreateBanAnimationSprite(gfx)
+                table.insert(entries, { gfx = gfx, sprite = sprite })
             end
         end
 
+        banAnimationList = entries
+        if #entries > 0 then
+            entries[1].sprite:Play("Idle", true)
+            entries[1].sprite:SetLastFrame()
+        end
+
+        for i, entry in ipairs(entries) do
+            local column = (i - 1) % MAX_ROW_NUM
+            local row = math.floor((i - 1) / MAX_ROW_NUM)
+            local rowNum = math.min(MAX_ROW_NUM, #entries - row * MAX_ROW_NUM)
+            entry.offset = Vector((column + 0.5 - rowNum / 2) * 50, -(row * 50 + 60))
+        end
     end
 )
 
+-- All icons share the same non-looping animation. Restart only when visible.
 Astro:AddCallback(
     ModCallbacks.MC_POST_UPDATE,
     function(_)
-        for _, value in ipairs(banAnimationList) do
-            local banAnimationSprite = value[2]
-
-            if not banAnimationSprite:IsFinished("Idle") then
-                banAnimationSprite:Update()
-            end
+        local first = banAnimationList[1]
+        if first and not first.sprite:IsFinished("Idle") then
+            first.sprite:Update()
         end
     end
 )
@@ -153,37 +160,35 @@ Astro:AddCallback(
 Astro:AddCallback(
     ModCallbacks.MC_POST_RENDER,
     function(_)
-        local level = Game():GetLevel()
+        local first = banAnimationList[1]
+        if not first then return end
 
-        if level:GetAbsoluteStage() ~= LevelStage.STAGE4_3 and level:GetCurrentRoomIndex() == 84 and Game():GetFrameCount() > 15 then
-            for i, value in ipairs(banAnimationList) do
-                local collectible = value[1]
-                local banAnimationSprite = value[2]
+        local game = Game()
+        local level = game:GetLevel()
+        if level:GetAbsoluteStage() == LevelStage.STAGE4_3 or level:GetCurrentRoomIndex() ~= 84 or game:GetFrameCount() <= 15 then
+            return
+        end
 
-                local rowNum = math.floor((i - 1) / MAX_ROW_NUM) == math.floor(#banAnimationList / MAX_ROW_NUM) and #banAnimationList % MAX_ROW_NUM or MAX_ROW_NUM
-                local xOffset = (((i - 1) % MAX_ROW_NUM) + 0.5 - rowNum / 2) * 50
-                local yOffset = -((math.floor((i - 1) / MAX_ROW_NUM) * 50) + 60)
-                local position = Isaac.WorldToRenderPosition(Isaac.GetPlayer().Position + Vector(xOffset, yOffset))
+        if first.sprite:IsFinished("Idle") then
+            first.sprite:Play("Idle", true)
+        end
 
-                if Game():GetRoom():IsMirrorWorld() then
-                    position.X = Isaac.GetScreenWidth() - position.X
-                end
+        local frame = first.sprite:GetFrame()
+        local changed = first.frame ~= frame
+        first.frame = frame
+        local origin = Isaac.GetPlayer().Position
+        local mirrorWidth = game:GetRoom():IsMirrorWorld() and Isaac.GetScreenWidth()
 
-                if banAnimationSprite:IsFinished("Idle") then
-                    if #banAnimationList >= 1 then
-                        local config = Isaac.GetItemConfig():GetCollectible(collectible)
-
-                        Game():GetItemPool():RemoveCollectible(collectible)
-
-                        banAnimationSprite:Play("Idle", true)
-                        banAnimationSprite:ReplaceSpritesheet(0, config.GfxFileName)
-                        banAnimationSprite:LoadGraphics()
-                        banAnimationSprite:Render(position, Vector(0, 0), Vector(0, 0))
-                    end
-                else
-                    banAnimationSprite:Render(position, Vector(0, 0), Vector(0, 0))
-                end
+        for i, entry in ipairs(banAnimationList) do
+            if i > 1 and changed then
+                entry.sprite:SetFrame("Idle", frame)
             end
+
+            local position = Isaac.WorldToRenderPosition(origin + entry.offset)
+            if mirrorWidth then
+                position.X = mirrorWidth - position.X
+            end
+            entry.sprite:Render(position, Vector.Zero, Vector.Zero)
         end
     end
 )
