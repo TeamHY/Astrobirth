@@ -33,6 +33,7 @@ require "astro-fight.collectibles.vanillas.the-black-bean"
 require "astro-fight.collectibles.vanillas.the-small-rock"
 require "astro-fight.collectibles.vanillas.the-wiz"
 require "astro-fight.collectibles.vanillas.vanishing-twin"
+require "astro-fight.collectibles.vanillas.whore-of-babylon"
 require "astro-fight.collectibles.vanillas.yum-heart"
 
 if EID then
