@@ -32,6 +32,8 @@ local CLOSE_ANIMATION_FRAMES = 12
 local unlockFrame = 0
 
 local notifiedSeconds = 0
+local countdownText = {}
+local countdownColor = KColor(1, 1, 1, 1)
 
 ---@type table<DoorSlot, integer>
 local closedSlots = {}
@@ -83,8 +85,10 @@ Astro:AddCallback(
             return
         end
 
-        local room = Game():GetRoom()
-        local seconds = math.ceil((unlockFrame - Game():GetFrameCount()) / 30)
+        local game = Game()
+        local room = game:GetRoom()
+        local frame = game:GetFrameCount()
+        local seconds = math.ceil((unlockFrame - frame) / 30)
 
         if seconds <= 0 then
             for slot in pairs(closedSlots) do
@@ -105,8 +109,6 @@ Astro:AddCallback(
             Astro:ShowNotification("문이 열리기까지 " .. seconds .. "초")
         end
 
-        local frame = Game():GetFrameCount()
-
         for slot = 0, DoorSlot.NUM_DOOR_SLOTS - 1 do
             local door = room:GetDoor(slot)
 
@@ -119,12 +121,15 @@ Astro:AddCallback(
                 if closedSlots[slot] then
                     local closeFrame = frame - closedSlots[slot]
 
-                    door.State = DoorState.STATE_CLOSED
+                    if door.State ~= DoorState.STATE_CLOSED then
+                        door.State = DoorState.STATE_CLOSED
+                    end
 
+                    local sprite = door:GetSprite()
                     if closeFrame < CLOSE_ANIMATION_FRAMES then
-                        door:GetSprite():SetFrame("Close", closeFrame)
-                    else
-                        door:GetSprite():SetFrame("Closed", 0)
+                        sprite:SetFrame("Close", closeFrame)
+                    elseif sprite:GetAnimation() ~= "Closed" or sprite:GetFrame() ~= 0 then
+                        sprite:SetFrame("Closed", 0)
                     end
                 end
             end
@@ -142,13 +147,18 @@ Astro:AddCallback(
             return
         end
 
-        local text = tostring(math.ceil((unlockFrame - Game():GetFrameCount()) / 30))
-        local color = KColor(1, 1, 1, 1)
+        local game = Game()
+        local seconds = math.ceil((unlockFrame - game:GetFrameCount()) / 30)
+        local text = countdownText[seconds]
+        if not text then
+            text = tostring(seconds)
+            countdownText[seconds] = text
+        end
 
-        for i = 1, Game():GetNumPlayers() do
+        for i = 1, game:GetNumPlayers() do
             local position = Astro:ToScreen(Isaac.GetPlayer(i - 1).Position)
 
-            font:DrawStringUTF8(text, position.X - 100, position.Y - 50, color, 200, true)
+            font:DrawStringUTF8(text, position.X - 100, position.Y - 50, countdownColor, 200, true)
         end
     end
 )
