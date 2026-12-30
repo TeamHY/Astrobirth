@@ -198,13 +198,13 @@
 	<passive cache="damage range" description="#JESUS_JUICE_DESCRIPTION" gfx="Collectibles_197_JesusJuice.png" id="197" name="#JESUS_JUICE_NAME" shopprice="15" />
 	<passive description="#BOX_DESCRIPTION" gfx="Collectibles_198_Box.png" id="198" name="#BOX_NAME" shopprice="15" />
 	
-	<passive description="#MOMS_KEY_DESCRIPTION" gfx="collectibles_199_momskey.png" id="199" shopprice="21" keys="2" name="#MOMS_KEY_NAME" cache="pickupvision" />
+	<passive description="#MOMS_KEY_DESCRIPTION" gfx="collectibles_199_momskey.png" id="199" shopprice="15" keys="2" name="#MOMS_KEY_NAME" cache="pickupvision" />
 	<passive cache="tearcolor" description="#MOMS_EYESHADOW_DESCRIPTION" gfx="collectibles_200_momseyeshadow.png" id="200" name="#MOMS_EYESHADOW_NAME" shopprice="15" />
 	<passive cache="damage" description="#IRON_BAR_DESCRIPTION" gfx="collectibles_201_ironbar.png" id="201" shopprice="4" name="#IRON_BAR_NAME" />
 	<passive description="#MIDAS_TOUCH_DESCRIPTION" gfx="collectibles_202_midastouch.png" id="202" name="#MIDAS_TOUCH_NAME" shopprice="15" />
 	<passive description="#HUMBLEING_BUNDLE_DESCRIPTION" shopprice="30" gfx="collectibles_203_humblingbundle.png" id="203" name="#HUMBLEING_BUNDLE_NAME" />
 	<passive description="#FANNY_PACK_DESCRIPTION" gfx="collectibles_204_fannypack.png" id="204" name="#FANNY_PACK_NAME" shopprice="15" />
-	<passive description="#SHARP_PLUG_DESCRIPTION" gfx="collectibles_205_sharpplug.png" id="205" name="#SHARP_PLUG_NAME" shopprice="15" />
+	<passive description="#SHARP_PLUG_DESCRIPTION" gfx="collectibles_205_sharpplug.png" id="205" name="#SHARP_PLUG_NAME" shopprice="10" />
 	<familiar achievement="107" cache="damage firedelay" description="#GUILLOTINE_DESCRIPTION" gfx="collectibles_206_guillotine.png" id="206" name="#GUILLOTINE_NAME" shopprice="15" />
 	<familiar achievement="6" description="#BALL_OF_BANDAGES_DESCRIPTION" gfx="collectibles_207_ballofbandages.png" id="207" shopprice="3" name="#BALL_OF_BANDAGES_NAME" />
 	<passive cache="damage" description="#CHAMPION_BELT_DESCRIPTION" gfx="collectibles_208_championbelt.png" id="208" shopprice="5" name="#CHAMPION_BELT_NAME" />
@@ -249,7 +249,7 @@
 	<passive description="#BFFS_DESCRIPTION" gfx="collectibles_247_bffs.png" id="247" name="#BFFS_NAME" shopprice="15" />
 	<passive description="#HIVE_MIND_DESCRIPTION" gfx="collectibles_248_hivemind.png" id="248" shopprice="20" name="#HIVE_MIND_NAME" />
 	<passive achievement="135" description="#THERES_OPTIONS_DESCRIPTION" gfx="collectibles_249_theresoptions.png" id="249" shopprice="5" name="#THERES_OPTIONS_NAME" />
-	<passive description="#BOGO_BOMBS_DESCRIPTION" gfx="collectibles_250_bogobombs.png" id="250" name="#BOGO_BOMBS_NAME" shopprice="15" />
+	<passive description="#BOGO_BOMBS_DESCRIPTION" gfx="collectibles_250_bogobombs.png" id="250" name="#BOGO_BOMBS_NAME" shopprice="10" />
 	<passive description="#STARTER_DECK_DESCRIPTION" devilprice="2" gfx="collectibles_251_starterdeck.png" shopprice="32" id="251" name="#STARTER_DECK_NAME" />
 	<passive achievement="146" description="#LITTLE_BAGGY_DESCRIPTION" gfx="collectibles_252_littlebaggy.png" id="252" name="#LITTLE_BAGGY_NAME" shopprice="15" />
 	<passive cache="luck" description="#MAGIC_SCAB_DESCRIPTION" gfx="collectibles_253_magicscab.png" hearts="4" id="253" maxhearts="2" name="#MAGIC_SCAB_NAME" shopprice="15" />
@@ -564,7 +564,7 @@
 	<passive achievement="382" cache="tearflag damage firedelay range" name="#FLAT_STONE_NAME" gfx="Collectibles_540_FlatStone.png" description="#FLAT_STONE_DESCRIPTION" id="540" shopprice="15" />
 	
 	<passive achievement="392" name="#MARROW_NAME" gfx="Collectibles_541_Marrow.png" description="#MARROW_DESCRIPTION" id="541" shopprice="15" />
-	<familiar achievement="393" name="#SLIPPED_RIB_NAME" gfx="Collectibles_542_SlippedRib.png" description="#SLIPPED_RIB_DESCRIPTION" id="542" shopprice="15" />
+	<familiar achievement="393" name="#SLIPPED_RIB_NAME" gfx="Collectibles_542_SlippedRib.png" description="#SLIPPED_RIB_DESCRIPTION" id="542" shopprice="3" />
 	<familiar achievement="398" name="#HALLOWED_GROUND_NAME" gfx="Collectibles_543_HallowedGround.png" description="#HALLOWED_GROUND_DESCRIPTION" id="543" shopprice="15" />
 	<familiar achievement="394" name="#POINTY_RIB_NAME" gfx="Collectibles_544_PointyRib.png" description="#POINTY_RIB_DESCRIPTION" id="544" shopprice="15" />
 	<active achievement="401" name="#BOOK_OF_THE_DEAD_NAME" gfx="Collectibles_545_BookOfTheDead.png" description="#BOOK_OF_THE_DEAD_DESCRIPTION" id="545" maxcharges="6" shopprice="15" />
@@ -603,7 +603,7 @@
 	<familiar	id="575"	gfx="Collectibles_575_TheIntruder.png" name="#THE_INTRUDER_NAME" description="#THE_INTRUDER_DESCRIPTION" shopprice="15" />
 	<passive	id="576"	achievement="517" gfx="Collectibles_576_DirtyMind.png" name="#DIRTY_MIND_NAME" description="#DIRTY_MIND_DESCRIPTION" shopprice="15" />
 	<active		id="577"	achievement="432" gfx="Collectibles_577_Damocles.png" hidden="true" name="#DAMOCLES_NAME" description="#DAMOCLES_DESCRIPTION" maxcharges="0" devilprice="2" cache="familiars" shopprice="15" />
-	<active		id="578"	gfx="Collectibles_578_FreeLemonade.png" name="#FREE_LEMONADE_NAME" shopprice="5" description="#FREE_LEMONADE_DESCRIPTION" maxcharges="3" />
+	<active		id="578"	gfx="Collectibles_578_FreeLemonade.png" name="#FREE_LEMONADE_NAME" shopprice="3" description="#FREE_LEMONADE_DESCRIPTION" maxcharges="3" />
 	<passive	id="579"	achievement="520" gfx="Collectibles_579_SpiritSword.png" name="#SPIRIT_SWORD_NAME" description="#SPIRIT_SWORD_DESCRIPTION" cache="weapon damage firedelay" special="true" devilprice="2" shopprice="15" />
 	<active		id="580"	achievement="415" gfx="Collectibles_580_SecretKey.png" name="#RED_KEY_NAME" shopprice="25" description="#RED_KEY_DESCRIPTION" maxcharges="6" />
 	<familiar	id="581"	gfx="Collectibles_581_PsyFly.png" devilprice="2" name="#PSY_FLY_NAME" shopprice="35" description="#PSY_FLY_DESCRIPTION" />
@@ -611,10 +611,10 @@
 	<passive	id="583"	gfx="Collectibles_583_RocketInAJar.png" shopprice="7" name="#ROCKET_IN_A_JAR_NAME" description="#ROCKET_IN_A_JAR_DESCRIPTION" bombs="5" />
 	<passive	id="584"	achievement="417" gfx="Collectibles_584_BookOfVirtues.png" name="#BOOK_OF_VIRTUES_NAME" description="#BOOK_OF_VIRTUES_DESCRIPTION" maxcharges="4" shopprice="15" />
 	<active		id="585"	achievement="420" gfx="Collectibles_585_AlabasterBox.png" name="#ALABASTER_BOX_NAME" description="#ALABASTER_BOX_DESCRIPTION" maxcharges="12" chargetype="special" initcharge="0" shopprice="15" />
-	<passive	id="586"	achievement="429" gfx="Collectibles_586_JacobsLadder.png" name="#THE_STAIRWAY_NAME" shopprice="35" description="#THE_STAIRWAY_DESCRIPTION" />
+	<passive	id="586"	achievement="429" gfx="Collectibles_586_JacobsLadder.png" name="#THE_STAIRWAY_NAME" shopprice="20" description="#THE_STAIRWAY_DESCRIPTION" />
 	
 	<passive	id="588"	gfx="Collectibles_588_Sol.png" name="#SOL_NAME" devilprice="2" description="#SOL_DESCRIPTION" shopprice="15" />
-	<passive	id="589"	gfx="Collectibles_589_Luna.png" shopprice="18" devilprice="1" name="#LUNA_NAME" description="#LUNA_DESCRIPTION" />
+	<passive	id="589"	gfx="Collectibles_589_Luna.png" shopprice="10" devilprice="1" name="#LUNA_NAME" description="#LUNA_DESCRIPTION" />
 	<passive	id="590"	gfx="Collectibles_590_Mercurius.png" name="#MERCURIUS_NAME" description="#MERCURIUS_DESCRIPTION" cache="speed" shopprice="15" />
 	<passive	id="591"	gfx="Collectibles_591_Venus.png" name="#VENUS_NAME" description="#VENUS_DESCRIPTION" maxhearts="2" hearts="4" shopprice="15" />
 	<passive	id="592"	gfx="Collectibles_592_Terra.png" name="#TERRA_NAME" description="#TERRA_DESCRIPTION" cache="damage tearflag" shopprice="15" />
@@ -626,7 +626,7 @@
 	<passive	id="598"	gfx="Collectibles_598_Pluto.png" name="#PLUTO_NAME" description="#PLUTO_DESCRIPTION" cache="range firedelay speed size" shopprice="15" />
 	<passive	id="599"	gfx="Collectibles_599_VoodooHead.png" name="#VOODOO_HEAD_NAME" description="#VOODOO_HEAD_DESCRIPTION" shopprice="15" />
 	<passive	id="600"	gfx="Collectibles_600_EyeDrops.png" name="#EYE_DROPS_NAME" description="#EYE_DROPS_DESCRIPTION" cache="firedelay" shopprice="15" />
-	<passive	id="601"	gfx="Collectibles_601_ActOfContrition.png" shopprice="19" name="#ACT_OF_CONTRITION_NAME" description="#ACT_OF_CONTRITION_DESCRIPTION" cache="firedelay" />
+	<passive	id="601"	gfx="Collectibles_601_ActOfContrition.png" shopprice="15" name="#ACT_OF_CONTRITION_NAME" description="#ACT_OF_CONTRITION_DESCRIPTION" cache="firedelay" />
 	<passive	id="602"	achievement="582" gfx="Collectibles_602_MemberCard.png" shopprice="5" name="#MEMBER_CARD_NAME" description="#MEMBER_CARD_DESCRIPTION" />
 	<passive	id="603"	gfx="Collectibles_603_BatteryPack.png" name="#BATTERY_PACK_NAME" description="#BATTERY_PACK_DESCRIPTION" shopprice="15" />
 	<active		id="604"	gfx="Collectibles_604_MomsBracelet.png" name="#MOMS_BRACELET_NAME" description="#MOMS_BRACELET_DESCRIPTION" shopprice="10" maxcharges="30" chargetype="timed" />
@@ -694,7 +694,7 @@
 	
 	<familiar	id="667"	achievement="503" gfx="Collectibles_667_Strawman.png" name="#STRAWMAN_NAME" description="#STRAWMAN_DESCRIPTION" bombs="1" persistent="true" shopprice="15" />
 	<passive	id="668"	gfx="Collectibles_668_DadsNote.png" name="#DADS_NOTE_NAME" description="#DADS_NOTE_DESCRIPTION" shopprice="15" />
-	<passive	id="669"	gfx="Collectibles_669_Sausage.png" name="#SAUSAGE_NAME" shopprice="25" description="#SAUSAGE_DESCRIPTION" maxhearts="2" hearts="99" cache="all"  />
+	<passive	id="669"	gfx="Collectibles_669_Sausage.png" name="#SAUSAGE_NAME" shopprice="15" description="#SAUSAGE_DESCRIPTION" maxhearts="2" hearts="99" cache="all"  />
 	<passive	id="670"	achievement="441" gfx="Collectibles_670_Options.png" shopprice="15" name="#OPTIONS_NAME" description="#OPTIONS_DESCRIPTION" />
 	<passive	id="671"	achievement="443" gfx="Collectibles_671_CandyHeart.png" name="#CANDY_HEART_NAME" description="#CANDY_HEART_DESCRIPTION" shopprice="15" />
 	<passive	id="672"	achievement="445" gfx="Collectibles_672_PoundOfFlesh.png" name="#A_POUND_OF_FLESH_NAME" description="#A_POUND_OF_FLESH_DESCRIPTION" shopprice="15" />
@@ -741,7 +741,7 @@
 	<active		id="713"	achievement="589" gfx="Collectibles_713_Sumptorium.png" name="#SUMPTORIUM_NAME" description="#SUMPTORIUM_DESCRIPTION" maxcharges="300" chargetype="timed" cooldown="60" shopprice="15" />
 	<active		id="714"	gfx="Collectibles_714_Recall.png" name="#RECALL_NAME" description="#RECALL_DESCRIPTION" maxcharges="1" chargetype="timed" cache="flying" cooldown="45" hidden="true" shopprice="15" />
 	<active		id="715"	gfx="Collectibles_715_Hold.png" name="#HOLD_NAME" description="#HOLD_DESCRIPTION" maxcharges="0" hidden="true" shopprice="15" />
-	<passive	id="716"	achievement="464" gfx="Collectibles_716_KeepersSack.png" shopprice="14" name="#KEEPERS_SACK_NAME" description="#KEEPERS_SACK_DESCRIPTION" cache="damage speed range" />
+	<passive	id="716"	achievement="464" gfx="Collectibles_716_KeepersSack.png" shopprice="10" name="#KEEPERS_SACK_NAME" description="#KEEPERS_SACK_DESCRIPTION" cache="damage speed range" />
 	<passive	id="717"	achievement="596" gfx="Collectibles_717_KeepersKin.png" name="#KEEPERS_KIN_NAME" shopprice="23" description="#KEEPERS_KIN_DESCRIPTION" />
 	
 	<active		id="719"	achievement="465" gfx="Collectibles_719_KeepersBox.png" name="#KEEPERS_BOX_NAME" description="#KEEPERS_BOX_DESCRIPTION" maxcharges="4" shopprice="15" />
