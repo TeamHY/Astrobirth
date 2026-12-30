@@ -68,7 +68,7 @@ if EID then
             elseif descObj.ObjSubType == CollectibleType.COLLECTIBLE_VOODOO_HEAD then
                 EID:appendToDescription(
                     descObj,
-                    "#획득 시 {{Trinket" .. Astro.Trinket.BLOODY_BANDAGE .. "}}Bloody Bandage를 1개 소환합니다."
+                    "#최초 획득 시 {{Trinket" .. Astro.Trinket.BLOODY_BANDAGE .. "}}Bloody Bandage 1개를 즉시 흡수합니다. (게임당 1회)"
                 )
             elseif descObj.ObjSubType == CollectibleType.COLLECTIBLE_INFESTATION then
                 EID:appendToDescription(descObj, "#획득 시 {{Trinket70}}Louse를 1개 소환합니다.")
@@ -209,12 +209,30 @@ Astro:AddCallback(
 )
 
 Astro:AddCallback(
+    ModCallbacks.MC_POST_GAME_STARTED,
+    function(_, isContinued)
+        if not isContinued then
+            Astro.Data.VoodooHeadTriggered = false
+        elseif Astro.Data.VoodooHeadTriggered == nil then
+            -- 기존 세이브에서 이미 장신구를 소환한 경우도 지급 완료로 처리합니다.
+            for _, entry in ipairs(Astro.Data.CollectibleCount or {}) do
+                if entry.id == CollectibleType.COLLECTIBLE_VOODOO_HEAD then
+                    Astro.Data.VoodooHeadTriggered = true
+                    break
+                end
+            end
+        end
+    end
+)
+
+Astro:AddCallback(
     Astro.Callbacks.POST_PLAYER_COLLECTIBLE_ADDED,
     ---@param player EntityPlayer
     ---@param collectibleType CollectibleType
     function(_, player, collectibleType)
-        if collectibleType == CollectibleType.COLLECTIBLE_VOODOO_HEAD and Astro:IsFirstAdded(CollectibleType.COLLECTIBLE_VOODOO_HEAD) then
-            Astro:SpawnTrinket(Astro.Trinket.BLOODY_BANDAGE, player.Position)
+        if collectibleType == CollectibleType.COLLECTIBLE_VOODOO_HEAD and not Astro.Data.VoodooHeadTriggered then
+            Astro.Data.VoodooHeadTriggered = true
+            Astro:SmeltTrinket(player, Astro.Trinket.BLOODY_BANDAGE)
         elseif collectibleType == CollectibleType.COLLECTIBLE_INFESTATION and Astro:IsFirstAdded(CollectibleType.COLLECTIBLE_INFESTATION) then
             Astro:SpawnTrinket(TrinketType.TRINKET_LOUSE, player.Position)
         elseif collectibleType == CollectibleType.COLLECTIBLE_ARIES and Astro:IsFirstAdded(CollectibleType.COLLECTIBLE_ARIES) then
