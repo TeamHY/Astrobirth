@@ -119,14 +119,18 @@ Astro:AddCallback(
         local itemPool = Game():GetItemPool()
         local itemConfig = Isaac.GetItemConfig()
         local entries = {}
+        local reusable = {}
+        for _, entry in ipairs(banAnimationList) do
+            reusable[entry.gfx] = entry.sprite
+        end
 
         for _, value in ipairs(Astro.Data.currentBanItems) do
             local config = itemConfig:GetCollectible(value)
             if config then
                 itemPool:RemoveCollectible(value)
-                local previous = banAnimationList[#entries + 1]
                 local gfx = config.GfxFileName
-                local sprite = previous and previous.gfx == gfx and previous.sprite or CreateBanAnimationSprite(gfx)
+                local sprite = reusable[gfx] or CreateBanAnimationSprite(gfx)
+                reusable[gfx] = nil
                 table.insert(entries, { gfx = gfx, sprite = sprite })
             end
         end
@@ -174,21 +178,24 @@ Astro:AddCallback(
         end
 
         local frame = first.sprite:GetFrame()
-        local changed = first.frame ~= frame
-        first.frame = frame
         local origin = Isaac.GetPlayer().Position
-        local mirrorWidth = game:GetRoom():IsMirrorWorld() and Isaac.GetScreenWidth()
+        local width, height = Isaac.GetScreenWidth(), Isaac.GetScreenHeight()
+        local mirrored = game:GetRoom():IsMirrorWorld()
 
         for i, entry in ipairs(banAnimationList) do
-            if i > 1 and changed then
-                entry.sprite:SetFrame("Idle", frame)
+            local position = Isaac.WorldToRenderPosition(origin + entry.offset)
+            if mirrored then
+                position.X = width - position.X
             end
 
-            local position = Isaac.WorldToRenderPosition(origin + entry.offset)
-            if mirrorWidth then
-                position.X = mirrorWidth - position.X
+            -- Allow for the sprite's vertical animation and screen shake.
+            if position.X >= -64 and position.X <= width + 64 and position.Y >= -64 and position.Y <= height + 64 then
+                if i > 1 and entry.frame ~= frame then
+                    entry.sprite:SetFrame("Idle", frame)
+                    entry.frame = frame
+                end
+                entry.sprite:Render(position, Vector.Zero, Vector.Zero)
             end
-            entry.sprite:Render(position, Vector.Zero, Vector.Zero)
         end
     end
 )

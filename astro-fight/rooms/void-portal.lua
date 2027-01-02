@@ -23,15 +23,34 @@ Astro:AddCallback(
     EntityType.ENTITY_MEGA_SATAN_2
 )
 
+-- Check after spawning, once VarData has been assigned. Vanilla has no grid spawn hook.
+local gridSpawn = ModCallbacks.MC_POST_GRID_ENTITY_SPAWN
+local trapdoorUpdate = ModCallbacks.MC_POST_GRID_ENTITY_TRAPDOOR_UPDATE
+local canTrackDoors = REPENTOGON and gridSpawn and trapdoorUpdate
+local checkDoors = true
+if canTrackDoors then
+    local function MarkDoors()
+        checkDoors = true
+    end
+    Astro:AddCallback(ModCallbacks.MC_POST_NEW_ROOM, MarkDoors)
+    Astro:AddCallback(gridSpawn, MarkDoors, GridEntityType.GRID_TRAPDOOR)
+    Astro:AddCallback(trapdoorUpdate, function(_, door)
+        if door.VarData == 1 then checkDoors = true end
+    end)
+end
+
 Astro:AddCallback(
     ModCallbacks.MC_POST_UPDATE,
     function()
+        if canTrackDoors and not checkDoors then return end
+        checkDoors = false
         local level = Game():GetLevel()
         local currentRoom = level:GetCurrentRoom()
 
         if level:GetStage() ~= 9 and currentRoom:GetBossID() ~= 55 then
+            local getGrid = currentRoom.GetGridEntity
             for i = 1, currentRoom:GetGridSize() do
-                local gridEnt = currentRoom:GetGridEntity(i)
+                local gridEnt = getGrid(currentRoom, i)
 
                 if gridEnt then
                     if gridEnt:GetType() == 17 and gridEnt.VarData == 1 then

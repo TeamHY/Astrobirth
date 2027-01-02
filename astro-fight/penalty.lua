@@ -47,12 +47,13 @@ end
 
 local function SyncHolyShieldTracker(player)
     local data = Astro:GetPersistentPlayerData(player)
-
+    if not data then return end
     data[SHIELD_TRACKER_KEY] = GetHolyShieldState(player)
 end
 
 local function ApplyPenalty(player, amount)
     local data = Astro:GetPersistentPlayerData(player)
+    if not data then return end
     local currentCount = data[PENALTY_COUNT_KEY] or 0
     local nextCount = math.min(currentCount + amount, MAX_PENALTY_COUNT)
 
@@ -112,6 +113,15 @@ Astro:AddCallback(
     ---@param player EntityPlayer
     function(_, player)
         local data = Astro:GetPersistentPlayerData(player)
+        if not data then return end
+        local transient = player:GetData()
+        if transient.AstroPenaltyCachePending then
+            transient.AstroPenaltyCachePending = nil
+            if (data[PENALTY_COUNT_KEY] or 0) > 0 then
+                player:AddCacheFlags(CacheFlag.CACHE_SPEED | CacheFlag.CACHE_FIREDELAY | CacheFlag.CACHE_DAMAGE | CacheFlag.CACHE_RANGE | CacheFlag.CACHE_LUCK)
+                player:EvaluateItems()
+            end
+        end
         local previousState = data[SHIELD_TRACKER_KEY]
         local currentState = GetHolyShieldState(player)
 
@@ -146,7 +156,14 @@ Astro:AddCallback(
     ---@param player EntityPlayer
     ---@param cacheFlag CacheFlag
     function(_, player, cacheFlag)
+        if cacheFlag ~= CacheFlag.CACHE_SPEED and cacheFlag ~= CacheFlag.CACHE_FIREDELAY
+            and cacheFlag ~= CacheFlag.CACHE_DAMAGE and cacheFlag ~= CacheFlag.CACHE_RANGE
+            and cacheFlag ~= CacheFlag.CACHE_LUCK then return end
         local data = Astro:GetPersistentPlayerData(player)
+        if not data then
+            player:GetData().AstroPenaltyCachePending = true
+            return
+        end
         local penaltyCount = data[PENALTY_COUNT_KEY] or 0
 
         if penaltyCount <= 0 then

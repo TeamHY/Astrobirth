@@ -117,11 +117,9 @@ Astro:AddCallback(
     function(_)
         local level = Game():GetLevel()
         if level:GetAbsoluteStage() == LevelStage.STAGE1_1 and level:GetCurrentRoomIndex() == 84 and Game():GetFrameCount() > EZ_MODE_DELETED_FRAME then
-            for _, entity in ipairs(Isaac.GetRoomEntities()) do
-                if entity.Type == EntityType.ENTITY_PICKUP and entity.Variant == PickupVariant.PICKUP_COLLECTIBLE then
-                    if entity.SubType == Astro.Collectible.EZ_MODE or entity.SubType == Astro.Collectible.VERY_EZ_MODE then
-                        entity:Remove()
-                    end
+            for _, entity in ipairs(Isaac.FindByType(EntityType.ENTITY_PICKUP, PickupVariant.PICKUP_COLLECTIBLE)) do
+                if entity.SubType == Astro.Collectible.EZ_MODE or entity.SubType == Astro.Collectible.VERY_EZ_MODE then
+                    entity:Remove()
                 end
             end
         end

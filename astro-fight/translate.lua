@@ -56,7 +56,8 @@ Astro.Fight:AddCallback(ModCallbacks.MC_PRE_PICKUP_COLLISION, function(_, pickup
 end, 300)
 
 Astro.Fight:AddCallback(ModCallbacks.MC_POST_UPDATE, function()
-    for _, pickup in ipairs(Isaac.FindByType(5, 300, -1, false, false)) do
+    local cards = Isaac.FindByType(5, 300, -1, false, false)
+    for _, pickup in ipairs(cards) do
         if not pickup then return end
 
         local idx = pickup.Index
@@ -83,10 +84,8 @@ Astro.Fight:AddCallback(ModCallbacks.MC_POST_UPDATE, function()
 
         pickupJustTouched[idx] = nil    -- 다음 프레임을 위해 인덱스 기반으로 닿은 기록 초기화
     end
-end)
 
-Astro.Fight:AddCallback(ModCallbacks.MC_POST_UPDATE, function()
-    for _, pickup in ipairs(Isaac.FindByType(5, 300, -1, false, false)) do    -- 현재 프레임에 뒤져버린 픽업들 중 플레이어가 닿아서 후보로 표시된 것들을 showQueue에 넣음
+    for _, pickup in ipairs(cards) do
         if not pickup then return end
         local id = pid(pickup)
 
@@ -136,80 +135,45 @@ end)
 
 
 ------ 포켓 슬롯 번역 ------
-local PocketItemStrings = {}
-
-local function BuildPocketItemStrings()
-    PocketItemStrings = {}
-
-    local numPlayers = Game():GetNumPlayers()
-    for i = 0, numPlayers - 1 do
-        local ic = Isaac.GetItemConfig()
-        local player = Isaac.GetPlayer(i)
-        if not player or not player:Exists() or not player:ToPlayer() then
-            goto skip
-        end
-
-        local TrslName = nil
-        local card = player:GetCard(0)
-        local pill = player:GetPill(0)
-
-        for _, k in pairs(Astro.Card) do
-            if k == card and Astro.EIDCard[card] then
-                TrslName = Astro.EIDCard[card].name
-
-                if Input.IsActionPressed(ButtonAction.ACTION_MAP, player.ControllerIndex) then    -- Tab 누르면 이름 대신 설명 표시
-                    TrslName = Astro.EIDCard[card].description
-                end
-            end
-        end
-
-        local id = #PocketItemStrings + 1
-        PocketItemStrings[id] = {
-            Name = TrslName or "",
-            PType = player:GetPlayerType(),
-            CtrlIdx = player.ControllerIndex
-        }
-
-        ::skip::
-    end
-end
-
-Astro.Fight:AddCallback(ModCallbacks.MC_POST_GAME_STARTED, function(_, cont)
-    if not cont then
-        PocketItemStrings = {}
-    end 
-end)
-
 local font = Font()
 font:Load(Astro.Fight.modPath .. "resources/font/for translate/luaminioutlined.fnt")
+local textColor = KColor(0.75, 0.75, 0.75, 0.75)
+local lastCard, isAstroCard
+
+Astro.Fight:AddCallback(ModCallbacks.MC_POST_GAME_STARTED, function()
+    lastCard = nil
+end)
 
 local function RenderPocketItemName()
     if Options.Language ~= "kr" or not REPKOR then return end
-    if not Game():GetHUD():IsVisible() then return end
-    if Game():GetNumPlayers() > 1 then return end    -- 멀티 유기
-
-    local shakeOffset = Game().ScreenShakeOffset
-    local fontSize, sizeOffset = 1, -2
-
-    for i, k in pairs(PocketItemStrings) do
-        if not k or not k.Name or k.Name == "" then goto skip end
-
-        local id = i - 1
-        local str = k.Name
-        local alpha = 0.75
-        local pType = k.PType
-
-        if (pType == PlayerType.PLAYER_JACOB or pType == PlayerType.PLAYER_ESAU) then goto skip end    -- 병머 유기
-
-        if id == 0 then
-            local Corner = Vector(Isaac.GetScreenWidth(), Isaac.GetScreenHeight())
-            local Offset = -Vector(Options.HUDOffset * 16 + 30, Options.HUDOffset * 6 + 22)
-            local Pos = Corner + Offset + shakeOffset
-            font:DrawStringScaledUTF8(str, Pos.X + 1, Pos.Y + 13 + sizeOffset, fontSize, fontSize, KColor(alpha, alpha, alpha, alpha), 1, false)
+    local game = Game()
+    if not game:GetHUD():IsVisible() or game:GetNumPlayers() ~= 1 then return end
+    local player = Isaac.GetPlayer(0)
+    if not player or not player:Exists() then return end
+    local card = player:GetCard(0)
+    if card ~= lastCard then
+        lastCard, isAstroCard = card, false
+        for _, id in pairs(Astro.Card) do
+            if id == card then
+                isAstroCard = true
+                break
+            end
         end
-
-        ::skip::
     end
+    local entry = isAstroCard and Astro.EIDCard[card]
+    if not entry then return end
+    local playerType = player:GetPlayerType()
+    if playerType == PlayerType.PLAYER_JACOB or playerType == PlayerType.PLAYER_ESAU then return end
+    local str = entry.name
+    if Input.IsActionPressed(ButtonAction.ACTION_MAP, player.ControllerIndex) then
+        str = entry.description
+    end
+    if not str or str == "" then return end
+
+    local shake = game.ScreenShakeOffset
+    local x = Isaac.GetScreenWidth() - (Options.HUDOffset * 16 + 30) + shake.X
+    local y = Isaac.GetScreenHeight() - (Options.HUDOffset * 6 + 22) + shake.Y
+    font:DrawStringScaledUTF8(str, x + 1, y + 11, 1, 1, textColor, 1, false)
 end
 
 local renderCollback = ModCallbacks.MC_POST_RENDER
@@ -218,6 +182,5 @@ if Renderer then    -- RGON
 end
 
 Astro.Fight:AddCallback(renderCollback, function()
-    BuildPocketItemStrings()
     RenderPocketItemName()
 end)
