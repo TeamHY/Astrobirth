@@ -12,6 +12,28 @@ require "astro-fight.rooms.room-boss"
 require "astro-fight.rooms.void-portal"
 require "astro-fight.rooms.door-lock"
 
+if ModConfigMenu then
+    ModConfigMenu.AddSetting("Astrobirth", nil,
+    {
+        Type = ModConfigMenu.OptionType.NUMBER,
+        Attribute = "SpawnEasyModes",
+        Minimum = 0,
+        Maximum = 1,
+        ModifyBy = 1,
+        Default = 0,
+        CurrentSetting = function()
+            return Astro.Data.SpawnEasyModes or 0
+        end,
+        Display = function()
+            return "EZ & Very EZ Mode: " .. (Astro.Data.SpawnEasyModes == 1 and "On" or "Off")
+        end,
+        OnChange = function(newOption)
+            Astro.Data.SpawnEasyModes = newOption
+        end,
+        Info = "Spawn EZ Mode and Very EZ Mode in the starting room of the next run."
+    })
+end
+
 -- Backdrop Start
 
 local GFX_ROOT = "gfx/backdrop/test_wall"
@@ -252,7 +274,7 @@ Astro:AddCallback(
                     Vector.Zero,
                     nil
                 )
-            elseif level:GetAbsoluteStage() == LevelStage.STAGE1_1 and level:GetCurrentRoomIndex() == 84 and not Game():IsGreedMode() then
+            elseif Astro.Data.SpawnEasyModes == 1 and stage == LevelStage.STAGE1_1 and level:GetCurrentRoomIndex() == 84 and not Game():IsGreedMode() then
                 Astro:SpawnCollectible(Astro.Collectible.EZ_MODE, currentRoom:GetGridPosition(33), nil, true)
                 Astro:SpawnCollectible(Astro.Collectible.VERY_EZ_MODE, currentRoom:GetGridPosition(41), nil, true)
             elseif currentRoom:GetType() == RoomType.ROOM_DEVIL and Astro:IsLatterStage() then
